@@ -1,0 +1,13 @@
+Return-Path: <noreply@kaspi.kz>
+Received: from mail.kaspi.kz (mail.kaspi.kz [203.0.113.27]) by mx.company.example with ESMTPS id 000026; Tue, 15 Sep 2026 10:26:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kaspi.kz; dkim=pass header.d=kaspi.kz; dmarc=pass header.from=kaspi.kz
+From: Kaspi.kz <noreply@kaspi.kz>
+To: a.serikova@company.example
+Subject: Код подтверждения
+Date: Tue, 15 Sep 2026 10:26:00 +0500
+Message-ID: <clean_kaspi_otp_ru.26@kaspi.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ваш код подтверждения: 4821. Никому не сообщайте этот код, даже сотрудникам банка. Код из SMS действует 3 минуты.

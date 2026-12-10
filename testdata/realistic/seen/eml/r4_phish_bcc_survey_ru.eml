@@ -1,0 +1,13 @@
+Return-Path: <opros@bcc-opros.example>
+Received: from mail.bcc-opros.example (mail.bcc-opros.example [203.0.113.101]) by mx.company.example with ESMTPS id 000100; Tue, 15 Sep 2026 10:40:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=bcc-opros.example; dkim=pass header.d=bcc-opros.example; dmarc=pass header.from=bcc-opros.example
+From: Банк ЦентрКредит <opros@bcc-opros.example>
+To: a.serikova@company.example
+Subject: Опрос клиентов: 15 000 тенге за ответы
+Date: Tue, 15 Sep 2026 10:40:00 +0500
+Message-ID: <phish_bcc_survey_ru.100@bcc-opros.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ответьте на 5 вопросов и получите 15 000 тенге на карту. Начать опрос: https://bcc-opros.example/start

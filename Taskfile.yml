@@ -55,6 +55,8 @@ tasks:
     deps: [build]
     cmds:
       - "{{.BIN}} eval --dir testdata/eml --expected testdata/expected --no-llm"
+      - "{{.BIN}} eval --dir testdata/realistic/seen/eml --expected testdata/realistic/seen/expected --no-llm --min-recall 0.85 --max-fpr 0.02"
+      - "{{.BIN}} eval --dir testdata/realistic/holdout/eml --expected testdata/realistic/holdout/expected --no-llm --min-recall 0.4 --max-fpr 0.02"
 
   docker:
     desc: Собрать образ

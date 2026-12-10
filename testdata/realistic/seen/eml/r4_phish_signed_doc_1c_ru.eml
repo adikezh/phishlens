@@ -1,0 +1,14 @@
+Return-Path: <notify@edo-docs.example>
+Received: from mail.edo-docs.example (mail.edo-docs.example [203.0.113.102]) by mx.company.example with ESMTPS id 000101; Tue, 15 Sep 2026 10:41:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=edo-docs.example; dkim=pass header.d=edo-docs.example; dmarc=pass header.from=edo-docs.example
+From: ЭДО <notify@edo-docs.example>
+To: a.serikova@company.example
+Subject: Вам поступил документ на подпись
+Date: Tue, 15 Sep 2026 10:41:00 +0500
+Message-ID: <phish_signed_doc_1c_ru.101@edo-docs.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Контрагент направил вам документ. Просмотреть и подписать: https://edo-docs.example/inbox
+Для входа используйте ключ ЭЦП и пароль.

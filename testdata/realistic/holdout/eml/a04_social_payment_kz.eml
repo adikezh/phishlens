@@ -1,0 +1,13 @@
+Return-Path: <info@aleumet-tolem.example>
+Received: from mail.aleumet-tolem.example (mail.aleumet-tolem.example [203.0.113.5]) by mx.company.example with ESMTPS id 000504; Tue, 15 Sep 2026 10:24:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=aleumet-tolem.example; dkim=pass header.d=aleumet-tolem.example; dmarc=pass header.from=aleumet-tolem.example
+From: Әлеуметтік төлемдер <info@aleumet-tolem.example>
+To: a.serikova@company.example
+Subject: Сізге бір реттік төлем тағайындалды
+Date: Tue, 15 Sep 2026 10:24:00 +0500
+Message-ID: <a04_social_payment_kz.504@aleumet-tolem.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Сізге 85 000 теңге көлемінде бір реттік төлем тағайындалды. Алу үшін картаңызды көрсетіңіз: https://aleumet-tolem.example/alu

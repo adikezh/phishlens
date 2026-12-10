@@ -1,0 +1,14 @@
+Return-Path: <it@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.62]) by mx.company.example with ESMTPS id 000561; Tue, 15 Sep 2026 10:21:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: ИТ-отдел <it@company.example>
+To: all@company.example
+Subject: Обновление VPN-клиента
+Date: Tue, 15 Sep 2026 10:21:00 +0500
+Message-ID: <c21_it_update_vpn_ru.561@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+До понедельника обновите VPN-клиент: https://portal.company.example/vpn
+Если возникнут ошибки, напишите в поддержку.

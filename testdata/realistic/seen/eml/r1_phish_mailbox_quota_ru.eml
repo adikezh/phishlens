@@ -1,0 +1,17 @@
+Return-Path: <admin@mail-service.example>
+Received: from mail.mail-service.example (mail.mail-service.example [203.0.113.5]) by mx.company.example with ESMTPS id 000004; Tue, 15 Sep 2026 10:04:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mail-service.example; dkim=pass header.d=mail-service.example; dmarc=pass header.from=mail-service.example
+From: Служба поддержки <admin@mail-service.example>
+To: a.serikova@company.example
+Subject: Почтовый ящик переполнен
+Date: Tue, 15 Sep 2026 10:04:00 +0500
+Message-ID: <phish_mailbox_quota_ru.4@mail-service.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Уважаемый пользователь!
+Ваш почтовый ящик заполнен на 98%. Входящие письма скоро перестанут приходить.
+Подтвердите учётную запись, чтобы увеличить объём: https://mail-service.example/quota
+Введите адрес почты и пароль.
+Администратор почтовой системы

@@ -1,0 +1,13 @@
+Return-Path: <team@global-summit.example>
+Received: from mail.global-summit.example (mail.global-summit.example [203.0.113.18]) by mx.company.example with ESMTPS id 000517; Tue, 15 Sep 2026 10:37:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=global-summit.example; dkim=pass header.d=global-summit.example; dmarc=pass header.from=global-summit.example
+From: Summit Team <team@global-summit.example>
+To: a.serikova@company.example
+Subject: Invitation to speak, hotel covered
+Date: Tue, 15 Sep 2026 10:37:00 +0500
+Message-ID: <a17_conference_speaker_en.517@global-summit.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We would be honoured to have you. To reserve your free hotel room, guarantee it with a card: https://global-summit.example/hotel

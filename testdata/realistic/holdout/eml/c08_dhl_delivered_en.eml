@@ -1,0 +1,13 @@
+Return-Path: <noreply@dhl.com>
+Received: from mail.dhl.com (mail.dhl.com [203.0.113.49]) by mx.company.example with ESMTPS id 000548; Tue, 15 Sep 2026 10:08:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=dhl.com; dkim=pass header.d=dhl.com; dmarc=pass header.from=dhl.com
+From: DHL Express <noreply@dhl.com>
+To: a.serikova@company.example
+Subject: Your shipment was delivered
+Date: Tue, 15 Sep 2026 10:08:00 +0500
+Message-ID: <c08_dhl_delivered_en.548@dhl.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Shipment 7712345678 was delivered on 14 September, signed by SERIKOVA. Details: https://www.dhl.com/track?id=7712345678

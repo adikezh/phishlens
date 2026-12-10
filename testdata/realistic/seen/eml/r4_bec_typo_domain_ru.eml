@@ -1,0 +1,27 @@
+Return-Path: <d.kim@compamy.example>
+Received: from mail.compamy.example (mail.compamy.example [203.0.113.104]) by mx.company.example with ESMTPS id 000103; Tue, 15 Sep 2026 10:43:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=compamy.example; dkim=pass header.d=compamy.example; dmarc=pass header.from=compamy.example
+From: Данияр Ким <d.kim@compamy.example>
+To: a.serikova@company.example
+Subject: Оплата поставщику
+Date: Tue, 15 Sep 2026 10:43:00 +0500
+Message-ID: <bec_typo_domain_ru.103@compamy.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Привет! Проведи, пожалуйста, сегодня оплату по счёту во вложении, поставщик ждёт. Я весь день на объекте.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Счет.pdf"
+Content-Disposition: attachment; filename="Счет.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

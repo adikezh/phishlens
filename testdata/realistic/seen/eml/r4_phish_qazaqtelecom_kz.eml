@@ -1,0 +1,13 @@
+Return-Path: <info@telecom-bonus.example>
+Received: from mail.telecom-bonus.example (mail.telecom-bonus.example [203.0.113.108]) by mx.company.example with ESMTPS id 000107; Tue, 15 Sep 2026 10:47:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=telecom-bonus.example; dkim=pass header.d=telecom-bonus.example; dmarc=pass header.from=telecom-bonus.example
+From: Қазақтелеком <info@telecom-bonus.example>
+To: a.serikova@company.example
+Subject: Сізге бонус берілді
+Date: Tue, 15 Sep 2026 10:47:00 +0500
+Message-ID: <phish_qazaqtelecom_kz.107@telecom-bonus.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Сізге 20 000 теңге бонус берілді. Алу үшін сілтемеге өтіңіз: https://telecom-bonus.example/get

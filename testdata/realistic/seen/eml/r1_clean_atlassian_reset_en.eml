@@ -1,0 +1,15 @@
+Return-Path: <noreply@am.atlassian.com>
+Received: from mail.am.atlassian.com (mail.am.atlassian.com [203.0.113.40]) by mx.company.example with ESMTPS id 000039; Tue, 15 Sep 2026 10:39:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=am.atlassian.com; dkim=pass header.d=am.atlassian.com; dmarc=pass header.from=am.atlassian.com
+From: Atlassian <noreply@am.atlassian.com>
+To: a.serikova@company.example
+Subject: Reset your password
+Date: Tue, 15 Sep 2026 10:39:00 +0500
+Message-ID: <clean_atlassian_reset_en.39@am.atlassian.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi Asel, we received a request to reset the password for your account.
+Reset password: https://id.atlassian.com/reset?token=6f1b7c9e
+This link expires in 24 hours. If you didn't request this, you can safely ignore this email.

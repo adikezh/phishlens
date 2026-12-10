@@ -1,0 +1,14 @@
+Return-Path: <hello@data-weekly.example>
+Received: from mail.data-weekly.example (mail.data-weekly.example [203.0.113.59]) by mx.company.example with ESMTPS id 000558; Tue, 15 Sep 2026 10:18:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=data-weekly.example; dkim=pass header.d=data-weekly.example; dmarc=pass header.from=data-weekly.example
+From: Data Weekly <hello@data-weekly.example>
+To: a.serikova@company.example
+Subject: Recording and slides
+Date: Tue, 15 Sep 2026 10:18:00 +0500
+Message-ID: <c18_webinar_recording_en.558@data-weekly.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Here is the recording from Tuesday: https://data-weekly.example/rec/44
+Slides are linked below the video. Unsubscribe: https://data-weekly.example/unsubscribe

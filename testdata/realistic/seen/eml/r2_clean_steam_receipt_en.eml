@@ -1,0 +1,14 @@
+Return-Path: <noreply@steampowered.com>
+Received: from mail.steampowered.com (mail.steampowered.com [203.0.113.65]) by mx.company.example with ESMTPS id 000064; Tue, 15 Sep 2026 10:04:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=steampowered.com; dkim=pass header.d=steampowered.com; dmarc=pass header.from=steampowered.com
+From: Steam <noreply@steampowered.com>
+To: a.serikova@company.example
+Subject: Thank you for your purchase
+Date: Tue, 15 Sep 2026 10:04:00 +0500
+Message-ID: <clean_steam_receipt_en.64@steampowered.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thank you for your purchase on Steam. Payment method: Visa ending 4412. Total: 4 900 KZT.
+View receipt: https://store.steampowered.com/account/history

@@ -1,0 +1,13 @@
+Return-Path: <s.porter@tech-herald.example>
+Received: from mail.tech-herald.example (mail.tech-herald.example [203.0.113.72]) by mx.company.example with ESMTPS id 000571; Tue, 15 Sep 2026 10:31:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=tech-herald.example; dkim=pass header.d=tech-herald.example; dmarc=pass header.from=tech-herald.example
+From: Sam Porter <s.porter@tech-herald.example>
+To: a.serikova@company.example
+Subject: Comment for an article
+Date: Tue, 15 Sep 2026 10:31:00 +0500
+Message-ID: <c31_journalist_en.571@tech-herald.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi, I'm writing about phishing in Central Asia and would like a short comment from your security team by Thursday. Would a 15 minute call work?

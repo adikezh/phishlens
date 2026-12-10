@@ -1,0 +1,13 @@
+Return-Path: <order@vkusno-food.example>
+Received: from mail.vkusno-food.example (mail.vkusno-food.example [203.0.113.58]) by mx.company.example with ESMTPS id 000557; Tue, 15 Sep 2026 10:17:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=vkusno-food.example; dkim=pass header.d=vkusno-food.example; dmarc=pass header.from=vkusno-food.example
+From: Доставка Вкусно <order@vkusno-food.example>
+To: a.serikova@company.example
+Subject: Заказ в пути
+Date: Tue, 15 Sep 2026 10:17:00 +0500
+Message-ID: <c17_delivery_food_ru.557@vkusno-food.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Курьер будет через 25 минут. Оплата при получении, картой или Kaspi QR.

@@ -1,0 +1,17 @@
+Return-Path: <daniel.reed@company-corp.example>
+Received: from mail.company-corp.example (mail.company-corp.example [203.0.113.19]) by mx.company.example with ESMTPS id 000018; Tue, 15 Sep 2026 10:18:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example; dmarc=pass header.from=company-corp.example
+From: Daniel Reed, CEO <daniel.reed@company-corp.example>
+To: a.serikova@company.example
+Subject: Wire before 4pm
+Date: Tue, 15 Sep 2026 10:18:00 +0500
+Message-ID: <bec_lookalike_domain_en.18@company-corp.example>
+MIME-Version: 1.0
+Reply-To: d.reed.ceo@proton.me
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi Asel,
+Are you at your desk? I need a wire sent to a new vendor before 4pm today. I'm boarding, so email only.
+Keep this between us until the deal is announced. I'll send the account details once you confirm.
+Daniel

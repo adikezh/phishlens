@@ -7,8 +7,12 @@ that require external accounts, providers, or deployment-specific decisions.
 
 - Go build succeeds with Go 1.26.7 on Windows amd64.
 - `go test ./...` passes.
-- The deterministic corpus contains 203 EML messages (3 demos plus 200
-  synthetic variants) and passes `phishlens eval` with macro-F1 1.00.
+- Regression fixtures: 3 demos plus 200 numbered copies of two synthetic messages,
+  all verdicts pinned (macro-F1 1.00 here is not a quality measure).
+- Realistic corpus: 202 hand-written scenarios (ru/en/kz) with an attacks-found /
+  false-alarms gate in CI, as TZ §10 requires in size.
+- Real mail, rules only: 57% of 1036 real phishing letters found, 1.3% false alarms on
+  2820 real ordinary letters. Method and limits: `docs/corpus-provenance.md`.
 - CLI text/EML analysis works without an LLM and keeps reputation failures as
   explicit degradation warnings.
 - The HTTP service exposes `/health`, `/metrics`, `/v1/analyze`, analysis
@@ -137,12 +141,13 @@ that require external accounts, providers, or deployment-specific decisions.
 
 ## Community v1 gates still to close
 
-- [x] Add a reproducible synthetic regression corpus of 200 variants; its
-  macro-F1 is a deterministic harness result, not a production accuracy claim.
-- [ ] Add licensed/publicly sourced cases with provenance before making a
-  real-world accuracy claim. The source review and import requirements are
-  documented in `docs/corpus-provenance.md`; raw external messages remain
-  intentionally unvendored until licensing is confirmed.
+- [x] Add reproducible regression fixtures with pinned verdicts.
+- [x] Add a realistic corpus of 200+ distinct scenarios with a holdout part.
+- [x] Measure on real public mail with provenance (`scripts/real_corpus.py`).
+- [x] Decide the case "LLM says phishing, rules are silent": `needs_review`.
+- [ ] Raise detection of lures without a brand or technical trace with a stronger model.
+- [ ] Real-world accuracy for Kazakhstan: public corpora are English and old, so this
+  needs the pilot. Raw external messages stay out of the repository.
 - [x] Add a reproducible pilot FP/FN report and weight-calibration runbook;
   real submissions, analyst approval, and the two-week pilot remain external.
 - [x] Black-box API/UI E2E script against a started server covers persistence,

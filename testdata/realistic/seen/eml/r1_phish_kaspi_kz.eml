@@ -1,0 +1,16 @@
+Return-Path: <info@kaspi-gold.example>
+Received: from mail.kaspi-gold.example (mail.kaspi-gold.example [203.0.113.6]) by mx.company.example with ESMTPS id 000005; Tue, 15 Sep 2026 10:05:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kaspi-gold.example; dkim=pass header.d=kaspi-gold.example; dmarc=pass header.from=kaspi-gold.example
+From: Kaspi Bank <info@kaspi-gold.example>
+To: a.serikova@company.example
+Subject: Kaspi Gold картаңыз бұғатталды
+Date: Tue, 15 Sep 2026 10:05:00 +0500
+Message-ID: <phish_kaspi_kz.5@kaspi-gold.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Құрметті клиент!
+Kaspi Gold картаңыз уақытша бұғатталды. Картаны қайта ашу үшін деректерді растаңыз:
+https://kaspi-gold.example/unlock
+Карта нөмірі мен SMS кодын енгізіңіз.

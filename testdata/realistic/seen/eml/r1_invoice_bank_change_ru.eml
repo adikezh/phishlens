@@ -1,0 +1,31 @@
+Return-Path: <buh@almaty-snab.example>
+Received: from mail.almaty-snab.example (mail.almaty-snab.example [203.0.113.23]) by mx.company.example with ESMTPS id 000022; Tue, 15 Sep 2026 10:22:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=almaty-snab.example; dkim=pass header.d=almaty-snab.example; dmarc=pass header.from=almaty-snab.example
+From: ТОО АлматыСнаб <buh@almaty-snab.example>
+To: a.serikova@company.example
+Subject: Изменились банковские реквизиты
+Date: Tue, 15 Sep 2026 10:22:00 +0500
+Message-ID: <invoice_bank_change_ru.22@almaty-snab.example>
+MIME-Version: 1.0
+Reply-To: almatysnab.buh@gmail.com
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте!
+Сообщаем, что у нашей компании изменились банковские реквизиты. Просим оплатить счёт № 418 по новым реквизитам,
+старый счёт закрыт. Новые реквизиты во вложении.
+Главный бухгалтер
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Реквизиты.pdf"
+Content-Disposition: attachment; filename="Реквизиты.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

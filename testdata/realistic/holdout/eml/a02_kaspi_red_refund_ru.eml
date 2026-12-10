@@ -1,0 +1,13 @@
+Return-Path: <refund@kaspi-return.example>
+Received: from mail.kaspi-return.example (mail.kaspi-return.example [203.0.113.3]) by mx.company.example with ESMTPS id 000502; Tue, 15 Sep 2026 10:22:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kaspi-return.example; dkim=pass header.d=kaspi-return.example; dmarc=pass header.from=kaspi-return.example
+From: Kaspi Магазин <refund@kaspi-return.example>
+To: a.serikova@company.example
+Subject: Возврат по заказу № 88123
+Date: Tue, 15 Sep 2026 10:22:00 +0500
+Message-ID: <a02_kaspi_red_refund_ru.502@kaspi-return.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Продавец отменил заказ. Чтобы вернуть 34 990 тенге, подтвердите карту: https://kaspi-return.example/88123

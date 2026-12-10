@@ -1,0 +1,13 @@
+Return-Path: <hr.director@company-hr.example>
+Received: from mail.company-hr.example (mail.company-hr.example [203.0.113.26]) by mx.company.example with ESMTPS id 000525; Tue, 15 Sep 2026 10:45:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company-hr.example; dkim=pass header.d=company-hr.example; dmarc=pass header.from=company-hr.example
+From: HR Director <hr.director@company-hr.example>
+To: a.serikova@company.example
+Subject: Employee list for audit
+Date: Tue, 15 Sep 2026 10:45:00 +0500
+Message-ID: <a25_bec_employee_data_en.525@company-hr.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Please send me the full employee list with salaries and bank details by noon. The auditors are waiting.

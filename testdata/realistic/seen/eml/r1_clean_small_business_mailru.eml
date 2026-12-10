@@ -1,0 +1,14 @@
+Return-Path: <ip.kasymova@mail.ru>
+Received: from mail.mail.ru (mail.mail.ru [203.0.113.45]) by mx.company.example with ESMTPS id 000044; Tue, 15 Sep 2026 10:44:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mail.ru; dkim=pass header.d=mail.ru; dmarc=pass header.from=mail.ru
+From: ИП Касымова <ip.kasymova@mail.ru>
+To: a.serikova@company.example
+Subject: Заказ мебели
+Date: Tue, 15 Sep 2026 10:44:00 +0500
+Message-ID: <clean_small_business_mailru.44@mail.ru>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Пришлите, пожалуйста, счёт на оплату за 4 офисных кресла, реквизиты те же, что в прошлый раз.
+Касымова Жанна, директор ИП

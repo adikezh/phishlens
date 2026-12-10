@@ -1,0 +1,15 @@
+Return-Path: <x81@relay-node.example>
+Received: from mail.relay-node.example (mail.relay-node.example [203.0.113.25]) by mx.company.example with ESMTPS id 000024; Tue, 15 Sep 2026 10:24:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=relay-node.example; dkim=pass header.d=relay-node.example; dmarc=pass header.from=relay-node.example
+From: Anonymous <x81@relay-node.example>
+To: a.serikova@company.example
+Subject: I know what you did
+Date: Tue, 15 Sep 2026 10:24:00 +0500
+Message-ID: <extortion_video_en.24@relay-node.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+I have had access to your device for several months. I recorded a video of you through the webcam.
+Send 900 USD in Bitcoin to bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh within 48 hours
+or I will send the video to all your contacts. Do not go to the police.

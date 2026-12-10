@@ -1,0 +1,27 @@
+Return-Path: <support@regdomain.example>
+Received: from mail.regdomain.example (mail.regdomain.example [203.0.113.54]) by mx.company.example with ESMTPS id 000553; Tue, 15 Sep 2026 10:13:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=regdomain.example; dkim=pass header.d=regdomain.example; dmarc=pass header.from=regdomain.example
+From: RegDomain <support@regdomain.example>
+To: a.serikova@company.example
+Subject: Renewal receipt
+Date: Tue, 15 Sep 2026 10:13:00 +0500
+Message-ID: <c13_domain_registrar_en.553@regdomain.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Domain company.example was renewed until 12 October 2027. Invoice attached.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="invoice.pdf"
+Content-Disposition: attachment; filename="invoice.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

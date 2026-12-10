@@ -1,0 +1,15 @@
+Return-Path: <pay@olx-dostavka.example>
+Received: from mail.olx-dostavka.example (mail.olx-dostavka.example [203.0.113.11]) by mx.company.example with ESMTPS id 000010; Tue, 15 Sep 2026 10:10:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=olx-dostavka.example; dkim=pass header.d=olx-dostavka.example; dmarc=pass header.from=olx-dostavka.example
+From: OLX Доставка <pay@olx-dostavka.example>
+To: a.serikova@company.example
+Subject: Покупатель оплатил ваш товар
+Date: Tue, 15 Sep 2026 10:10:00 +0500
+Message-ID: <phish_olx_delivery_ru.10@olx-dostavka.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ваш товар «Коляска детская» оплачен покупателем.
+Чтобы получить деньги, укажите карту для зачисления: https://olx-dostavka.example/get/55120
+Потребуется номер карты, срок действия и CVV.

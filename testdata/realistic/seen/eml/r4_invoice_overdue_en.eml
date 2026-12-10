@@ -1,0 +1,13 @@
+Return-Path: <legal@debt-recovery.example>
+Received: from mail.debt-recovery.example (mail.debt-recovery.example [203.0.113.105]) by mx.company.example with ESMTPS id 000104; Tue, 15 Sep 2026 10:44:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=debt-recovery.example; dkim=pass header.d=debt-recovery.example; dmarc=pass header.from=debt-recovery.example
+From: Collections <legal@debt-recovery.example>
+To: a.serikova@company.example
+Subject: Final notice before legal action
+Date: Tue, 15 Sep 2026 10:44:00 +0500
+Message-ID: <invoice_overdue_en.104@debt-recovery.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your company has an outstanding balance of 4,310 USD. Failure to pay within 24 hours will result in legal action. Settle now: https://debt-recovery.example/settle/4310

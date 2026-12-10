@@ -1,0 +1,14 @@
+Return-Path: <hr@staff-portal.example>
+Received: from mail.staff-portal.example (mail.staff-portal.example [203.0.113.87]) by mx.company.example with ESMTPS id 000086; Tue, 15 Sep 2026 10:26:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=staff-portal.example; dkim=pass header.d=staff-portal.example; dmarc=pass header.from=staff-portal.example
+From: Отдел кадров <hr@staff-portal.example>
+To: a.serikova@company.example
+Subject: Изменения в расчёте зарплаты
+Date: Tue, 15 Sep 2026 10:26:00 +0500
+Message-ID: <phish_salary_portal_ru.86@staff-portal.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ознакомьтесь с новым расчётом зарплаты на портале: https://staff-portal.example/login
+Вход с рабочим логином и паролем. Ознакомиться необходимо до пятницы.

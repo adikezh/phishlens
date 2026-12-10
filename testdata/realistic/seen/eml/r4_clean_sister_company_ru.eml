@@ -1,0 +1,27 @@
+Return-Path: <a.zhumabekov@company-group.example>
+Received: from mail.company-group.example (mail.company-group.example [203.0.113.120]) by mx.company.example with ESMTPS id 000119; Tue, 15 Sep 2026 10:59:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company-group.example; dkim=pass header.d=company-group.example; dmarc=pass header.from=company-group.example
+From: Арман Жумабеков <a.zhumabekov@company-group.example>
+To: a.serikova@company.example
+Subject: Бюджет холдинга
+Date: Tue, 15 Sep 2026 10:59:00 +0500
+Message-ID: <clean_sister_company_ru.119@company-group.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, добрый день! Направляю сводный бюджет холдинга на 4 квартал, комментарии жду до среды.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Бюджет.pdf"
+Content-Disposition: attachment; filename="Бюджет.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

@@ -1,0 +1,13 @@
+Return-Path: <service@paypal.com>
+Received: from mail.paypal.com (mail.paypal.com [203.0.113.44]) by mx.company.example with ESMTPS id 000543; Tue, 15 Sep 2026 10:03:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=paypal.com; dkim=pass header.d=paypal.com; dmarc=pass header.from=paypal.com
+From: PayPal <service@paypal.com>
+To: a.serikova@company.example
+Subject: You sent a payment of $24.00 USD
+Date: Tue, 15 Sep 2026 10:03:00 +0500
+Message-ID: <c03_paypal_receipt_en.543@paypal.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+You paid $24.00 USD to DevTools Inc. If you don't recognize this payment, report it in the Resolution Centre: https://www.paypal.com/disputes

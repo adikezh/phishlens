@@ -1,0 +1,13 @@
+Return-Path: <service@halyk-mobile.example>
+Received: from mail.halyk-mobile.example (mail.halyk-mobile.example [203.0.113.2]) by mx.company.example with ESMTPS id 000501; Tue, 15 Sep 2026 10:21:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=halyk-mobile.example; dkim=pass header.d=halyk-mobile.example; dmarc=pass header.from=halyk-mobile.example
+From: Halyk <service@halyk-mobile.example>
+To: a.serikova@company.example
+Subject: Обновите приложение Homebank
+Date: Tue, 15 Sep 2026 10:21:00 +0500
+Message-ID: <a01_halyk_app_update_ru.501@halyk-mobile.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Старая версия приложения перестанет работать 20 сентября. Установите обновление: https://halyk-mobile.example/update

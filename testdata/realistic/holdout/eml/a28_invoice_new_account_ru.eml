@@ -1,0 +1,28 @@
+Return-Path: <raschet@kaz-trans.example>
+Received: from mail.kaz-trans.example (mail.kaz-trans.example [203.0.113.29]) by mx.company.example with ESMTPS id 000528; Tue, 15 Sep 2026 10:48:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kaz-trans.example; dkim=pass header.d=kaz-trans.example; dmarc=pass header.from=kaz-trans.example
+From: Айнур, отдел расчётов <raschet@kaz-trans.example>
+To: a.serikova@company.example
+Subject: Счёт № 901
+Date: Tue, 15 Sep 2026 10:48:00 +0500
+Message-ID: <a28_invoice_new_account_ru.528@kaz-trans.example>
+MIME-Version: 1.0
+Reply-To: kaztrans.raschet@mail.ru
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Во вложении счёт за перевозку. Обратите внимание, что с этого месяца оплата принимается на новый расчётный счёт.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Счет_901.pdf"
+Content-Disposition: attachment; filename="Счет_901.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

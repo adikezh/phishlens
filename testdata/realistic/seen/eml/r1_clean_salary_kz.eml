@@ -1,0 +1,15 @@
+Return-Path: <hr@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.41]) by mx.company.example with ESMTPS id 000040; Tue, 15 Sep 2026 10:40:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Кадр бөлімі <hr@company.example>
+To: all@company.example
+Subject: Жалақы туралы
+Date: Tue, 15 Sep 2026 10:40:00 +0500
+Message-ID: <clean_salary_kz.40@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Құрметті әріптестер!
+Қыркүйек айының жалақысы 30 қыркүйекте төленеді. Салық шегерімдері бойынша сұрақтарды бухгалтерияға қойыңыз.
+Құрметпен, кадр бөлімі

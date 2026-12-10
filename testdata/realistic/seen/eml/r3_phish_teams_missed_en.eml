@@ -1,0 +1,13 @@
+Return-Path: <no-reply@teams-notify.example>
+Received: from mail.teams-notify.example (mail.teams-notify.example [203.0.113.76]) by mx.company.example with ESMTPS id 000075; Tue, 15 Sep 2026 10:15:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=teams-notify.example; dkim=pass header.d=teams-notify.example; dmarc=pass header.from=teams-notify.example
+From: Microsoft Teams <no-reply@teams-notify.example>
+To: a.serikova@company.example
+Subject: You have 3 missed messages
+Date: Tue, 15 Sep 2026 10:15:00 +0500
+Message-ID: <phish_teams_missed_en.75@teams-notify.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your teammates are trying to reach you in Microsoft Teams. Read messages: https://teams-notify.example/r/88

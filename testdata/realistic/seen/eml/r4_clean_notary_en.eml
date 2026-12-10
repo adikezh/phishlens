@@ -1,0 +1,27 @@
+Return-Path: <m.lopez@lopez-partners.example>
+Received: from mail.lopez-partners.example (mail.lopez-partners.example [203.0.113.116]) by mx.company.example with ESMTPS id 000115; Tue, 15 Sep 2026 10:55:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=lopez-partners.example; dkim=pass header.d=lopez-partners.example; dmarc=pass header.from=lopez-partners.example
+From: Maria Lopez <m.lopez@lopez-partners.example>
+To: a.serikova@company.example
+Subject: NDA for signature
+Date: Tue, 15 Sep 2026 10:55:00 +0500
+Message-ID: <clean_notary_en.115@lopez-partners.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi Asel, please find the NDA attached. Kindly sign and return a scanned copy at your convenience. Best regards, Maria
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="NDA.pdf"
+Content-Disposition: attachment; filename="NDA.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

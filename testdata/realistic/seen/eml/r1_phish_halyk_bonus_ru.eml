@@ -1,0 +1,16 @@
+Return-Path: <info@halyk-bonus.example>
+Received: from mail.halyk-bonus.example (mail.halyk-bonus.example [203.0.113.2]) by mx.company.example with ESMTPS id 000001; Tue, 15 Sep 2026 10:01:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=halyk-bonus.example; dkim=pass header.d=halyk-bonus.example; dmarc=pass header.from=halyk-bonus.example
+From: Halyk Bank <info@halyk-bonus.example>
+To: a.serikova@company.example
+Subject: Вам начислен бонус 45 000 тенге
+Date: Tue, 15 Sep 2026 10:01:00 +0500
+Message-ID: <phish_halyk_bonus_ru.1@halyk-bonus.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте!
+В рамках программы лояльности Halyk Bank вам начислено 45 000 бонусных тенге.
+Чтобы получить бонус, войдите в Homebank по ссылке: https://halyk-bonus.example/login
+С уважением, команда Halyk Bank

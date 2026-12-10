@@ -1,0 +1,27 @@
+Return-Path: <kanc@sud-doc.example>
+Received: from mail.sud-doc.example (mail.sud-doc.example [203.0.113.33]) by mx.company.example with ESMTPS id 000532; Tue, 15 Sep 2026 10:52:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=sud-doc.example; dkim=pass header.d=sud-doc.example; dmarc=pass header.from=sud-doc.example
+From: Канцелярия суда <kanc@sud-doc.example>
+To: a.serikova@company.example
+Subject: Определение суда
+Date: Tue, 15 Sep 2026 10:52:00 +0500
+Message-ID: <a32_zip_js_court_ru.532@sud-doc.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Направляем определение суда по делу № 2-1845/26.
+
+--=_phishlens_realistic
+Content-Type: application/zip; name="Определение.zip"
+Content-Disposition: attachment; filename="Определение.zip"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAgAAABIIV1G0YswCAAAAAgAAAAZAAAA0J7Qv9GA0LXQtNC10LvQtdC90LjQtS5qcy8v
+IGluZXJ0UEsBAhQAFAAACAAAAEghXUbRizAIAAAACAAAABkAAAAAAAAAAAAAAIABAAAAANCe0L/R
+gNC10LTQtdC70LXQvdC40LUuanNQSwUGAAAAAAEAAQBHAAAAPwAAAAAA
+
+--=_phishlens_realistic--

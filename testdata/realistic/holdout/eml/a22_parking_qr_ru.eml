@@ -1,0 +1,13 @@
+Return-Path: <info@parking-oplata.example>
+Received: from mail.parking-oplata.example (mail.parking-oplata.example [203.0.113.23]) by mx.company.example with ESMTPS id 000522; Tue, 15 Sep 2026 10:42:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=parking-oplata.example; dkim=pass header.d=parking-oplata.example; dmarc=pass header.from=parking-oplata.example
+From: Парковка <info@parking-oplata.example>
+To: a.serikova@company.example
+Subject: Неоплаченная парковка
+Date: Tue, 15 Sep 2026 10:42:00 +0500
+Message-ID: <a22_parking_qr_ru.522@parking-oplata.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+За вашим автомобилем числится неоплаченная парковка 700 тенге. Оплатите сегодня, чтобы избежать штрафа: https://parking-oplata.example/pay

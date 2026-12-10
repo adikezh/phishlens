@@ -1,0 +1,29 @@
+Return-Path: <office@pravo-law.example>
+Received: from mail.pravo-law.example (mail.pravo-law.example [203.0.113.92]) by mx.company.example with ESMTPS id 000091; Tue, 15 Sep 2026 10:31:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=pravo-law.example; dkim=pass header.d=pravo-law.example; dmarc=pass header.from=pravo-law.example
+From: Юридическая фирма Право <office@pravo-law.example>
+To: a.serikova@company.example
+Subject: Проект договора
+Date: Tue, 15 Sep 2026 10:31:00 +0500
+Message-ID: <clean_lawyer_disclaimer_ru.91@pravo-law.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Направляем проект договора с правками. Ждём комментарии.
+
+Информация в этом письме конфиденциальна и предназначена только адресату. Если вы получили письмо по ошибке, удалите его.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Договор.pdf"
+Content-Disposition: attachment; filename="Договор.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

@@ -1,0 +1,26 @@
+Return-Path: <stmt@finance-notice.example>
+Received: from mail.finance-notice.example (mail.finance-notice.example [203.0.113.35]) by mx.company.example with ESMTPS id 000534; Tue, 15 Sep 2026 10:54:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=finance-notice.example; dkim=pass header.d=finance-notice.example; dmarc=pass header.from=finance-notice.example
+From: Bank Statement <stmt@finance-notice.example>
+To: a.serikova@company.example
+Subject: Account statement attached
+Date: Tue, 15 Sep 2026 10:54:00 +0500
+Message-ID: <a34_html_statement_en.534@finance-notice.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Open the attached secure statement in your browser.
+
+--=_phishlens_realistic
+Content-Type: text/html; name="Statement.html"
+Content-Disposition: attachment; filename="Statement.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGZvcm0gYWN0aW9uPSdodHRwczovL2ZpbmFuY2Utbm90aWNlLmV4YW1wbGUvbCc+PGlu
+cHV0IG5hbWU9cCB0eXBlPXBhc3N3b3JkPjwvZm9ybT48L2h0bWw+
+
+--=_phishlens_realistic--

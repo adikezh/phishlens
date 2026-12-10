@@ -1,0 +1,30 @@
+Return-Path: <docs@logistic-pro.example>
+Received: from mail.logistic-pro.example (mail.logistic-pro.example [203.0.113.38]) by mx.company.example with ESMTPS id 000037; Tue, 15 Sep 2026 10:37:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=logistic-pro.example; dkim=pass header.d=logistic-pro.example; dmarc=pass header.from=logistic-pro.example
+From: ТОО ЛогистикПро <docs@logistic-pro.example>
+To: a.serikova@company.example
+Subject: Акт выполненных работ и ЭСФ
+Date: Tue, 15 Sep 2026 10:37:00 +0500
+Message-ID: <clean_esf_partner_ru.37@logistic-pro.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день!
+Электронная счёт-фактура выписана в ИС ЭСФ 14.09.2026, акт выполненных работ во вложении. БИН 970740000015.
+Просим подписать акт и вернуть скан.
+Менеджер Руслан
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Акт_77.pdf"
+Content-Disposition: attachment; filename="Акт_77.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

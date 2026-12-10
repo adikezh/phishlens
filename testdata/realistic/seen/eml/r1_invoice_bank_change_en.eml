@@ -1,0 +1,17 @@
+Return-Path: <ar@nordic-parts.example>
+Received: from mail.nordic-parts.example (mail.nordic-parts.example [203.0.113.24]) by mx.company.example with ESMTPS id 000023; Tue, 15 Sep 2026 10:23:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=nordic-parts.example; dkim=pass header.d=nordic-parts.example; dmarc=pass header.from=nordic-parts.example
+From: Nordic Parts AR <ar@nordic-parts.example>
+To: a.serikova@company.example
+Subject: Updated remittance information
+Date: Tue, 15 Sep 2026 10:23:00 +0500
+Message-ID: <invoice_bank_change_en.23@nordic-parts.example>
+MIME-Version: 1.0
+Reply-To: nordicparts.ar@outlook.com
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hello,
+Please note we have changed our bank. All outstanding invoices should be paid to the new account below.
+Kindly confirm by reply, and disregard the account shown on the previous invoice.
+IBAN KZ75125KZT1001300335

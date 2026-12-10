@@ -1,0 +1,13 @@
+Return-Path: <info@kolesa-moder.example>
+Received: from mail.kolesa-moder.example (mail.kolesa-moder.example [203.0.113.85]) by mx.company.example with ESMTPS id 000084; Tue, 15 Sep 2026 10:24:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kolesa-moder.example; dkim=pass header.d=kolesa-moder.example; dmarc=pass header.from=kolesa-moder.example
+From: Kolesa.kz <info@kolesa-moder.example>
+To: a.serikova@company.example
+Subject: Ваше объявление заблокировано
+Date: Tue, 15 Sep 2026 10:24:00 +0500
+Message-ID: <phish_kolesa_blocked_ru.84@kolesa-moder.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Объявление снято с публикации. Подтвердите личность, чтобы восстановить: https://kolesa-moder.example/verify

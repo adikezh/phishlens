@@ -1,0 +1,13 @@
+Return-Path: <info@halykbank.kz>
+Received: from mail.halykbank.kz (mail.halykbank.kz [203.0.113.43]) by mx.company.example with ESMTPS id 000542; Tue, 15 Sep 2026 10:02:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=halykbank.kz; dkim=pass header.d=halykbank.kz; dmarc=pass header.from=halykbank.kz
+From: Halyk Bank <info@halykbank.kz>
+To: a.serikova@company.example
+Subject: Срок действия карты истекает
+Date: Tue, 15 Sep 2026 10:02:00 +0500
+Message-ID: <c02_halyk_card_expiry_ru.542@halykbank.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Срок действия вашей карты истекает в октябре. Новую карту можно заказать в Homebank: https://halykbank.kz/cards

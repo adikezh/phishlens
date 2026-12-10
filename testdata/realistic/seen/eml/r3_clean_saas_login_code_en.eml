@@ -1,0 +1,13 @@
+Return-Path: <login@notes-app.example>
+Received: from mail.notes-app.example (mail.notes-app.example [203.0.113.93]) by mx.company.example with ESMTPS id 000092; Tue, 15 Sep 2026 10:32:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=notes-app.example; dkim=pass header.d=notes-app.example; dmarc=pass header.from=notes-app.example
+From: Notes App <login@notes-app.example>
+To: a.serikova@company.example
+Subject: Your login code
+Date: Tue, 15 Sep 2026 10:32:00 +0500
+Message-ID: <clean_saas_login_code_en.92@notes-app.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your login code is 481 220. Enter it on the sign-in page. If you didn't try to log in, you can ignore this email.

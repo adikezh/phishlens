@@ -1,0 +1,15 @@
+Return-Path: <marina.k@mail.ru>
+Received: from mail.mail.ru (mail.mail.ru [203.0.113.13]) by mx.company.example with ESMTPS id 000012; Tue, 15 Sep 2026 10:12:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mail.ru; dkim=pass header.d=mail.ru; dmarc=pass header.from=mail.ru
+From: Марина <marina.k@mail.ru>
+To: a.serikova@company.example
+Subject: Привет, помоги пожалуйста
+Date: Tue, 15 Sep 2026 10:12:00 +0500
+Message-ID: <phish_vote_shortlink_ru.12@mail.ru>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Привет! Моя племянница участвует в конкурсе рисунков, проголосуй за неё пожалуйста:
+https://clck.ru/3Fxxxx
+Там нужно войти через Telegram, придёт код, введи его на странице. Спасибо огромное!

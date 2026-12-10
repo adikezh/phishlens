@@ -1,0 +1,14 @@
+Return-Path: <buh@altyn-sauda.example>
+Received: from mail.altyn-sauda.example (mail.altyn-sauda.example [203.0.113.80]) by mx.company.example with ESMTPS id 000079; Tue, 15 Sep 2026 10:19:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=altyn-sauda.example; dkim=pass header.d=altyn-sauda.example; dmarc=pass header.from=altyn-sauda.example
+From: Алтын Сауда ЖШС <buh@altyn-sauda.example>
+To: a.serikova@company.example
+Subject: Реквизиттер өзгерді
+Date: Tue, 15 Sep 2026 10:19:00 +0500
+Message-ID: <invoice_bank_change_kz.79@altyn-sauda.example>
+MIME-Version: 1.0
+Reply-To: altynsauda.buh@gmail.com
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Сәлеметсіз бе! Біздің банк реквизиттеріміз өзгерді, келесі төлемді жаңа реквизиттерге аударуыңызды сұраймыз.

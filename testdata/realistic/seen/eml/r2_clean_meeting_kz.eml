@@ -1,0 +1,14 @@
+Return-Path: <a.serikova@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.73]) by mx.company.example with ESMTPS id 000072; Tue, 15 Sep 2026 10:12:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Айгүл Серікова <a.serikova@company.example>
+To: all@company.example
+Subject: Жиналыс туралы
+Date: Tue, 15 Sep 2026 10:12:00 +0500
+Message-ID: <clean_meeting_kz.72@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Құрметті әріптестер! Ертең сағат 10:00-де бюджет бойынша жиналыс болады.
+Төлем кестесін алдын ала қарап шығыңыздар. Рахмет!

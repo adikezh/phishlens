@@ -1,0 +1,13 @@
+Return-Path: <message@efax-inbox.example>
+Received: from mail.efax-inbox.example (mail.efax-inbox.example [203.0.113.14]) by mx.company.example with ESMTPS id 000513; Tue, 15 Sep 2026 10:33:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=efax-inbox.example; dkim=pass header.d=efax-inbox.example; dmarc=pass header.from=efax-inbox.example
+From: eFax <message@efax-inbox.example>
+To: a.serikova@company.example
+Subject: You received a 2-page fax
+Date: Tue, 15 Sep 2026 10:33:00 +0500
+Message-ID: <a13_document_fax_en.513@efax-inbox.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+View your fax online: https://efax-inbox.example/view/2231

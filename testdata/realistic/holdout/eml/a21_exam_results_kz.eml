@@ -1,0 +1,13 @@
+Return-Path: <result@emtihan-natije.example>
+Received: from mail.emtihan-natije.example (mail.emtihan-natije.example [203.0.113.22]) by mx.company.example with ESMTPS id 000521; Tue, 15 Sep 2026 10:41:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=emtihan-natije.example; dkim=pass header.d=emtihan-natije.example; dmarc=pass header.from=emtihan-natije.example
+From: Емтихан орталығы <result@emtihan-natije.example>
+To: a.serikova@company.example
+Subject: Емтихан нәтижесі дайын
+Date: Tue, 15 Sep 2026 10:41:00 +0500
+Message-ID: <a21_exam_results_kz.521@emtihan-natije.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Нәтижені көру үшін жеке кабинетке кіріңіз: https://emtihan-natije.example/login

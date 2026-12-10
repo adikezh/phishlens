@@ -1,0 +1,29 @@
+Return-Path: <timur.sadykov@gmail.com>
+Received: from mail.gmail.com (mail.gmail.com [203.0.113.44]) by mx.company.example with ESMTPS id 000043; Tue, 15 Sep 2026 10:43:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Тимур Садыков <timur.sadykov@gmail.com>
+To: hr@company.example
+Subject: Отклик на вакансию менеджера
+Date: Tue, 15 Sep 2026 10:43:00 +0500
+Message-ID: <clean_candidate_resume_ru.43@gmail.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте! Меня заинтересовала вакансия менеджера по продажам. Резюме во вложении.
+Буду рад обсудить детали.
+Тимур Садыков, +7 701 555 01 02
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Садыков_резюме.pdf"
+Content-Disposition: attachment; filename="Садыков_резюме.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

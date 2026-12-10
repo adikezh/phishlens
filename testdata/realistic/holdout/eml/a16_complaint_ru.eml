@@ -1,0 +1,13 @@
+Return-Path: <claims@claims-center.example>
+Received: from mail.claims-center.example (mail.claims-center.example [203.0.113.17]) by mx.company.example with ESMTPS id 000516; Tue, 15 Sep 2026 10:36:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=claims-center.example; dkim=pass header.d=claims-center.example; dmarc=pass header.from=claims-center.example
+From: Отдел жалоб <claims@claims-center.example>
+To: a.serikova@company.example
+Subject: На вас поступила жалоба
+Date: Tue, 15 Sep 2026 10:36:00 +0500
+Message-ID: <a16_complaint_ru.516@claims-center.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Клиент подал жалобу на ваши действия. Ознакомьтесь с текстом и дайте объяснения до завтра: https://claims-center.example/case/551

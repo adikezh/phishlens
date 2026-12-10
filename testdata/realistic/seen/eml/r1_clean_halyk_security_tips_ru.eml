@@ -1,0 +1,16 @@
+Return-Path: <info@halykbank.kz>
+Received: from mail.halykbank.kz (mail.halykbank.kz [203.0.113.28]) by mx.company.example with ESMTPS id 000027; Tue, 15 Sep 2026 10:27:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=halykbank.kz; dkim=pass header.d=halykbank.kz; dmarc=pass header.from=halykbank.kz
+From: Halyk Bank <info@halykbank.kz>
+To: a.serikova@company.example
+Subject: Как защитить карту от мошенников
+Date: Tue, 15 Sep 2026 10:27:00 +0500
+Message-ID: <clean_halyk_security_tips_ru.27@halykbank.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте, Айгерим!
+Напоминаем: банк никогда не запрашивает пароль, CVV, номер карты целиком и код из SMS.
+Если вам звонят и просят срочно перевести деньги, положите трубку и позвоните нам по номеру 7111.
+Подробнее: https://halykbank.kz/security

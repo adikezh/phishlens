@@ -1,0 +1,14 @@
+Return-Path: <credit@forte-online.example>
+Received: from mail.forte-online.example (mail.forte-online.example [203.0.113.77]) by mx.company.example with ESMTPS id 000076; Tue, 15 Sep 2026 10:16:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=forte-online.example; dkim=pass header.d=forte-online.example; dmarc=pass header.from=forte-online.example
+From: ForteBank <credit@forte-online.example>
+To: a.serikova@company.example
+Subject: Вам одобрен кредит
+Date: Tue, 15 Sep 2026 10:16:00 +0500
+Message-ID: <phish_forte_loan_ru.76@forte-online.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Вам предварительно одобрен кредит 2 000 000 тенге. Оформите за 5 минут: https://forte-online.example/apply
+Понадобится ИИН и номер карты.

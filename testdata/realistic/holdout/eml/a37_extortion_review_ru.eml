@@ -1,0 +1,13 @@
+Return-Path: <anon@relay-node.example>
+Received: from mail.relay-node.example (mail.relay-node.example [203.0.113.38]) by mx.company.example with ESMTPS id 000537; Tue, 15 Sep 2026 10:57:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=relay-node.example; dkim=pass header.d=relay-node.example; dmarc=pass header.from=relay-node.example
+From: Аноним <anon@relay-node.example>
+To: a.serikova@company.example
+Subject: Отзывы о вашей компании
+Date: Tue, 15 Sep 2026 10:57:00 +0500
+Message-ID: <a37_extortion_review_ru.537@relay-node.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+У нас готово 200 негативных отзывов о вашей компании. Чтобы мы их не публиковали, отправьте 300 USDT на кошелёк TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE.

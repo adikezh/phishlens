@@ -1,0 +1,13 @@
+Return-Path: <m.grant@grant-legal.example>
+Received: from mail.grant-legal.example (mail.grant-legal.example [203.0.113.103]) by mx.company.example with ESMTPS id 000102; Tue, 15 Sep 2026 10:42:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=grant-legal.example; dkim=pass header.d=grant-legal.example; dmarc=pass header.from=grant-legal.example
+From: Michael Grant <m.grant@grant-legal.example>
+To: a.serikova@company.example
+Subject: Confidential matter
+Date: Tue, 15 Sep 2026 10:42:00 +0500
+Message-ID: <bec_acquisition_en.102@grant-legal.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Asel, I am the outside counsel on an acquisition your CEO has asked you to assist with. This must remain strictly confidential. Please let me know the current balance available for a transfer today.

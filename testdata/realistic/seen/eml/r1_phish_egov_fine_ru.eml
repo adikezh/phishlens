@@ -1,0 +1,15 @@
+Return-Path: <noreply@egov-notice.example>
+Received: from mail.egov-notice.example (mail.egov-notice.example [203.0.113.3]) by mx.company.example with ESMTPS id 000002; Tue, 15 Sep 2026 10:02:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=egov-notice.example; dkim=pass header.d=egov-notice.example; dmarc=pass header.from=egov-notice.example
+From: eGov.kz <noreply@egov-notice.example>
+To: a.serikova@company.example
+Subject: Уведомление об административном штрафе
+Date: Tue, 15 Sep 2026 10:02:00 +0500
+Message-ID: <phish_egov_fine_ru.2@egov-notice.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+На ваше имя зарегистрирован административный штраф за нарушение ПДД.
+При оплате в течение 7 дней действует скидка 50%.
+Просмотреть фото нарушения и оплатить: https://egov-notice.example/fines/83921

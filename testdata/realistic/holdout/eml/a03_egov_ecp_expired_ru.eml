@@ -1,0 +1,14 @@
+Return-Path: <noreply@pki-gov.example>
+Received: from mail.pki-gov.example (mail.pki-gov.example [203.0.113.4]) by mx.company.example with ESMTPS id 000503; Tue, 15 Sep 2026 10:23:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=pki-gov.example; dkim=pass header.d=pki-gov.example; dmarc=pass header.from=pki-gov.example
+From: НУЦ РК <noreply@pki-gov.example>
+To: a.serikova@company.example
+Subject: Срок действия ЭЦП истекает
+Date: Tue, 15 Sep 2026 10:23:00 +0500
+Message-ID: <a03_egov_ecp_expired_ru.503@pki-gov.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Срок действия вашей электронной подписи истекает через 2 дня. Продлить онлайн: https://pki-gov.example/renew
+Потребуется файл ключа и пароль к нему.

@@ -1,0 +1,15 @@
+Return-Path: <messages-noreply@linkedin.com>
+Received: from mail.linkedin.com (mail.linkedin.com [203.0.113.46]) by mx.company.example with ESMTPS id 000045; Tue, 15 Sep 2026 10:45:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=linkedin.com; dkim=pass header.d=linkedin.com; dmarc=pass header.from=linkedin.com
+From: LinkedIn <messages-noreply@linkedin.com>
+To: a.serikova@company.example
+Subject: You have 3 new notifications
+Date: Tue, 15 Sep 2026 10:45:00 +0500
+Message-ID: <clean_linkedin_en.45@linkedin.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi Asel, you have 3 new notifications and 1 invitation.
+See all: https://www.linkedin.com/notifications
+Unsubscribe: https://www.linkedin.com/e/unsubscribe

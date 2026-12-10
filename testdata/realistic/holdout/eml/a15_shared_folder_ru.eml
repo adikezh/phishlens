@@ -1,0 +1,13 @@
+Return-Path: <share@cloud-disk.example>
+Received: from mail.cloud-disk.example (mail.cloud-disk.example [203.0.113.16]) by mx.company.example with ESMTPS id 000515; Tue, 15 Sep 2026 10:35:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=cloud-disk.example; dkim=pass header.d=cloud-disk.example; dmarc=pass header.from=cloud-disk.example
+From: Облачный диск <share@cloud-disk.example>
+To: a.serikova@company.example
+Subject: С вами поделились папкой «Премии 2026»
+Date: Tue, 15 Sep 2026 10:35:00 +0500
+Message-ID: <a15_shared_folder_ru.515@cloud-disk.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Владелец: отдел кадров. Открыть папку: https://cloud-disk.example/s/premii

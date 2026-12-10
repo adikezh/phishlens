@@ -1,0 +1,13 @@
+Return-Path: <support@itpro-service.example>
+Received: from mail.itpro-service.example (mail.itpro-service.example [203.0.113.115]) by mx.company.example with ESMTPS id 000114; Tue, 15 Sep 2026 10:54:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=itpro-service.example; dkim=pass header.d=itpro-service.example; dmarc=pass header.from=itpro-service.example
+From: Сервис-деск АйТиПро <support@itpro-service.example>
+To: a.serikova@company.example
+Subject: Заявка № 4471 закрыта
+Date: Tue, 15 Sep 2026 10:54:00 +0500
+Message-ID: <clean_msp_external_ru.114@itpro-service.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Заявка № 4471 «Не печатает принтер» закрыта. Если проблема повторится, ответьте на это письмо.

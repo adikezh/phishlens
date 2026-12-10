@@ -1,0 +1,13 @@
+Return-Path: <it@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.94]) by mx.company.example with ESMTPS id 000093; Tue, 15 Sep 2026 10:33:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: IT бөлімі <it@company.example>
+To: all@company.example
+Subject: Пошта серверіндегі жұмыстар
+Date: Tue, 15 Sep 2026 10:33:00 +0500
+Message-ID: <clean_it_works_kz.93@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Құрметті әріптестер! Сенбіде пошта серверінде жоспарлы жұмыстар жүргізіледі, пошта 2 сағатқа қолжетімсіз болады.

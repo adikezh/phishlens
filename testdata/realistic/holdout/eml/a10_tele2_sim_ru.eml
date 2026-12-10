@@ -1,0 +1,13 @@
+Return-Path: <info@tele2-sim.example>
+Received: from mail.tele2-sim.example (mail.tele2-sim.example [203.0.113.11]) by mx.company.example with ESMTPS id 000510; Tue, 15 Sep 2026 10:30:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=tele2-sim.example; dkim=pass header.d=tele2-sim.example; dmarc=pass header.from=tele2-sim.example
+From: Tele2 <info@tele2-sim.example>
+To: a.serikova@company.example
+Subject: Подтвердите регистрацию SIM-карты
+Date: Tue, 15 Sep 2026 10:30:00 +0500
+Message-ID: <a10_tele2_sim_ru.510@tele2-sim.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+По новым правилам необходимо подтвердить владельца номера, иначе связь будет отключена: https://tele2-sim.example/confirm

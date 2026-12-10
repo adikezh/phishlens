@@ -1,0 +1,13 @@
+Return-Path: <noreply@booking.com>
+Received: from mail.booking.com (mail.booking.com [203.0.113.112]) by mx.company.example with ESMTPS id 000111; Tue, 15 Sep 2026 10:51:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=booking.com; dkim=pass header.d=booking.com; dmarc=pass header.from=booking.com
+From: Booking.com <noreply@booking.com>
+To: a.serikova@company.example
+Subject: Your booking is confirmed
+Date: Tue, 15 Sep 2026 10:51:00 +0500
+Message-ID: <clean_booking_real_en.111@booking.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thanks! Your booking in Almaty is confirmed. Free cancellation until 20 September. Manage your booking: https://www.booking.com/mybooking

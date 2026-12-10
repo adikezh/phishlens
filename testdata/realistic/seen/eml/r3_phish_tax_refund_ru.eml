@@ -1,0 +1,13 @@
+Return-Path: <info@nalog-vozvrat.example>
+Received: from mail.nalog-vozvrat.example (mail.nalog-vozvrat.example [203.0.113.78]) by mx.company.example with ESMTPS id 000077; Tue, 15 Sep 2026 10:17:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=nalog-vozvrat.example; dkim=pass header.d=nalog-vozvrat.example; dmarc=pass header.from=nalog-vozvrat.example
+From: Кабинет налогоплательщика <info@nalog-vozvrat.example>
+To: a.serikova@company.example
+Subject: Возврат излишне уплаченного налога
+Date: Tue, 15 Sep 2026 10:17:00 +0500
+Message-ID: <phish_tax_refund_ru.77@nalog-vozvrat.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+По итогам 2025 года вам положен возврат 48 300 тенге. Заполните форму и укажите карту для зачисления: https://nalog-vozvrat.example/form

@@ -1,0 +1,27 @@
+Return-Path: <legal@stroy-group.example>
+Received: from mail.stroy-group.example (mail.stroy-group.example [203.0.113.74]) by mx.company.example with ESMTPS id 000573; Tue, 15 Sep 2026 10:33:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=stroy-group.example; dkim=pass header.d=stroy-group.example; dmarc=pass header.from=stroy-group.example
+From: Юридический отдел <legal@stroy-group.example>
+To: a.serikova@company.example
+Subject: Претензия по договору № 14
+Date: Tue, 15 Sep 2026 10:33:00 +0500
+Message-ID: <c33_claim_real_ru.573@stroy-group.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Направляем претензию в связи с просрочкой поставки на 6 дней. Просим ответить в течение 10 рабочих дней. Оригинал отправлен почтой.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Претензия.pdf"
+Content-Disposition: attachment; filename="Претензия.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

@@ -1,0 +1,13 @@
+Return-Path: <info@kundelik-mektep.example>
+Received: from mail.kundelik-mektep.example (mail.kundelik-mektep.example [203.0.113.56]) by mx.company.example with ESMTPS id 000555; Tue, 15 Sep 2026 10:15:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kundelik-mektep.example; dkim=pass header.d=kundelik-mektep.example; dmarc=pass header.from=kundelik-mektep.example
+From: Күнделік <info@kundelik-mektep.example>
+To: a.serikova@company.example
+Subject: Балаңыздың апталық бағалары
+Date: Tue, 15 Sep 2026 10:15:00 +0500
+Message-ID: <c15_school_portal_kz.555@kundelik-mektep.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Апталық бағалар дайын. Жеке кабинетте қараңыз: https://kundelik-mektep.example/week

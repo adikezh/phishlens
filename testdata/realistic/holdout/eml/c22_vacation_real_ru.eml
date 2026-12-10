@@ -1,0 +1,13 @@
+Return-Path: <hr@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.63]) by mx.company.example with ESMTPS id 000562; Tue, 15 Sep 2026 10:22:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Отдел кадров <hr@company.example>
+To: all@company.example
+Subject: График отпусков на 2027 год
+Date: Tue, 15 Sep 2026 10:22:00 +0500
+Message-ID: <c22_vacation_real_ru.562@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Просьба проверить даты и подтвердить до пятницы: https://portal.company.example/vacation

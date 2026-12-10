@@ -1,0 +1,14 @@
+Return-Path: <igor@design-studio.example>
+Received: from mail.design-studio.example (mail.design-studio.example [203.0.113.79]) by mx.company.example with ESMTPS id 000578; Tue, 15 Sep 2026 10:38:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=design-studio.example; dkim=pass header.d=design-studio.example; dmarc=pass header.from=design-studio.example
+From: Игорь Цой <igor@design-studio.example>
+To: a.serikova@company.example
+Subject: Исходники логотипа
+Date: Tue, 15 Sep 2026 10:38:00 +0500
+Message-ID: <c38_archive_from_designer_ru.578@design-studio.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Исходники в архиве: https://design-studio.example/files/logo_src.zip
+Форматы AI и PDF.

@@ -25,7 +25,8 @@ customer pilot.
 ## Release gates still requiring external state
 
 - a licensed/public real-world corpus and a representative multilingual OCR
-  corpus; the current F1 gate uses 200 reproducible synthetic messages;
+  corpus; CI gates use 202 hand-written scenarios plus
+  pinned regression fixtures; real public mail is scored locally, see `corpus-provenance.md`;
 - a public HTTPS backend demo. The repository now publishes a static public
   landing through GitHub Pages; this is intentionally not counted as the
   running API demo. Registry publication is verified for the current

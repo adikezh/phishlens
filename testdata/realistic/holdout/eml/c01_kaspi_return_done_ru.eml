@@ -1,0 +1,13 @@
+Return-Path: <noreply@kaspi.kz>
+Received: from mail.kaspi.kz (mail.kaspi.kz [203.0.113.42]) by mx.company.example with ESMTPS id 000541; Tue, 15 Sep 2026 10:01:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kaspi.kz; dkim=pass header.d=kaspi.kz; dmarc=pass header.from=kaspi.kz
+From: Kaspi Магазин <noreply@kaspi.kz>
+To: a.serikova@company.example
+Subject: Возврат оформлен
+Date: Tue, 15 Sep 2026 10:01:00 +0500
+Message-ID: <c01_kaspi_return_done_ru.541@kaspi.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Возврат по заказу № 88123 на сумму 34 990 тенге оформлен. Деньги поступят на Kaspi Gold в течение 3 дней.

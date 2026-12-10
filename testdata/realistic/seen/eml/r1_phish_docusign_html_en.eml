@@ -1,0 +1,15 @@
+Return-Path: <dse@docs-sign.example>
+Received: from mail.docs-sign.example (mail.docs-sign.example [203.0.113.9]) by mx.company.example with ESMTPS id 000008; Tue, 15 Sep 2026 10:08:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=docs-sign.example; dkim=pass header.d=docs-sign.example; dmarc=pass header.from=docs-sign.example
+From: DocuSign <dse@docs-sign.example>
+To: a.serikova@company.example
+Subject: Please review and sign your document
+Date: Tue, 15 Sep 2026 10:08:00 +0500
+Message-ID: <phish_docusign_html_en.8@docs-sign.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<p>Your document has been completed and is ready for review.</p>
+<p><a href="https://docs-sign.example/view?id=18"><b>REVIEW DOCUMENT</b></a></p>
+<p>If the button does not work open <a href="https://docs-sign.example/x">https://www.docusign.com/sign/18</a></p>

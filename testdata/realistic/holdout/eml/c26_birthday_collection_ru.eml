@@ -1,0 +1,13 @@
+Return-Path: <a.satova@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.67]) by mx.company.example with ESMTPS id 000566; Tue, 15 Sep 2026 10:26:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Айгуль С. <a.satova@company.example>
+To: team@company.example
+Subject: Подарок Ержану
+Date: Tue, 15 Sep 2026 10:26:00 +0500
+Message-ID: <c26_birthday_collection_ru.566@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, собираем на подарок Ержану, по 3 000. Перевести можно мне на Kaspi или отдать наличными. Ему пока не говорите :)

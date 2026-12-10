@@ -33,8 +33,13 @@ jobs:
       - run: go test ./... -race -count=1
       - name: validate add-in artifacts
         run: python scripts/validate_addins.py
-      - name: eval corpus (F1 gate)
+      - name: regression fixtures (exact verdicts)
         run: go run ./cmd/phishlens eval --dir testdata/eml --expected testdata/expected --no-llm --min-f1 0.9
+      - name: realistic corpora (attacks found, false alarms)
+        run: |
+          go run ./cmd/phishlens eval --dir testdata/realistic/seen/eml --expected testdata/realistic/seen/expected --no-llm --min-recall 0.85 --max-fpr 0.02
+          # What rules alone achieve on lures they were not written for; the floor only stops regressions.
+          go run ./cmd/phishlens eval --dir testdata/realistic/holdout/eml --expected testdata/realistic/holdout/expected --no-llm --min-recall 0.4 --max-fpr 0.02
       - name: helm lint
         run: docker run --rm -v "$GITHUB_WORKSPACE/deploy/helm:/chart" alpine/helm:3.17.3 lint /chart
       - name: container build

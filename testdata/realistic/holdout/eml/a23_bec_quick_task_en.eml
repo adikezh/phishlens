@@ -1,0 +1,14 @@
+Return-Path: <robert.hale.office@gmail.com>
+Received: from mail.gmail.com (mail.gmail.com [203.0.113.24]) by mx.company.example with ESMTPS id 000523; Tue, 15 Sep 2026 10:43:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Robert Hale <robert.hale.office@gmail.com>
+To: a.serikova@company.example
+Subject: Quick task
+Date: Tue, 15 Sep 2026 10:43:00 +0500
+Message-ID: <a23_bec_quick_task_en.523@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi, are you at your desk? I need a quick favour, reply with your mobile number. I'm in meetings all day so text is best.
+Robert Hale, Managing Director

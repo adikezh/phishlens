@@ -1,0 +1,19 @@
+Return-Path: <bounce@mailer.example>
+Received: from mail.book-club.example (mail.book-club.example [203.0.113.32]) by mx.company.example with ESMTPS id 000031; Tue, 15 Sep 2026 10:31:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mailer.example; dkim=pass header.d=book-club.example; dmarc=pass header.from=book-club.example
+From: Книжный клуб <news@book-club.example>
+To: a.serikova@company.example
+Subject: Новинки сентября
+Date: Tue, 15 Sep 2026 10:31:00 +0500
+Message-ID: <clean_newsletter_esp_ru.31@book-club.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://book-club.example/unsubscribe>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<h1>Новинки сентября</h1><p>Собрали десять книг, которые стоит прочитать этой осенью.</p>
+<p><a href="https://book-club.example/september">Смотреть подборку</a></p>
+<p>Скидка 20% до конца дня по промокоду SEPT.</p>
+<p>Мы в сети: <a href="https://instagram.com/bookclub">Instagram</a>, <a href="https://t.me/bookclub">Telegram</a></p>
+<p><a href="https://book-club.example/unsubscribe">Отписаться от рассылки</a></p>
+<img src="https://track.mailer.example/o.gif" width="1" height="1">

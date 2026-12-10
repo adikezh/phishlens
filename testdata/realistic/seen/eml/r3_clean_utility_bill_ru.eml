@@ -1,0 +1,14 @@
+Return-Path: <bill@energo-sbyt.example>
+Received: from mail.energo-sbyt.example (mail.energo-sbyt.example [203.0.113.97]) by mx.company.example with ESMTPS id 000096; Tue, 15 Sep 2026 10:36:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=energo-sbyt.example; dkim=pass header.d=energo-sbyt.example; dmarc=pass header.from=energo-sbyt.example
+From: Энергосбыт <bill@energo-sbyt.example>
+To: a.serikova@company.example
+Subject: Счёт за электроэнергию
+Date: Tue, 15 Sep 2026 10:36:00 +0500
+Message-ID: <clean_utility_bill_ru.96@energo-sbyt.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Счёт за август: 8 420 тенге. Оплатить до 25 сентября: https://energo-sbyt.example/pay
+Лицевой счёт 1120045.

@@ -1,0 +1,13 @@
+Return-Path: <service@paypal-resolution.example>
+Received: from mail.paypal-resolution.example (mail.paypal-resolution.example [203.0.113.8]) by mx.company.example with ESMTPS id 000507; Tue, 15 Sep 2026 10:27:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=paypal-resolution.example; dkim=pass header.d=paypal-resolution.example; dmarc=pass header.from=paypal-resolution.example
+From: PayPal <service@paypal-resolution.example>
+To: a.serikova@company.example
+Subject: Your account access is limited
+Date: Tue, 15 Sep 2026 10:27:00 +0500
+Message-ID: <a07_paypal_hold_en.507@paypal-resolution.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We noticed unusual activity. Restore access by confirming your information: https://paypal-resolution.example/restore

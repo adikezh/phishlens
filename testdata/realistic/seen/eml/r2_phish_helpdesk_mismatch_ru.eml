@@ -1,0 +1,15 @@
+Return-Path: <help@it-desk.example>
+Received: from mail.it-desk.example (mail.it-desk.example [203.0.113.58]) by mx.company.example with ESMTPS id 000057; Tue, 15 Sep 2026 10:57:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=it-desk.example; dkim=pass header.d=it-desk.example; dmarc=pass header.from=it-desk.example
+From: Техподдержка <help@it-desk.example>
+To: a.serikova@company.example
+Subject: Отключение старой почты
+Date: Tue, 15 Sep 2026 10:57:00 +0500
+Message-ID: <phish_helpdesk_mismatch_ru.57@it-desk.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<p>Коллеги, старый почтовый сервер отключается в пятницу.</p>
+<p>Чтобы не потерять письма, перенесите ящик: <a href="https://it-desk.example/migrate">https://mail.company.example/migrate</a></p>
+<p>Понадобится ваш логин и пароль.</p>

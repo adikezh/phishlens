@@ -1,0 +1,15 @@
+Return-Path: <alerts@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.48]) by mx.company.example with ESMTPS id 000047; Tue, 15 Sep 2026 10:47:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Grafana <alerts@company.example>
+To: ops@company.example
+Subject: [FIRING] disk usage above 90%
+Date: Tue, 15 Sep 2026 10:47:00 +0500
+Message-ID: <clean_grafana_internal_en.47@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Alert: disk usage above 90% on db-02. Immediately check free space.
+Dashboard: http://10.0.0.5:3000/d/disk?orgId=1
+Silence: http://10.0.0.5:3000/alerting/silence

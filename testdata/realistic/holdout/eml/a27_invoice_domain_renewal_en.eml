@@ -1,0 +1,13 @@
+Return-Path: <billing@domain-renewals.example>
+Received: from mail.domain-renewals.example (mail.domain-renewals.example [203.0.113.28]) by mx.company.example with ESMTPS id 000527; Tue, 15 Sep 2026 10:47:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=domain-renewals.example; dkim=pass header.d=domain-renewals.example; dmarc=pass header.from=domain-renewals.example
+From: Domain Services <billing@domain-renewals.example>
+To: a.serikova@company.example
+Subject: Domain expiration notice
+Date: Tue, 15 Sep 2026 10:47:00 +0500
+Message-ID: <a27_invoice_domain_renewal_en.527@domain-renewals.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your domain company.example expires in 3 days. Failure to renew will result in loss of your website. Renew for $289: https://domain-renewals.example/pay

@@ -1,0 +1,13 @@
+Return-Path: <receipts@stripe.com>
+Received: from mail.stripe.com (mail.stripe.com [203.0.113.91]) by mx.company.example with ESMTPS id 000090; Tue, 15 Sep 2026 10:30:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=stripe.com; dkim=pass header.d=stripe.com; dmarc=pass header.from=stripe.com
+From: Stripe <receipts@stripe.com>
+To: a.serikova@company.example
+Subject: Your receipt from DevTools Inc.
+Date: Tue, 15 Sep 2026 10:30:00 +0500
+Message-ID: <clean_stripe_receipt_en.90@stripe.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Receipt #2031-5512. Amount paid $29.00. Payment method Visa 4242. View in browser: https://pay.stripe.com/receipts/abc

@@ -1,0 +1,13 @@
+Return-Path: <support@wa-support.example>
+Received: from mail.wa-support.example (mail.wa-support.example [203.0.113.82]) by mx.company.example with ESMTPS id 000081; Tue, 15 Sep 2026 10:21:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=wa-support.example; dkim=pass header.d=wa-support.example; dmarc=pass header.from=wa-support.example
+From: WhatsApp <support@wa-support.example>
+To: a.serikova@company.example
+Subject: Ваш аккаунт будет удалён
+Date: Tue, 15 Sep 2026 10:21:00 +0500
+Message-ID: <phish_whatsapp_delete_ru.81@wa-support.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+На ваш аккаунт поступили жалобы, он будет удалён через 24 часа. Отменить удаление: https://wa-support.example/cancel

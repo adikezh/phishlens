@@ -1,0 +1,13 @@
+Return-Path: <m.ospanova@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.34]) by mx.company.example with ESMTPS id 000033; Tue, 15 Sep 2026 10:33:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Мадина Оспанова <m.ospanova@company.example>
+To: a.serikova@company.example
+Subject: Обед
+Date: Tue, 15 Sep 2026 10:33:00 +0500
+Message-ID: <clean_lunch_kaspi_ru.33@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Девочки, кто вчера обедал, скиньте мне на Kaspi по 2 300, пожалуйста. Номер тот же. Спасибо!

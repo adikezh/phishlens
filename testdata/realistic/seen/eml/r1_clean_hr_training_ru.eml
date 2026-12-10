@@ -1,0 +1,15 @@
+Return-Path: <hr@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.37]) by mx.company.example with ESMTPS id 000036; Tue, 15 Sep 2026 10:36:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Отдел кадров <hr@company.example>
+To: a.serikova@company.example
+Subject: Сертификаты об обучении
+Date: Tue, 15 Sep 2026 10:36:00 +0500
+Message-ID: <clean_hr_training_ru.36@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, сертификаты о прохождении обучения по охране труда готовы, их можно забрать в кабинете 204.
+Оплата обучения проведена компанией, ничего доплачивать не нужно.
+Директор по персоналу Сауле Искакова

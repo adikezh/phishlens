@@ -1,0 +1,13 @@
+Return-Path: <order@gadget-shop.example>
+Received: from mail.gadget-shop.example (mail.gadget-shop.example [203.0.113.90]) by mx.company.example with ESMTPS id 000089; Tue, 15 Sep 2026 10:29:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gadget-shop.example; dkim=pass header.d=gadget-shop.example; dmarc=pass header.from=gadget-shop.example
+From: Магазин Гаджет <order@gadget-shop.example>
+To: a.serikova@company.example
+Subject: Заказ № 5512 принят
+Date: Tue, 15 Sep 2026 10:29:00 +0500
+Message-ID: <clean_shop_kaspi_qr_ru.89@gadget-shop.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Спасибо за заказ! Оплатить можно через Kaspi QR или картой при получении. Статус заказа: https://gadget-shop.example/orders/5512

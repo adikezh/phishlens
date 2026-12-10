@@ -1,8 +1,9 @@
 # PhishLens
 
-> Accuracy boundary: the repository includes a deterministic synthetic
-> regression corpus, not a production-representative dataset. See
-> [corpus provenance](docs/corpus-provenance.md) before interpreting F1 results.
+> Accuracy boundary: the rules alone find 57% of real phishing letters (text only, 1036
+> unseen) with 1.3% false alarms on real ordinary mail (2820). Lures without a brand or a
+> technical trace need the LLM stage. Numbers, method and limits:
+> [corpus provenance](docs/corpus-provenance.md).
 
 > «Отправь письмо — получи вердикт и объяснение за 5 секунд».
 
@@ -105,7 +106,7 @@ Performance acceptance is documented in [performance.md](docs/performance.md).
   DNS-проверка.
 - `serve` — `POST /v1/analyze`, `GET /v1/analyses/{id}`, очередь и review actions,
   списки, бренды, `/health`, `/metrics`, UI на `/` и `/ui/{queue,campaigns,dashboard,brands}`.
-- `batch` / `eval` — прогон корпуса и precision/recall/F1 по золотым вердиктам (`--min-f1` для CI; три демо — macro-F1 = 1.0, это не production benchmark).
+- `batch` / `eval` — прогон корпуса: для писем с точным вердиктом precision/recall/F1 (`--min-f1`), для реалистичных доля найденных атак и ложных тревог (`--min-recall`, `--max-fpr`).
 - `report --format awareness` — HTML-карточки для обучения сотрудников из
   подтверждённых кейсов без адресов, тем и текста писем.
 - `migrate up`, `apikey create`, `lists allow|block add|list`.

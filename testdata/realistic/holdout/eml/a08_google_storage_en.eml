@@ -1,0 +1,13 @@
+Return-Path: <storage@g-storage.example>
+Received: from mail.g-storage.example (mail.g-storage.example [203.0.113.9]) by mx.company.example with ESMTPS id 000508; Tue, 15 Sep 2026 10:28:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=g-storage.example; dkim=pass header.d=g-storage.example; dmarc=pass header.from=g-storage.example
+From: Google One <storage@g-storage.example>
+To: a.serikova@company.example
+Subject: Your storage is full
+Date: Tue, 15 Sep 2026 10:28:00 +0500
+Message-ID: <a08_google_storage_en.508@g-storage.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your photos will stop backing up. Get 50 GB free for one year: https://g-storage.example/claim

@@ -1,0 +1,13 @@
+Return-Path: <info@su-arnasy.example>
+Received: from mail.su-arnasy.example (mail.su-arnasy.example [203.0.113.80]) by mx.company.example with ESMTPS id 000579; Tue, 15 Sep 2026 10:39:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=su-arnasy.example; dkim=pass header.d=su-arnasy.example; dmarc=pass header.from=su-arnasy.example
+From: Су арнасы <info@su-arnasy.example>
+To: a.serikova@company.example
+Subject: Жөндеу жұмыстары
+Date: Tue, 15 Sep 2026 10:39:00 +0500
+Message-ID: <c39_utility_outage_kz.579@su-arnasy.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+20 қыркүйекте сағат 10:00-ден 17:00-ге дейін су берілмейді. Қолайсыздық үшін кешірім сұраймыз.

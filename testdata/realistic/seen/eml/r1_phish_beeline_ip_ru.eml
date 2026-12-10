@@ -1,0 +1,14 @@
+Return-Path: <bill@beeline-service.example>
+Received: from mail.beeline-service.example (mail.beeline-service.example [203.0.113.12]) by mx.company.example with ESMTPS id 000011; Tue, 15 Sep 2026 10:11:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=beeline-service.example; dkim=pass header.d=beeline-service.example; dmarc=pass header.from=beeline-service.example
+From: Beeline <bill@beeline-service.example>
+To: a.serikova@company.example
+Subject: Счёт за услуги связи
+Date: Tue, 15 Sep 2026 10:11:00 +0500
+Message-ID: <phish_beeline_ip_ru.11@beeline-service.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Задолженность по номеру +7 777 *** 18 24 составляет 4 120 тенге.
+Оплатить и избежать отключения: http://203.0.113.77:8080/pay

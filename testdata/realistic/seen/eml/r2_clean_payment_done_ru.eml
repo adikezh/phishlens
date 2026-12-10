@@ -1,0 +1,28 @@
+Return-Path: <m.ospanova@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.75]) by mx.company.example with ESMTPS id 000074; Tue, 15 Sep 2026 10:14:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Мадина Оспанова <m.ospanova@company.example>
+To: buh@office-market.example
+Subject: Платёжное поручение
+Date: Tue, 15 Sep 2026 10:14:00 +0500
+Message-ID: <clean_payment_done_ru.74@company.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Перевод по счёту № 1184 выполнен сегодня, платёжное поручение во вложении.
+Мадина Оспанова, бухгалтер ТОО Company
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Платежное_поручение.pdf"
+Content-Disposition: attachment; filename="Платежное_поручение.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

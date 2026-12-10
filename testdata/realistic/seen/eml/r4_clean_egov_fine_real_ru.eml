@@ -1,0 +1,13 @@
+Return-Path: <noreply@egov.kz>
+Received: from mail.egov.kz (mail.egov.kz [203.0.113.119]) by mx.company.example with ESMTPS id 000118; Tue, 15 Sep 2026 10:58:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=egov.kz; dkim=pass header.d=egov.kz; dmarc=pass header.from=egov.kz
+From: eGov <noreply@egov.kz>
+To: a.serikova@company.example
+Subject: Уведомление о штрафе
+Date: Tue, 15 Sep 2026 10:58:00 +0500
+Message-ID: <clean_egov_fine_real_ru.118@egov.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+На ваше имя зарегистрирован административный штраф. Срок оплаты со скидкой 50%: 7 дней. Подробнее: https://egov.kz/fines

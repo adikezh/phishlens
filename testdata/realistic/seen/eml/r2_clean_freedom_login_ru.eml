@@ -1,0 +1,13 @@
+Return-Path: <noreply@freedombank.kz>
+Received: from mail.freedombank.kz (mail.freedombank.kz [203.0.113.64]) by mx.company.example with ESMTPS id 000063; Tue, 15 Sep 2026 10:03:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=freedombank.kz; dkim=pass header.d=freedombank.kz; dmarc=pass header.from=freedombank.kz
+From: Freedom Bank <noreply@freedombank.kz>
+To: a.serikova@company.example
+Subject: Вход в приложение
+Date: Tue, 15 Sep 2026 10:03:00 +0500
+Message-ID: <clean_freedom_login_ru.63@freedombank.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Выполнен вход в приложение Freedom с нового устройства. Если это были не вы, смените пароль в приложении и позвоните 595.

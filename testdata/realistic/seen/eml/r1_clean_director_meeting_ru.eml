@@ -1,0 +1,15 @@
+Return-Path: <b.akhmetov@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.35]) by mx.company.example with ESMTPS id 000034; Tue, 15 Sep 2026 10:34:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Болат Ахметов <b.akhmetov@company.example>
+To: a.serikova@company.example
+Subject: Перенос
+Date: Tue, 15 Sep 2026 10:34:00 +0500
+Message-ID: <clean_director_meeting_ru.34@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, я на встрече до 15:00, планёрку переносим на 16:00.
+Подготовьте, пожалуйста, цифры по бюджету.
+Болат Ахметов, генеральный директор

@@ -1,0 +1,15 @@
+Return-Path: <no-reply@accounts.google.com>
+Received: from mail.accounts.google.com (mail.accounts.google.com [203.0.113.29]) by mx.company.example with ESMTPS id 000028; Tue, 15 Sep 2026 10:28:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=accounts.google.com; dkim=pass header.d=accounts.google.com; dmarc=pass header.from=accounts.google.com
+From: Google <no-reply@accounts.google.com>
+To: a.serikova@company.example
+Subject: Security alert
+Date: Tue, 15 Sep 2026 10:28:00 +0500
+Message-ID: <clean_google_signin_en.28@accounts.google.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+A new sign-in on Windows. We noticed a new sign-in to your Google Account a.serikova@company.example.
+If this was you, you don't need to do anything. If not, we'll help you secure your account.
+Check activity: https://myaccount.google.com/notifications

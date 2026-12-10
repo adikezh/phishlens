@@ -1,0 +1,13 @@
+Return-Path: <zh.kim.recruiter@gmail.com>
+Received: from mail.gmail.com (mail.gmail.com [203.0.113.73]) by mx.company.example with ESMTPS id 000572; Tue, 15 Sep 2026 10:32:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Жанна Ким <zh.kim.recruiter@gmail.com>
+To: a.serikova@company.example
+Subject: Вакансия аналитика
+Date: Tue, 15 Sep 2026 10:32:00 +0500
+Message-ID: <c32_recruiter_ru.572@gmail.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте! Ищем аналитика в финтех-компанию в Алматы, вилка 900 000 - 1 200 000 тенге. Если интересно, пришлите резюме.

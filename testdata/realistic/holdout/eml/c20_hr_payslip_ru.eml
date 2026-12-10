@@ -1,0 +1,14 @@
+Return-Path: <hr@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.61]) by mx.company.example with ESMTPS id 000560; Tue, 15 Sep 2026 10:20:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Отдел кадров <hr@company.example>
+To: all@company.example
+Subject: Расчётные листы за сентябрь
+Date: Tue, 15 Sep 2026 10:20:00 +0500
+Message-ID: <c20_hr_payslip_ru.560@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Расчётные листы доступны на портале: https://portal.company.example/payslip
+Вход с рабочей учётной записью.

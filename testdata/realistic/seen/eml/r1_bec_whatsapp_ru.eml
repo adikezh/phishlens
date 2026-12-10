@@ -1,0 +1,15 @@
+Return-Path: <director.company@yandex.kz>
+Received: from mail.yandex.kz (mail.yandex.kz [203.0.113.20]) by mx.company.example with ESMTPS id 000019; Tue, 15 Sep 2026 10:19:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=yandex.kz; dkim=pass header.d=yandex.kz; dmarc=pass header.from=yandex.kz
+From: Болат Ахметов <director.company@yandex.kz>
+To: a.serikova@company.example
+Subject: Вы на месте?
+Date: Tue, 15 Sep 2026 10:19:00 +0500
+Message-ID: <bec_whatsapp_ru.19@yandex.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день, вы на рабочем месте? Нужна ваша помощь с одним платежом, это срочно.
+Напишите мне свой номер WhatsApp, объясню там. Коллегам пока не говорите.
+Болат Ахметов, генеральный директор

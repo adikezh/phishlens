@@ -1,0 +1,13 @@
+Return-Path: <info@school12.example>
+Received: from mail.school12.example (mail.school12.example [203.0.113.117]) by mx.company.example with ESMTPS id 000116; Tue, 15 Sep 2026 10:56:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=school12.example; dkim=pass header.d=school12.example; dmarc=pass header.from=school12.example
+From: Мектеп <info@school12.example>
+To: a.serikova@company.example
+Subject: Ата-аналар жиналысы
+Date: Tue, 15 Sep 2026 10:56:00 +0500
+Message-ID: <clean_kundelik_kz.116@school12.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Құрметті ата-аналар! Жиналыс бейсенбіде сағат 18:30-да өтеді. Келулеріңізді сұраймыз.

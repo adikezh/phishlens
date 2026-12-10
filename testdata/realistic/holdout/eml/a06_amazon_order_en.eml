@@ -1,0 +1,13 @@
+Return-Path: <order@amzn-orders.example>
+Received: from mail.amzn-orders.example (mail.amzn-orders.example [203.0.113.7]) by mx.company.example with ESMTPS id 000506; Tue, 15 Sep 2026 10:26:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=amzn-orders.example; dkim=pass header.d=amzn-orders.example; dmarc=pass header.from=amzn-orders.example
+From: Amazon <order@amzn-orders.example>
+To: a.serikova@company.example
+Subject: Order confirmation: MacBook Pro $1,899
+Date: Tue, 15 Sep 2026 10:26:00 +0500
+Message-ID: <a06_amazon_order_en.506@amzn-orders.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Thank you for your order. If you did not place this order, cancel it here: https://amzn-orders.example/cancel

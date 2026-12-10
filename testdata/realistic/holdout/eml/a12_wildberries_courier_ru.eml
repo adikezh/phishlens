@@ -1,0 +1,13 @@
+Return-Path: <kurier@wb-dostavka.example>
+Received: from mail.wb-dostavka.example (mail.wb-dostavka.example [203.0.113.13]) by mx.company.example with ESMTPS id 000512; Tue, 15 Sep 2026 10:32:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=wb-dostavka.example; dkim=pass header.d=wb-dostavka.example; dmarc=pass header.from=wb-dostavka.example
+From: WB доставка <kurier@wb-dostavka.example>
+To: a.serikova@company.example
+Subject: Курьер не смог вручить посылку
+Date: Tue, 15 Sep 2026 10:32:00 +0500
+Message-ID: <a12_wildberries_courier_ru.512@wb-dostavka.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Адрес указан неполностью. Уточните адрес и оплатите повторную доставку 490 тенге: https://wb-dostavka.example/address

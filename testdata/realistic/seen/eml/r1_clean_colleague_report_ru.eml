@@ -1,0 +1,15 @@
+Return-Path: <d.kim@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.30]) by mx.company.example with ESMTPS id 000029; Tue, 15 Sep 2026 10:29:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Данияр Ким <d.kim@company.example>
+To: a.serikova@company.example
+Subject: Отчёт по продажам
+Date: Tue, 15 Sep 2026 10:29:00 +0500
+Message-ID: <clean_colleague_report_ru.29@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Асель, привет! Срочно нужен отчёт по продажам за август, до конца дня.
+Файл лежит здесь: https://portal.company.example/files/report
+Если не успеваешь, скажи, перенесём на завтра.

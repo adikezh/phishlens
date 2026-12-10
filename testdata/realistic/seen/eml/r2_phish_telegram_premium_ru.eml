@@ -1,0 +1,15 @@
+Return-Path: <gift@telegram-premium.example>
+Received: from mail.telegram-premium.example (mail.telegram-premium.example [203.0.113.59]) by mx.company.example with ESMTPS id 000058; Tue, 15 Sep 2026 10:58:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=telegram-premium.example; dkim=pass header.d=telegram-premium.example; dmarc=pass header.from=telegram-premium.example
+From: Telegram <gift@telegram-premium.example>
+To: a.serikova@company.example
+Subject: Вам подарили Telegram Premium
+Date: Tue, 15 Sep 2026 10:58:00 +0500
+Message-ID: <phish_telegram_premium_ru.58@telegram-premium.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Друг подарил вам подписку Telegram Premium на 12 месяцев.
+Активировать подарок: https://telegram-premium.example/gift
+Для активации войдите в аккаунт и введите код подтверждения.

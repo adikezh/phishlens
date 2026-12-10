@@ -1,0 +1,13 @@
+Return-Path: <noreply@go.yandex.ru>
+Received: from mail.go.yandex.ru (mail.go.yandex.ru [203.0.113.121]) by mx.company.example with ESMTPS id 000120; Tue, 15 Sep 2026 10:00:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=go.yandex.ru; dkim=pass header.d=go.yandex.ru; dmarc=pass header.from=go.yandex.ru
+From: Яндекс Go <noreply@go.yandex.ru>
+To: a.serikova@company.example
+Subject: Отчёт о поездке
+Date: Tue, 15 Sep 2026 10:00:00 +0500
+Message-ID: <clean_taxi_receipt_ru.120@go.yandex.ru>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Поездка 14 сентября, 1 850 тенге, оплачено картой **** 4412. Чек: https://go.yandex.ru/receipt/88

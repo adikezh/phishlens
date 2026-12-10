@@ -1,0 +1,15 @@
+Return-Path: <d.kim@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.33]) by mx.company.example with ESMTPS id 000032; Tue, 15 Sep 2026 10:32:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Данияр Ким <d.kim@company.example>
+To: a.serikova@company.example
+Subject: Созвон в 15:00
+Date: Tue, 15 Sep 2026 10:32:00 +0500
+Message-ID: <clean_zoom_colleague_ru.32@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, созвон по проекту в 15:00 в Zoom.
+Ссылка: https://us02web.zoom.us/j/81234567890?pwd=abc
+Обсудим сроки и бюджет.

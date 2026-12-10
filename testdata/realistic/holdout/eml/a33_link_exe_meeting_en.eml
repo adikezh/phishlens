@@ -1,0 +1,13 @@
+Return-Path: <join@zoom-client.example>
+Received: from mail.zoom-client.example (mail.zoom-client.example [203.0.113.34]) by mx.company.example with ESMTPS id 000533; Tue, 15 Sep 2026 10:53:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=zoom-client.example; dkim=pass header.d=zoom-client.example; dmarc=pass header.from=zoom-client.example
+From: Zoom Meetings <join@zoom-client.example>
+To: a.serikova@company.example
+Subject: Meeting starting now
+Date: Tue, 15 Sep 2026 10:53:00 +0500
+Message-ID: <a33_link_exe_meeting_en.533@zoom-client.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your Zoom client is out of date. Install the update to join: https://zoom-client.example/ZoomInstaller.exe

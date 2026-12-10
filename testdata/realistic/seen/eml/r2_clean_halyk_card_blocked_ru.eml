@@ -1,0 +1,14 @@
+Return-Path: <noreply@halykbank.kz>
+Received: from mail.halykbank.kz (mail.halykbank.kz [203.0.113.72]) by mx.company.example with ESMTPS id 000071; Tue, 15 Sep 2026 10:11:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=halykbank.kz; dkim=pass header.d=halykbank.kz; dmarc=pass header.from=halykbank.kz
+From: Halyk Bank <noreply@halykbank.kz>
+To: a.serikova@company.example
+Subject: Карта заблокирована по вашему запросу
+Date: Tue, 15 Sep 2026 10:11:00 +0500
+Message-ID: <clean_halyk_card_blocked_ru.71@halykbank.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Айгерим, карта **** 7781 заблокирована по вашему обращению. Новую карту можно заказать в приложении Homebank.
+Если вы не обращались в банк, позвоните 7111.

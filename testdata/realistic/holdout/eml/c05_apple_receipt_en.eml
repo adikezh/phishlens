@@ -1,0 +1,13 @@
+Return-Path: <no_reply@apple.com>
+Received: from mail.apple.com (mail.apple.com [203.0.113.46]) by mx.company.example with ESMTPS id 000545; Tue, 15 Sep 2026 10:05:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=apple.com; dkim=pass header.d=apple.com; dmarc=pass header.from=apple.com
+From: Apple <no_reply@apple.com>
+To: a.serikova@company.example
+Subject: Your receipt from Apple
+Date: Tue, 15 Sep 2026 10:05:00 +0500
+Message-ID: <c05_apple_receipt_en.545@apple.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+iCloud+ 50 GB, monthly: $0.99. Manage subscriptions: https://apple.com/account

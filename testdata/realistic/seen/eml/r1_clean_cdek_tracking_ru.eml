@@ -1,0 +1,14 @@
+Return-Path: <noreply@cdek.kz>
+Received: from mail.cdek.kz (mail.cdek.kz [203.0.113.47]) by mx.company.example with ESMTPS id 000046; Tue, 15 Sep 2026 10:46:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=cdek.kz; dkim=pass header.d=cdek.kz; dmarc=pass header.from=cdek.kz
+From: СДЭК <noreply@cdek.kz>
+To: a.serikova@company.example
+Subject: Заказ прибыл в пункт выдачи
+Date: Tue, 15 Sep 2026 10:46:00 +0500
+Message-ID: <clean_cdek_tracking_ru.46@cdek.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Заказ 1440012345 прибыл в пункт выдачи: Астана, ул. Кунаева 12. Срок хранения 7 дней.
+Отследить: https://cdek.kz/tracking?order=1440012345

@@ -1,0 +1,13 @@
+Return-Path: <docs@logistic-pro.example>
+Received: from mail.logistic-pro.example (mail.logistic-pro.example [203.0.113.75]) by mx.company.example with ESMTPS id 000574; Tue, 15 Sep 2026 10:34:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=logistic-pro.example; dkim=pass header.d=logistic-pro.example; dmarc=pass header.from=logistic-pro.example
+From: ТОО ЛогистикПро <docs@logistic-pro.example>
+To: a.serikova@company.example
+Subject: Напоминание об оплате
+Date: Tue, 15 Sep 2026 10:34:00 +0500
+Message-ID: <c34_debt_reminder_ru.574@logistic-pro.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! По счёту № 771 просрочка 5 дней, задолженность 182 000 тенге. Просим оплатить до пятницы или сообщить дату платежа.

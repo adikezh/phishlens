@@ -1,0 +1,14 @@
+Return-Path: <igor@design-studio.example>
+Received: from mail.design-studio.example (mail.design-studio.example [203.0.113.113]) by mx.company.example with ESMTPS id 000112; Tue, 15 Sep 2026 10:52:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=design-studio.example; dkim=pass header.d=design-studio.example; dmarc=pass header.from=design-studio.example
+From: Игорь Цой <igor@design-studio.example>
+To: a.serikova@company.example
+Subject: Вторая часть оплаты
+Date: Tue, 15 Sep 2026 10:52:00 +0500
+Message-ID: <clean_contractor_payment_ru.112@design-studio.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день! Работы по второму этапу сданы, акт подписан. Когда ждать оплату? Счёт направлял в понедельник.
+Игорь

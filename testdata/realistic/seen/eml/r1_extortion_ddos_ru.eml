@@ -1,0 +1,14 @@
+Return-Path: <support@relay-node.example>
+Received: from mail.relay-node.example (mail.relay-node.example [203.0.113.26]) by mx.company.example with ESMTPS id 000025; Tue, 15 Sep 2026 10:25:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=relay-node.example; dkim=pass header.d=relay-node.example; dmarc=pass header.from=relay-node.example
+From: Group <support@relay-node.example>
+To: a.serikova@company.example
+Subject: Ваш сайт
+Date: Tue, 15 Sep 2026 10:25:00 +0500
+Message-ID: <extortion_ddos_ru.25@relay-node.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Мы скачали базу клиентов вашей компании. Переведите 0.5 BTC на кошелёк
+bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq до пятницы, иначе данные будут опубликованы.

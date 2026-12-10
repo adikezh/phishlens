@@ -1,0 +1,13 @@
+Return-Path: <opinion@mebel-dom.example>
+Received: from mail.mebel-dom.example (mail.mebel-dom.example [203.0.113.55]) by mx.company.example with ESMTPS id 000554; Tue, 15 Sep 2026 10:14:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mebel-dom.example; dkim=pass header.d=mebel-dom.example; dmarc=pass header.from=mebel-dom.example
+From: Мебель Дом <opinion@mebel-dom.example>
+To: a.serikova@company.example
+Subject: Оцените покупку
+Date: Tue, 15 Sep 2026 10:14:00 +0500
+Message-ID: <c14_survey_after_purchase_ru.554@mebel-dom.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Расскажите, всё ли понравилось. Опрос займёт 2 минуты, за ответы дарим промокод 5%: https://mebel-dom.example/survey

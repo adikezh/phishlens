@@ -1,0 +1,13 @@
+Return-Path: <kadry@grafik-otpuskov.example>
+Received: from mail.grafik-otpuskov.example (mail.grafik-otpuskov.example [203.0.113.21]) by mx.company.example with ESMTPS id 000520; Tue, 15 Sep 2026 10:40:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=grafik-otpuskov.example; dkim=pass header.d=grafik-otpuskov.example; dmarc=pass header.from=grafik-otpuskov.example
+From: Кадры <kadry@grafik-otpuskov.example>
+To: a.serikova@company.example
+Subject: График отпусков на 2027 год
+Date: Tue, 15 Sep 2026 10:40:00 +0500
+Message-ID: <a20_vacation_schedule_ru.520@grafik-otpuskov.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Проверьте свои даты и подтвердите согласие до конца дня: https://grafik-otpuskov.example/2027

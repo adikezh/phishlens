@@ -1,0 +1,28 @@
+Return-Path: <aibek.nurov.sales@gmail.com>
+Received: from mail.gmail.com (mail.gmail.com [203.0.113.68]) by mx.company.example with ESMTPS id 000067; Tue, 15 Sep 2026 10:07:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Айбек Нуров <aibek.nurov.sales@gmail.com>
+To: a.serikova@company.example
+Subject: Коммерческое предложение
+Date: Tue, 15 Sep 2026 10:07:00 +0500
+Message-ID: <clean_sales_offer_gmail_ru.67@gmail.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте! Мы производим офисные перегородки в Астане. Прайс во вложении, доставка и монтаж бесплатно.
+Айбек Нуров, менеджер по продажам
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Прайс.pdf"
+Content-Disposition: attachment; filename="Прайс.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

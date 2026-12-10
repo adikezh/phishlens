@@ -1,0 +1,16 @@
+Return-Path: <finance@teh-import.example>
+Received: from mail.teh-import.example (mail.teh-import.example [203.0.113.62]) by mx.company.example with ESMTPS id 000061; Tue, 15 Sep 2026 10:01:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=teh-import.example; dkim=pass header.d=teh-import.example; dmarc=pass header.from=teh-import.example
+From: ТОО ТехИмпорт <finance@teh-import.example>
+To: a.serikova@company.example
+Subject: По оплате договора № 55
+Date: Tue, 15 Sep 2026 10:01:00 +0500
+Message-ID: <invoice_account_changed_ru.61@teh-import.example>
+MIME-Version: 1.0
+Reply-To: tehimport.finance@mail.ru
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день. В связи с переходом в другой банк просим перечислить остаток по договору № 55 на новый расчётный счёт.
+Прежний счёт больше не обслуживается. Номер счёта вышлем в ответном письме.
+Финансовый отдел

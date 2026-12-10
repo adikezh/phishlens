@@ -1,0 +1,13 @@
+Return-Path: <info@jol-aiyppul.example>
+Received: from mail.jol-aiyppul.example (mail.jol-aiyppul.example [203.0.113.6]) by mx.company.example with ESMTPS id 000505; Tue, 15 Sep 2026 10:25:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=jol-aiyppul.example; dkim=pass header.d=jol-aiyppul.example; dmarc=pass header.from=jol-aiyppul.example
+From: Жол полициясы <info@jol-aiyppul.example>
+To: a.serikova@company.example
+Subject: Жылдамдықты асыру туралы хаттама
+Date: Tue, 15 Sep 2026 10:25:00 +0500
+Message-ID: <a05_police_fine_kz.505@jol-aiyppul.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Көлігіңізге хаттама толтырылды. Фотосуретті қарау және төлеу: https://jol-aiyppul.example/photo

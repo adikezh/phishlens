@@ -1,0 +1,13 @@
+Return-Path: <billing@taskboard.example>
+Received: from mail.taskboard.example (mail.taskboard.example [203.0.113.53]) by mx.company.example with ESMTPS id 000552; Tue, 15 Sep 2026 10:12:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=taskboard.example; dkim=pass header.d=taskboard.example; dmarc=pass header.from=taskboard.example
+From: Task Board <billing@taskboard.example>
+To: a.serikova@company.example
+Subject: Payment failed
+Date: Tue, 15 Sep 2026 10:12:00 +0500
+Message-ID: <c12_saas_payment_failed_en.552@taskboard.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We couldn't charge your card ending 4242. We'll try again in 3 days. Update it here: https://taskboard.example/billing

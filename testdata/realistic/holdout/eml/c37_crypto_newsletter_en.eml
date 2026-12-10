@@ -1,0 +1,13 @@
+Return-Path: <news@market-digest.example>
+Received: from mail.market-digest.example (mail.market-digest.example [203.0.113.78]) by mx.company.example with ESMTPS id 000577; Tue, 15 Sep 2026 10:37:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=market-digest.example; dkim=pass header.d=market-digest.example; dmarc=pass header.from=market-digest.example
+From: Market Digest <news@market-digest.example>
+To: a.serikova@company.example
+Subject: Bitcoin falls 4% after exchange hack
+Date: Tue, 15 Sep 2026 10:37:00 +0500
+Message-ID: <c37_crypto_newsletter_en.577@market-digest.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+A mid-size exchange was hacked on Monday and Bitcoin fell 4%. Analysts expect withdrawals to reopen this week. Read more: https://market-digest.example/btc

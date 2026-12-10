@@ -1,0 +1,13 @@
+Return-Path: <account-security-noreply@microsoft.com>
+Received: from mail.microsoft.com (mail.microsoft.com [203.0.113.45]) by mx.company.example with ESMTPS id 000544; Tue, 15 Sep 2026 10:04:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=microsoft.com; dkim=pass header.d=microsoft.com; dmarc=pass header.from=microsoft.com
+From: Microsoft account team <account-security-noreply@microsoft.com>
+To: a.serikova@company.example
+Subject: Your single-use code
+Date: Tue, 15 Sep 2026 10:04:00 +0500
+Message-ID: <c04_microsoft_code_en.544@microsoft.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your single-use code is 771204. Only enter this code on an official website. Don't share it with anyone.

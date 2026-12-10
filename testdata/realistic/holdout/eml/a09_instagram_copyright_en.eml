@@ -1,0 +1,13 @@
+Return-Path: <help@ig-copyright.example>
+Received: from mail.ig-copyright.example (mail.ig-copyright.example [203.0.113.10]) by mx.company.example with ESMTPS id 000509; Tue, 15 Sep 2026 10:29:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=ig-copyright.example; dkim=pass header.d=ig-copyright.example; dmarc=pass header.from=ig-copyright.example
+From: Instagram Support <help@ig-copyright.example>
+To: a.serikova@company.example
+Subject: Copyright infringement on your account
+Date: Tue, 15 Sep 2026 10:29:00 +0500
+Message-ID: <a09_instagram_copyright_en.509@ig-copyright.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your account will be permanently deleted in 24 hours unless you file an appeal: https://ig-copyright.example/appeal

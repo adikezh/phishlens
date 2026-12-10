@@ -1,0 +1,13 @@
+Return-Path: <dekanat@university.example>
+Received: from mail.university.example (mail.university.example [203.0.113.95]) by mx.company.example with ESMTPS id 000094; Tue, 15 Sep 2026 10:34:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=university.example; dkim=pass header.d=university.example; dmarc=pass header.from=university.example
+From: Деканат <dekanat@university.example>
+To: a.serikova@company.example
+Subject: Академическая задолженность
+Date: Tue, 15 Sep 2026 10:34:00 +0500
+Message-ID: <clean_university_debt_ru.94@university.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Напоминаем: срочно закройте академическую задолженность до 20 сентября. Расписание пересдач: https://university.example/retake

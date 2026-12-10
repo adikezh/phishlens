@@ -1,0 +1,14 @@
+Return-Path: <promo@parfum-dom.example>
+Received: from mail.parfum-dom.example (mail.parfum-dom.example [203.0.113.114]) by mx.company.example with ESMTPS id 000113; Tue, 15 Sep 2026 10:53:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=parfum-dom.example; dkim=pass header.d=parfum-dom.example; dmarc=pass header.from=parfum-dom.example
+From: Парфюм Дом <promo@parfum-dom.example>
+To: a.serikova@company.example
+Subject: Подарочные карты к празднику
+Date: Tue, 15 Sep 2026 10:53:00 +0500
+Message-ID: <clean_gift_card_shop_ru.113@parfum-dom.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Дарите подарочные карты номиналом от 10 000 тенге. Купить: https://parfum-dom.example/gift
+Отписаться: https://parfum-dom.example/unsubscribe

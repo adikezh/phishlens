@@ -1,0 +1,16 @@
+Return-Path: <bounce@mailer.example>
+Received: from mail.devconf.example (mail.devconf.example [203.0.113.69]) by mx.company.example with ESMTPS id 000068; Tue, 15 Sep 2026 10:08:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mailer.example; dkim=pass header.d=devconf.example; dmarc=pass header.from=devconf.example
+From: DevConf <hello@devconf.example>
+To: a.serikova@company.example
+Subject: Schedule is live
+Date: Tue, 15 Sep 2026 10:08:00 +0500
+Message-ID: <clean_conference_en.68@devconf.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devconf.example/unsubscribe>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<p>The DevConf 2026 schedule is live. Early-bird tickets expire on Friday.</p>
+<p><a href="https://devconf.example/schedule">See the schedule</a></p>
+<p>You subscribed at devconf.example. <a href="https://devconf.example/unsubscribe">Unsubscribe</a></p>

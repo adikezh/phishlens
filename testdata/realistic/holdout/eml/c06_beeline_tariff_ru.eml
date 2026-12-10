@@ -1,0 +1,13 @@
+Return-Path: <info@beeline.kz>
+Received: from mail.beeline.kz (mail.beeline.kz [203.0.113.47]) by mx.company.example with ESMTPS id 000546; Tue, 15 Sep 2026 10:06:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=beeline.kz; dkim=pass header.d=beeline.kz; dmarc=pass header.from=beeline.kz
+From: Beeline <info@beeline.kz>
+To: a.serikova@company.example
+Subject: Изменение условий тарифа
+Date: Tue, 15 Sep 2026 10:06:00 +0500
+Message-ID: <c06_beeline_tariff_ru.546@beeline.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+С 1 октября абонентская плата изменится и составит 4 990 тенге. Подробнее: https://beeline.kz/tariffs

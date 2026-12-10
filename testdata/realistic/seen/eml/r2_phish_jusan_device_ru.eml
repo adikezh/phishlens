@@ -1,0 +1,15 @@
+Return-Path: <security@jusan-online.example>
+Received: from mail.jusan-online.example (mail.jusan-online.example [203.0.113.52]) by mx.company.example with ESMTPS id 000051; Tue, 15 Sep 2026 10:51:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=jusan-online.example; dkim=pass header.d=jusan-online.example; dmarc=pass header.from=jusan-online.example
+From: Jusan Bank <security@jusan-online.example>
+To: a.serikova@company.example
+Subject: Вход с нового устройства
+Date: Tue, 15 Sep 2026 10:51:00 +0500
+Message-ID: <phish_jusan_device_ru.51@jusan-online.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Зафиксирован вход в ваш кабинет Jusan с устройства Xiaomi, г. Шымкент.
+Если это были не вы, отмените вход: https://jusan-online.example/cancel
+Понадобится логин и пароль от мобильного банка.

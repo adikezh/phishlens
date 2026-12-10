@@ -1,0 +1,13 @@
+Return-Path: <info@school12.example>
+Received: from mail.school12.example (mail.school12.example [203.0.113.89]) by mx.company.example with ESMTPS id 000088; Tue, 15 Sep 2026 10:28:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=school12.example; dkim=pass header.d=school12.example; dmarc=pass header.from=school12.example
+From: Школа № 12 <info@school12.example>
+To: a.serikova@company.example
+Subject: Родительское собрание
+Date: Tue, 15 Sep 2026 10:28:00 +0500
+Message-ID: <clean_school_ru.88@school12.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Уважаемые родители! Собрание состоится в четверг в 18:30. Просьба погасить задолженность за питание до конца месяца.

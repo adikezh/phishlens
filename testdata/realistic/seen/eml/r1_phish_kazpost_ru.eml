@@ -1,0 +1,15 @@
+Return-Path: <track@kazpost-delivery.example>
+Received: from mail.kazpost-delivery.example (mail.kazpost-delivery.example [203.0.113.8]) by mx.company.example with ESMTPS id 000007; Tue, 15 Sep 2026 10:07:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=kazpost-delivery.example; dkim=pass header.d=kazpost-delivery.example; dmarc=pass header.from=kazpost-delivery.example
+From: Казпочта <track@kazpost-delivery.example>
+To: a.serikova@company.example
+Subject: Посылка ожидает оплаты
+Date: Tue, 15 Sep 2026 10:07:00 +0500
+Message-ID: <phish_kazpost_ru.7@kazpost-delivery.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ваша посылка KZ004512778 прибыла на сортировочный центр.
+Для доставки необходимо доплатить 350 тенге: https://kazpost-delivery.example/KZ004512778
+Укажите номер карты и срок действия.

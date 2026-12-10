@@ -1,0 +1,13 @@
+Return-Path: <info@clinic-zd.example>
+Received: from mail.clinic-zd.example (mail.clinic-zd.example [203.0.113.50]) by mx.company.example with ESMTPS id 000549; Tue, 15 Sep 2026 10:09:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=clinic-zd.example; dkim=pass header.d=clinic-zd.example; dmarc=pass header.from=clinic-zd.example
+From: Клиника Здоровье <info@clinic-zd.example>
+To: a.serikova@company.example
+Subject: Напоминание о приёме
+Date: Tue, 15 Sep 2026 10:09:00 +0500
+Message-ID: <c09_clinic_reminder_ru.549@clinic-zd.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Вы записаны к терапевту 18 сентября в 9:40. Если не сможете прийти, позвоните нам или отмените запись: https://clinic-zd.example/cancel

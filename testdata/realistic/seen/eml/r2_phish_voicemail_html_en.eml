@@ -1,0 +1,26 @@
+Return-Path: <pbx@voice-hub.example>
+Received: from mail.voice-hub.example (mail.voice-hub.example [203.0.113.55]) by mx.company.example with ESMTPS id 000054; Tue, 15 Sep 2026 10:54:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=voice-hub.example; dkim=pass header.d=voice-hub.example; dmarc=pass header.from=voice-hub.example
+From: Voice Service <pbx@voice-hub.example>
+To: a.serikova@company.example
+Subject: New voice message 00:42
+Date: Tue, 15 Sep 2026 10:54:00 +0500
+Message-ID: <phish_voicemail_html_en.54@voice-hub.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+You received a new voice message. Open the attachment to listen.
+
+--=_phishlens_realistic
+Content-Type: text/html; name="VoiceMessage_0042.html"
+Content-Disposition: attachment; filename="VoiceMessage_0042.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PHNjcmlwdD5sb2NhdGlvbj0naHR0cHM6Ly92b2ljZS1odWIuZXhhbXBsZS9sJzwvc2Ny
+aXB0PjwvaHRtbD4=
+
+--=_phishlens_realistic--

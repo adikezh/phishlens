@@ -1,0 +1,15 @@
+Return-Path: <gitlab@mg.gitlab.com>
+Received: from mail.mg.gitlab.com (mail.mg.gitlab.com [203.0.113.74]) by mx.company.example with ESMTPS id 000073; Tue, 15 Sep 2026 10:13:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=mg.gitlab.com; dkim=pass header.d=mg.gitlab.com; dmarc=pass header.from=mg.gitlab.com
+From: GitLab <gitlab@mg.gitlab.com>
+To: a.serikova@company.example
+Subject: Pipeline #88213 failed
+Date: Tue, 15 Sep 2026 10:13:00 +0500
+Message-ID: <clean_gitlab_pipeline_en.73@mg.gitlab.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Pipeline #88213 has failed for main.
+Commit: 9fceb02d0ae598e95dc970b74767f19372d61af8
+https://gitlab.com/company/portal/-/commit/9fceb02d0ae598e95dc970b74767f19372d61af8

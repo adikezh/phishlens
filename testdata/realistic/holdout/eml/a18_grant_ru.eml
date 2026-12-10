@@ -1,0 +1,13 @@
+Return-Path: <info@grant-fond.example>
+Received: from mail.grant-fond.example (mail.grant-fond.example [203.0.113.19]) by mx.company.example with ESMTPS id 000518; Tue, 15 Sep 2026 10:38:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=grant-fond.example; dkim=pass header.d=grant-fond.example; dmarc=pass header.from=grant-fond.example
+From: Фонд поддержки бизнеса <info@grant-fond.example>
+To: a.serikova@company.example
+Subject: Одобрен грант 3 000 000 тенге
+Date: Tue, 15 Sep 2026 10:38:00 +0500
+Message-ID: <a18_grant_ru.518@grant-fond.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ваша компания включена в список получателей. Для перечисления внесите регистрационный взнос 12 000 тенге: https://grant-fond.example/pay

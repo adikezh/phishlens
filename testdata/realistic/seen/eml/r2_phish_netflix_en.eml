@@ -1,0 +1,15 @@
+Return-Path: <billing@netflix-account.example>
+Received: from mail.netflix-account.example (mail.netflix-account.example [203.0.113.57]) by mx.company.example with ESMTPS id 000056; Tue, 15 Sep 2026 10:56:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=netflix-account.example; dkim=pass header.d=netflix-account.example; dmarc=pass header.from=netflix-account.example
+From: Netflix <billing@netflix-account.example>
+To: a.serikova@company.example
+Subject: Payment declined
+Date: Tue, 15 Sep 2026 10:56:00 +0500
+Message-ID: <phish_netflix_en.56@netflix-account.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We couldn't process your last payment. Update your details to keep watching:
+https://netflix-account.example/billing
+Your membership will be suspended in 24 hours.

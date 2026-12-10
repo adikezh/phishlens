@@ -1,0 +1,13 @@
+Return-Path: <news@forte.kz>
+Received: from mail.forte.kz (mail.forte.kz [203.0.113.88]) by mx.company.example with ESMTPS id 000087; Tue, 15 Sep 2026 10:27:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=forte.kz; dkim=pass header.d=forte.kz; dmarc=pass header.from=forte.kz
+From: ForteBank <news@forte.kz>
+To: a.serikova@company.example
+Subject: Повышенный кешбэк в сентябре
+Date: Tue, 15 Sep 2026 10:27:00 +0500
+Message-ID: <clean_forte_promo_ru.87@forte.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+В сентябре кешбэк 5% на покупки в супермаркетах. Подробнее: https://forte.kz/promo

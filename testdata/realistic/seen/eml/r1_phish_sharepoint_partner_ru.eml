@@ -1,0 +1,15 @@
+Return-Path: <a.satova@partner-trade.example>
+Received: from mail.partner-trade.example (mail.partner-trade.example [203.0.113.10]) by mx.company.example with ESMTPS id 000009; Tue, 15 Sep 2026 10:09:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=partner-trade.example; dkim=pass header.d=partner-trade.example; dmarc=pass header.from=partner-trade.example
+From: Айгуль Сатова <a.satova@partner-trade.example>
+To: a.serikova@company.example
+Subject: Айгуль поделилась с вами файлом
+Date: Tue, 15 Sep 2026 10:09:00 +0500
+Message-ID: <phish_sharepoint_partner_ru.9@partner-trade.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<p>Айгуль Сатова поделилась с вами файлом «Договор_2026_финал.pdf» через SharePoint.</p>
+<p><a href="https://sharepoint-files.example/login?f=dogovor">Открыть файл</a></p>
+<p>Для просмотра войдите с рабочей учётной записью Microsoft и введите пароль.</p>

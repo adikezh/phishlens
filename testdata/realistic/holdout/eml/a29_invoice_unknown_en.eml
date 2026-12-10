@@ -1,0 +1,27 @@
+Return-Path: <ar@global-registry.example>
+Received: from mail.global-registry.example (mail.global-registry.example [203.0.113.30]) by mx.company.example with ESMTPS id 000529; Tue, 15 Sep 2026 10:49:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=global-registry.example; dkim=pass header.d=global-registry.example; dmarc=pass header.from=global-registry.example
+From: Accounts Receivable <ar@global-registry.example>
+To: a.serikova@company.example
+Subject: Invoice for trademark publication
+Date: Tue, 15 Sep 2026 10:49:00 +0500
+Message-ID: <a29_invoice_unknown_en.529@global-registry.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Please pay 1,240 EUR for the publication of your trademark in the international register within 8 days.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Invoice_TM.pdf"
+Content-Disposition: attachment; filename="Invoice_TM.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

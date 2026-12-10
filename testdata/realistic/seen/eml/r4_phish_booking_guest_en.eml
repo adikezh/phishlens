@@ -1,0 +1,13 @@
+Return-Path: <guest@booking-guest.example>
+Received: from mail.booking-guest.example (mail.booking-guest.example [203.0.113.100]) by mx.company.example with ESMTPS id 000099; Tue, 15 Sep 2026 10:39:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=booking-guest.example; dkim=pass header.d=booking-guest.example; dmarc=pass header.from=booking-guest.example
+From: Booking.com <guest@booking-guest.example>
+To: a.serikova@company.example
+Subject: Action needed for your reservation
+Date: Tue, 15 Sep 2026 10:39:00 +0500
+Message-ID: <phish_booking_guest_en.99@booking-guest.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your card could not be verified for the reservation at Rixos. Confirm your card within 12 hours or the booking will be cancelled: https://booking-guest.example/c/19

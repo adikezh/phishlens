@@ -1,0 +1,14 @@
+Return-Path: <o.pak@office-market.example>
+Received: from mail.office-market.example (mail.office-market.example [203.0.113.50]) by mx.company.example with ESMTPS id 000049; Tue, 15 Sep 2026 10:49:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=office-market.example; dkim=pass header.d=office-market.example; dmarc=pass header.from=office-market.example
+From: Ольга Пак <o.pak@office-market.example>
+To: a.serikova@company.example
+Subject: Re: Счёт на оплату № 1184
+Date: Tue, 15 Sep 2026 10:49:00 +0500
+Message-ID: <clean_accountant_payment_ru.49@office-market.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Оплату получили, спасибо! Оригиналы документов отправим курьером завтра.
+Ольга Пак, бухгалтер

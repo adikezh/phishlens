@@ -1,0 +1,14 @@
+Return-Path: <info@dobro-fond.example>
+Received: from mail.dobro-fond.example (mail.dobro-fond.example [203.0.113.77]) by mx.company.example with ESMTPS id 000576; Tue, 15 Sep 2026 10:36:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=dobro-fond.example; dkim=pass header.d=dobro-fond.example; dmarc=pass header.from=dobro-fond.example
+From: Фонд Добро <info@dobro-fond.example>
+To: a.serikova@company.example
+Subject: Отчёт фонда за август
+Date: Tue, 15 Sep 2026 10:36:00 +0500
+Message-ID: <c36_charity_ru.576@dobro-fond.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Благодаря вам мы помогли 14 детям. Полный отчёт: https://dobro-fond.example/report
+Поддержать фонд: https://dobro-fond.example/donate

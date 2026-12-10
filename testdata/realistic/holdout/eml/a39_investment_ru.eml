@@ -1,0 +1,13 @@
+Return-Path: <info@invest-dohod.example>
+Received: from mail.invest-dohod.example (mail.invest-dohod.example [203.0.113.40]) by mx.company.example with ESMTPS id 000539; Tue, 15 Sep 2026 10:59:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=invest-dohod.example; dkim=pass header.d=invest-dohod.example; dmarc=pass header.from=invest-dohod.example
+From: Инвест-клуб <info@invest-dohod.example>
+To: a.serikova@company.example
+Subject: Доход от 30% в месяц без риска
+Date: Tue, 15 Sep 2026 10:59:00 +0500
+Message-ID: <a39_investment_ru.539@invest-dohod.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Закрытый набор участников до пятницы, осталось 4 места. Вложите от 50 000 тенге и получайте выплаты каждый день: https://invest-dohod.example/start

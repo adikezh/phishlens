@@ -1,0 +1,13 @@
+Return-Path: <notary@notary-abd.example>
+Received: from mail.notary-abd.example (mail.notary-abd.example [203.0.113.76]) by mx.company.example with ESMTPS id 000575; Tue, 15 Sep 2026 10:35:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=notary-abd.example; dkim=pass header.d=notary-abd.example; dmarc=pass header.from=notary-abd.example
+From: Нотариус Абдрахманова <notary@notary-abd.example>
+To: a.serikova@company.example
+Subject: Список документов
+Date: Tue, 15 Sep 2026 10:35:00 +0500
+Message-ID: <c35_notary_documents_ru.575@notary-abd.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Для оформления доверенности возьмите удостоверение личности и ИИН. Приём 19 сентября в 11:00.

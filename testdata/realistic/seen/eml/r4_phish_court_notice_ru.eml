@@ -1,0 +1,13 @@
+Return-Path: <noreply@sud-povestka.example>
+Received: from mail.sud-povestka.example (mail.sud-povestka.example [203.0.113.110]) by mx.company.example with ESMTPS id 000109; Tue, 15 Sep 2026 10:49:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=sud-povestka.example; dkim=pass header.d=sud-povestka.example; dmarc=pass header.from=sud-povestka.example
+From: Судебный кабинет <noreply@sud-povestka.example>
+To: a.serikova@company.example
+Subject: Вам направлена повестка
+Date: Tue, 15 Sep 2026 10:49:00 +0500
+Message-ID: <phish_court_notice_ru.109@sud-povestka.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+На ваше имя зарегистрирована повестка № 7512-26. Ознакомиться с материалами: https://sud-povestka.example/7512

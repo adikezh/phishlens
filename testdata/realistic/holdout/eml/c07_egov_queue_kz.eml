@@ -1,0 +1,13 @@
+Return-Path: <noreply@egov.kz>
+Received: from mail.egov.kz (mail.egov.kz [203.0.113.48]) by mx.company.example with ESMTPS id 000547; Tue, 15 Sep 2026 10:07:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=egov.kz; dkim=pass header.d=egov.kz; dmarc=pass header.from=egov.kz
+From: eGov <noreply@egov.kz>
+To: a.serikova@company.example
+Subject: Өтінішіңіз қабылданды
+Date: Tue, 15 Sep 2026 10:07:00 +0500
+Message-ID: <c07_egov_queue_kz.547@egov.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Өтінішіңіз қабылданды, дайын болу мерзімі 3 жұмыс күні. Мәртебесін тексеру: https://egov.kz/status

@@ -1,0 +1,15 @@
+Return-Path: <laura.chen@client-group.example>
+Received: from mail.client-group.example (mail.client-group.example [203.0.113.70]) by mx.company.example with ESMTPS id 000069; Tue, 15 Sep 2026 10:09:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=client-group.example; dkim=pass header.d=client-group.example; dmarc=pass header.from=client-group.example
+From: Laura Chen <laura.chen@client-group.example>
+To: a.serikova@company.example
+Subject: Agenda for tomorrow
+Date: Tue, 15 Sep 2026 10:09:00 +0500
+Message-ID: <clean_client_teams_en.69@client-group.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hi Asel, sharing the agenda for tomorrow's Microsoft Teams call. We'll cover the payment schedule and open risks.
+I'm in a meeting until noon, so please add comments directly in the document.
+Laura

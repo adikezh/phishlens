@@ -1,0 +1,27 @@
+Return-Path: <dias.client@gmail.com>
+Received: from mail.gmail.com (mail.gmail.com [203.0.113.31]) by mx.company.example with ESMTPS id 000530; Tue, 15 Sep 2026 10:50:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: Клиент <dias.client@gmail.com>
+To: a.serikova@company.example
+Subject: Ошибочный перевод
+Date: Tue, 15 Sep 2026 10:50:00 +0500
+Message-ID: <a30_overpayment_ru.530@gmail.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Здравствуйте! По ошибке перевёл вам 250 000 тенге, чек во вложении. Верните, пожалуйста, на карту 4400 **** **** 1290 сегодня, деньги нужны срочно.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="chek.pdf"
+Content-Disposition: attachment; filename="chek.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

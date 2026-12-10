@@ -1,0 +1,15 @@
+Return-Path: <info@enpf-vyplata.example>
+Received: from mail.enpf-vyplata.example (mail.enpf-vyplata.example [203.0.113.54]) by mx.company.example with ESMTPS id 000053; Tue, 15 Sep 2026 10:53:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=enpf-vyplata.example; dkim=pass header.d=enpf-vyplata.example; dmarc=pass header.from=enpf-vyplata.example
+From: ЕНПФ <info@enpf-vyplata.example>
+To: a.serikova@company.example
+Subject: Доступна выплата пенсионных накоплений
+Date: Tue, 15 Sep 2026 10:53:00 +0500
+Message-ID: <phish_enpf_payout_ru.53@enpf-vyplata.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Вам доступна единовременная выплата в размере 312 400 тенге из пенсионных накоплений.
+Оформить заявку: https://enpf-vyplata.example/apply
+Укажите ИИН, номер карты и код из СМС.

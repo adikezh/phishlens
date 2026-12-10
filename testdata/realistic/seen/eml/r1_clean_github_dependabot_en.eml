@@ -1,0 +1,16 @@
+Return-Path: <noreply@github.com>
+Received: from mail.github.com (mail.github.com [203.0.113.36]) by mx.company.example with ESMTPS id 000035; Tue, 15 Sep 2026 10:35:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+From: GitHub <noreply@github.com>
+To: a.serikova@company.example
+Subject: [repo] Security advisory for lodash
+Date: Tue, 15 Sep 2026 10:35:00 +0500
+Message-ID: <clean_github_dependabot_en.35@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We found a vulnerability in a dependency used in company/portal.
+Severity: high. Unauthorized prototype pollution in lodash < 4.17.21.
+View the alert: https://github.com/company/portal/security/dependabot/14
+You are receiving this because you have Dependabot alerts enabled.

@@ -1,0 +1,15 @@
+Return-Path: <security@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.49]) by mx.company.example with ESMTPS id 000048; Tue, 15 Sep 2026 10:48:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Отдел ИБ <security@company.example>
+To: all@company.example
+Subject: Памятка: как распознать фишинг
+Date: Tue, 15 Sep 2026 10:48:00 +0500
+Message-ID: <clean_infosec_digest_ru.48@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Коллеги, участились письма якобы от Kaspi и Halyk: «срочно подтвердите данные», «карта заблокирована».
+Никогда не вводите пароль, CVV и код из SMS по ссылке из письма.
+Подозрительное письмо перешлите на security@company.example.

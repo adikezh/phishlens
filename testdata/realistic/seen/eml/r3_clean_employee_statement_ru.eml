@@ -1,0 +1,27 @@
+Return-Path: <m.ospanova@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.98]) by mx.company.example with ESMTPS id 000097; Tue, 15 Sep 2026 10:37:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Мадина Оспанова <m.ospanova@company.example>
+To: a.serikova@company.example
+Subject: Выписка Kaspi для визы
+Date: Tue, 15 Sep 2026 10:37:00 +0500
+Message-ID: <clean_employee_statement_ru.97@company.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_phishlens_realistic"
+
+--=_phishlens_realistic
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Привет! Во вложении выписка из Kaspi для визы, распечатай, пожалуйста.
+
+--=_phishlens_realistic
+Content-Type: application/pdf; name="Выписка.pdf"
+Content-Disposition: attachment; filename="Выписка.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0NvdW50IDAvS2lkc1tdPj5lbmRvYmoKdHJhaWxlcjw8L1Jvb3QgMSAw
+IFI+PgolJUVPRgo=
+
+--=_phishlens_realistic--

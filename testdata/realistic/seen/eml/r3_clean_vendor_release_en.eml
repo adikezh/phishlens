@@ -1,0 +1,13 @@
+Return-Path: <releases@build-tools.example>
+Received: from mail.build-tools.example (mail.build-tools.example [203.0.113.99]) by mx.company.example with ESMTPS id 000098; Tue, 15 Sep 2026 10:38:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=build-tools.example; dkim=pass header.d=build-tools.example; dmarc=pass header.from=build-tools.example
+From: Build Tools <releases@build-tools.example>
+To: a.serikova@company.example
+Subject: Version 4.2 released
+Date: Tue, 15 Sep 2026 10:38:00 +0500
+Message-ID: <clean_vendor_release_en.98@build-tools.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Version 4.2 fixes a bug where webhooks were sent twice and blocked builds were not retried. Changelog: https://build-tools.example/changelog

@@ -1,0 +1,16 @@
+Return-Path: <d.kim@company.example>
+Received: from mail.company.example (mail.company.example [203.0.113.42]) by mx.company.example with ESMTPS id 000041; Tue, 15 Sep 2026 10:41:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Данияр Ким <d.kim@company.example>
+To: a.serikova@company.example
+Subject: Активные задачи на неделю
+Date: Tue, 15 Sep 2026 10:41:00 +0500
+Message-ID: <clean_project_activity_ru.41@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Привет! Список активных задач и активностей на неделю:
+1. Закрыть инвентаризацию основных активов.
+2. Активировать новые лицензии.
+3. Проверить метаданные в каталоге.

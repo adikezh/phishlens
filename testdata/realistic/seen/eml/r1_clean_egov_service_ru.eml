@@ -1,0 +1,14 @@
+Return-Path: <noreply@egov.kz>
+Received: from mail.egov.kz (mail.egov.kz [203.0.113.39]) by mx.company.example with ESMTPS id 000038; Tue, 15 Sep 2026 10:38:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=egov.kz; dkim=pass header.d=egov.kz; dmarc=pass header.from=egov.kz
+From: eGov <noreply@egov.kz>
+To: a.serikova@company.example
+Subject: Справка готова
+Date: Tue, 15 Sep 2026 10:38:00 +0500
+Message-ID: <clean_egov_service_ru.38@egov.kz>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Ваш запрос выполнен. Электронная справка об адресе готова.
+Скачать документ можно в личном кабинете: https://egov.kz/cabinet

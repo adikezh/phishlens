@@ -1,0 +1,13 @@
+Return-Path: <reservations@hotel-aurora.example>
+Received: from mail.hotel-aurora.example (mail.hotel-aurora.example [203.0.113.57]) by mx.company.example with ESMTPS id 000556; Tue, 15 Sep 2026 10:16:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=hotel-aurora.example; dkim=pass header.d=hotel-aurora.example; dmarc=pass header.from=hotel-aurora.example
+From: Hotel Aurora <reservations@hotel-aurora.example>
+To: a.serikova@company.example
+Subject: Reservation 55120 confirmed
+Date: Tue, 15 Sep 2026 10:16:00 +0500
+Message-ID: <c16_hotel_confirmation_en.556@hotel-aurora.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+We look forward to welcoming you on 2 October. A card is required at check-in. Directions: https://hotel-aurora.example/directions

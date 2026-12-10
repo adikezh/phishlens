@@ -1,0 +1,13 @@
+Return-Path: <payroll@hr-docs.example>
+Received: from mail.hr-docs.example (mail.hr-docs.example [203.0.113.15]) by mx.company.example with ESMTPS id 000514; Tue, 15 Sep 2026 10:34:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=hr-docs.example; dkim=pass header.d=hr-docs.example; dmarc=pass header.from=hr-docs.example
+From: Payroll <payroll@hr-docs.example>
+To: a.serikova@company.example
+Subject: Your September payslip is ready
+Date: Tue, 15 Sep 2026 10:34:00 +0500
+Message-ID: <a14_payslip_en.514@hr-docs.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your payslip is available. Sign in with your company account to view it: https://hr-docs.example/payslip

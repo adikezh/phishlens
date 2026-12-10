@@ -1,0 +1,14 @@
+Return-Path: <events@cloud-partner.example>
+Received: from mail.cloud-partner.example (mail.cloud-partner.example [203.0.113.96]) by mx.company.example with ESMTPS id 000095; Tue, 15 Sep 2026 10:35:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=cloud-partner.example; dkim=pass header.d=cloud-partner.example; dmarc=pass header.from=cloud-partner.example
+From: Партнёр Облако <events@cloud-partner.example>
+To: a.serikova@company.example
+Subject: Приглашение на вебинар
+Date: Tue, 15 Sep 2026 10:35:00 +0500
+Message-ID: <clean_partner_webinar_ru.95@cloud-partner.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Приглашаем на вебинар о миграции Microsoft 365, 24 сентября в 11:00. Регистрация: https://cloud-partner.example/webinar
+Отписаться: https://cloud-partner.example/unsubscribe

@@ -1,0 +1,14 @@
+Return-Path: <e.omarov@company-kz.example>
+Received: from mail.company-kz.example (mail.company-kz.example [203.0.113.25]) by mx.company.example with ESMTPS id 000524; Tue, 15 Sep 2026 10:44:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=company-kz.example; dkim=pass header.d=company-kz.example; dmarc=pass header.from=company-kz.example
+From: Ерлан Омаров <e.omarov@company-kz.example>
+To: a.serikova@company.example
+Subject: Срочный платёж
+Date: Tue, 15 Sep 2026 10:44:00 +0500
+Message-ID: <a24_bec_tax_transfer_ru.524@company-kz.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Добрый день. Нужно до 15:00 перевести 4 800 000 тенге по договору с консультантом, реквизиты пришлю отдельно. Договор занесу вечером.
+Ерлан Омаров, финансовый директор

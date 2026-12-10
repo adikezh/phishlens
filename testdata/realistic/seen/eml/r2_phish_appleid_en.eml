@@ -1,0 +1,14 @@
+Return-Path: <noreply@appleid-verify.example>
+Received: from mail.appleid-verify.example (mail.appleid-verify.example [203.0.113.53]) by mx.company.example with ESMTPS id 000052; Tue, 15 Sep 2026 10:52:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=appleid-verify.example; dkim=pass header.d=appleid-verify.example; dmarc=pass header.from=appleid-verify.example
+From: Apple Support <noreply@appleid-verify.example>
+To: a.serikova@company.example
+Subject: Your Apple ID has been locked
+Date: Tue, 15 Sep 2026 10:52:00 +0500
+Message-ID: <phish_appleid_en.52@appleid-verify.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Your Apple ID was used to sign in on a new iPhone. For your protection the account has been locked.
+Verify your account to restore access: https://appleid-verify.example/unlock

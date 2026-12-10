@@ -1,0 +1,15 @@
+Return-Path: <root@anon-mail.example>
+Received: from mail.anon-mail.example (mail.anon-mail.example [203.0.113.63]) by mx.company.example with ESMTPS id 000062; Tue, 15 Sep 2026 10:02:20 +0500
+Authentication-Results: mx.company.example; spf=pass smtp.mailfrom=anon-mail.example; dkim=pass header.d=anon-mail.example; dmarc=pass header.from=anon-mail.example
+From: Неизвестный <root@anon-mail.example>
+To: a.serikova@company.example
+Subject: Прочитайте это письмо
+Date: Tue, 15 Sep 2026 10:02:00 +0500
+Message-ID: <extortion_webcam_ru.62@anon-mail.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Я взломал ваш компьютер и записал вас через веб-камеру.
+Переведите 700 долларов в биткоинах на кошелёк bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4 в течение двух суток,
+иначе запись получат все ваши контакты.
