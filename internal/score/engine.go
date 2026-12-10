@@ -13,11 +13,19 @@ import (
 const (
 	sigOrgBlocklist = "reputation.org_blocklist"
 	sigOrgAllowlist = "reputation.org_allowlist"
+	// SPF, DKIM and DMARC pass on the official domain of the brand
+	sigAlignedOfficial = "auth.aligned_official"
+	// a link that downloads an executable is an attachment by other means
+	sigRiskyDownload = "link.risky_download"
 )
 
 // strongTechnical is the weight at which a single heuristic counts as "strong"
 // for needs_review conflict detection.
 const strongTechnical = 25
+
+// runnableAttachment is the weight at which an attachment signal means "this file can
+// run code" (executables, scripts, macros, executables inside archives).
+const runnableAttachment = 30
 
 // Engine evaluates signals.
 type Engine struct {
@@ -76,7 +84,7 @@ func (e *Engine) Evaluate(in Input) *domain.Analysis {
 	}
 
 	// 4. hard rules (F-4.5.3)
-	blocklisted, allowlisted, tiHit := false, false, false
+	blocklisted, allowlisted, official, tiHit, runnable := false, false, false, false, false
 	strongest := 0.0
 	for _, s := range sigs {
 		switch s.ID {
@@ -84,9 +92,14 @@ func (e *Engine) Evaluate(in Input) *domain.Analysis {
 			blocklisted = true
 		case sigOrgAllowlist:
 			allowlisted = true
+		case sigAlignedOfficial:
+			official = true
 		}
 		if s.Source == domain.SourceTI && s.Weight > 0 {
 			tiHit = true
+		}
+		if (s.Category == domain.CategoryAttachment || s.ID == sigRiskyDownload) && s.Weight >= runnableAttachment && s.Confidence >= 0.9 {
+			runnable = true
 		}
 		if s.Category != domain.CategorySemantic && s.Weight >= strongTechnical && s.Confidence >= 0.8 {
 			strongest = math.Max(strongest, s.Contribution())
@@ -96,7 +109,9 @@ func (e *Engine) Evaluate(in Input) *domain.Analysis {
 		verdict = domain.VerdictPhishing
 		score = max(score, th.Phishing)
 	}
-	if tiHit && verdict == domain.VerdictClean {
+	// A listed domain or a file that runs code is never "clean", however polite the
+	// message around it is. An organisation can still allowlist the sender.
+	if (tiHit || (runnable && !allowlisted)) && verdict == domain.VerdictClean {
 		verdict = domain.VerdictSuspicious
 		score = max(score, th.Suspicious)
 	}
@@ -108,6 +123,13 @@ func (e *Engine) Evaluate(in Input) *domain.Analysis {
 			verdict = domain.VerdictNeedsReview
 		}
 		if allowlisted && score >= th.Phishing {
+			verdict = domain.VerdictNeedsReview
+		}
+		// The rules are silent on lures without a brand or a technical trace, so their
+		// silence is not evidence of safety. The LLM still cannot convict on its own: it
+		// can only withdraw "clean" and hand the message to a person, it must point at
+		// words that are in the message, and it does not outweigh a verified sender.
+		if verdict == domain.VerdictClean && llmPhishing(in.LLM) && !allowlisted && !official {
 			verdict = domain.VerdictNeedsReview
 		}
 	}
@@ -131,6 +153,12 @@ func (e *Engine) Evaluate(in Input) *domain.Analysis {
 	}
 	a.Recommendations = recommendations(a, in.Lang)
 	return a
+}
+
+// llmPhishing is true when the model calls the message phishing and backs it with at
+// least one quote (the LLM service drops quotes that are not in the message).
+func llmPhishing(l *domain.LLMExplain) bool {
+	return l != nil && l.VerdictOpinion == string(domain.VerdictPhishing) && len(l.Highlights) > 0
 }
 
 // confidence grows with the distance from the nearest threshold and the number
@@ -174,8 +202,12 @@ func attackType(sigs []domain.Signal, llm *domain.LLMExplain, verdict domain.Ver
 	switch {
 	case verdict == domain.VerdictClean:
 		return domain.AttackNone
+	case has("content.extortion"):
+		return domain.AttackExtortion
 	case has("attachment."):
 		return domain.AttackMalware
+	case has("content.bank_detail_change") && !has("domain.free_mail_org"):
+		return domain.AttackInvoiceFraud // a "supplier", not a "colleague" on free mail
 	case has("content.bec_pattern"):
 		return domain.AttackBEC
 	case has("content.finance_request") && !has("link."):

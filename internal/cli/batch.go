@@ -3,6 +3,7 @@ package cli
 import (
 	"encoding/json"
 	"fmt"
+	"io"
 	"os"
 	"path/filepath"
 	"sort"
@@ -26,9 +27,12 @@ type batchResult struct {
 	Error      string            `json:"error,omitempty"`
 }
 
-// expected is testdata/expected/<name>.json.
+// expected is testdata/expected/<name>.json. Regression fixtures pin an exact
+// verdict; realistic corpora only say whether the message must be flagged at all,
+// because "suspicious" already stops the reader just as "phishing" does.
 type expected struct {
-	Verdict    domain.Verdict `json:"verdict"`
+	Verdict    domain.Verdict `json:"verdict,omitempty"`
+	Flagged    *bool          `json:"flagged,omitempty"`
 	AttackType string         `json:"attack_type,omitempty"`
 	MinScore   int            `json:"min_score,omitempty"`
 	MaxScore   int            `json:"max_score,omitempty"`
@@ -127,7 +131,7 @@ func newBatchCmd() *cobra.Command {
 func newEvalCmd() *cobra.Command {
 	var dir, expectedDir string
 	var noLLM, online bool
-	var minF1 float64
+	var minF1, minRecall, maxFPR float64
 	cmd := &cobra.Command{
 		Use:   "eval",
 		Short: "Precision/recall/F1 по золотым вердиктам (testdata/expected/<file>.json)",
@@ -148,6 +152,7 @@ func newEvalCmd() *cobra.Command {
 				perClass[v] = &counts{}
 			}
 			evaluated, correct := 0, 0
+			var det detection
 			w := cmd.OutOrStdout()
 			for _, r := range results {
 				name := strings.TrimSuffix(r.File, filepath.Ext(r.File))
@@ -159,6 +164,10 @@ func newEvalCmd() *cobra.Command {
 				var exp expected
 				if err := json.Unmarshal(raw, &exp); err != nil {
 					return fmt.Errorf("%s: %w", name, err)
+				}
+				if exp.Flagged != nil {
+					det.add(w, r, *exp.Flagged)
+					continue
 				}
 				evaluated++
 				ok := r.Verdict == exp.Verdict && r.Error == ""
@@ -186,6 +195,14 @@ func newEvalCmd() *cobra.Command {
 					}
 				}
 				fmt.Fprintf(w, "  %s %-32s got %-12s %3d  want %-12s %s\n", mark, r.File, r.Verdict, r.Score, exp.Verdict, r.Error)
+			}
+			if det.total() > 0 {
+				if err := det.report(w, minRecall, maxFPR); err != nil {
+					return err
+				}
+				if evaluated == 0 {
+					return nil
+				}
 			}
 			if evaluated == 0 {
 				return fmt.Errorf("no expected files found in %s", expectedDir)
@@ -223,8 +240,50 @@ func newEvalCmd() *cobra.Command {
 	cmd.Flags().StringVar(&expectedDir, "expected", "testdata/expected", "каталог золотых вердиктов")
 	cmd.Flags().BoolVar(&noLLM, "no-llm", true, "без LLM")
 	cmd.Flags().Float64Var(&minF1, "min-f1", 0, "порог macro-F1 для CI (0 = не проверять)")
+	cmd.Flags().Float64Var(&minRecall, "min-recall", 0, "для корпуса с метками flagged: минимальная доля найденных атак")
+	cmd.Flags().Float64Var(&maxFPR, "max-fpr", 1, "для корпуса с метками flagged: максимальная доля ложных тревог")
 	cmd.Flags().BoolVar(&online, "online", false, "включить сетевые проверки репутации (DNSBL/TI/RDAP)")
 	return cmd
+}
+
+// detection counts flagged-vs-clean outcomes. An analysis error on an attack is a
+// miss, and on a clean message it is a false alarm: neither may look like success.
+type detection struct{ tp, fn, fp, tn, loud int }
+
+func (d *detection) total() int { return d.tp + d.fn + d.fp + d.tn }
+
+func (d *detection) add(w io.Writer, r batchResult, want bool) {
+	got := r.Verdict != domain.VerdictClean && r.Error == ""
+	mark := "ok  "
+	switch {
+	case want && got:
+		d.tp++
+	case want:
+		d.fn++
+		mark = "MISS"
+	case got || r.Error != "":
+		d.fp++
+		mark = "FP  "
+		if r.Verdict == domain.VerdictPhishing {
+			d.loud++
+		}
+	default:
+		d.tn++
+	}
+	fmt.Fprintf(w, "  %s %-36s %-12s %3d  %s\n", mark, r.File, r.Verdict, r.Score, r.Error)
+}
+
+func (d *detection) report(w io.Writer, minRecall, maxFPR float64) error {
+	recall, fpr := safeDiv(d.tp, d.tp+d.fn), safeDiv(d.fp, d.fp+d.tn)
+	fmt.Fprintf(w, "\n  attacks found %d/%d (recall %.2f)  false alarms %d/%d (rate %.2f, %d of them as phishing)  precision %.2f\n",
+		d.tp, d.tp+d.fn, recall, d.fp, d.fp+d.tn, fpr, d.loud, safeDiv(d.tp, d.tp+d.fp))
+	if recall < minRecall {
+		return fmt.Errorf("recall %.2f below threshold %.2f", recall, minRecall)
+	}
+	if fpr > maxFPR {
+		return fmt.Errorf("false alarm rate %.2f above threshold %.2f", fpr, maxFPR)
+	}
+	return nil
 }
 
 func contains(list []string, s string) bool {

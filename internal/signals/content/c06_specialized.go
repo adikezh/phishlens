@@ -14,7 +14,7 @@ func bankDetailChange(_ context.Context, in *signals.Input) ([]domain.Signal, er
 	if m == "" {
 		return nil, nil
 	}
-	return []domain.Signal{signals.New(IDBankDetailChange, domain.CategoryContent, 15, 0.95,
+	return []domain.Signal{signals.New(IDBankDetailChange, domain.CategoryContent, 25, 0.95,
 		m, in.Lang, m)}, nil
 }
 

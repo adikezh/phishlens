@@ -29,6 +29,8 @@ type PromptData struct {
 	Subject     string
 	From        string
 	ReplyTo     string
+	Sender      string // SenderRelation
+	Recipient   string // recipient domains
 	Links       string
 	Attachments string
 	Body        string

@@ -5,6 +5,7 @@
 # domains     — официальные домены (письмо с них считается легитимным при SPF+DKIM+DMARC pass)
 # esp_domains — домены рассылочных платформ/партнёров, с которых бренд реально шлёт
 # keywords    — слова в теме/теле, по которым определяется имитация (без учёта регистра)
+#               только имена: обычные слова («актив», «рахмет», «мечта», «салық») сюда не добавлять
 # locale      — kz | ru | global
 # colors      — фирменные цвета (hex) for screenshot colour matching
 # logo_phash  — pHash логотипа; matched against decoded inline images
@@ -87,7 +88,7 @@ brands:
     locale: kz
   - name: Комитет государственных доходов
     domains: [kgd.gov.kz, salyk.kz, cabinet.salyk.kz]
-    keywords: [кгд, комитет государственных доходов, налоговая, salyk, салық, cabinet.salyk]
+    keywords: [кгд, комитет государственных доходов, кабинет налогоплательщика, налоговая, salyk, cabinet.salyk]
     locale: kz
   - name: ЕНПФ
     domains: [enpf.kz]
@@ -95,7 +96,7 @@ brands:
     locale: kz
   - name: Госкорпорация Правительство для граждан
     domains: [gov.kz]
-    keywords: [gov.kz, министерство, акимат]
+    keywords: [gov.kz]
     locale: kz
   - name: Казпочта
     domains: [post.kz, kazpost.kz]
@@ -114,7 +115,7 @@ brands:
     colors: ["#FFCC00"]
   - name: Kcell
     domains: [kcell.kz, activ.kz]
-    keywords: [kcell, кселл, activ, актив]
+    keywords: [kcell, кселл, activ]
     locale: kz
   - name: Tele2 Kazakhstan
     domains: [tele2.kz, altel.kz]
@@ -130,7 +131,7 @@ brands:
     locale: kz
   - name: Kolesa
     domains: [kolesa.kz, krisha.kz, market.kz]
-    keywords: [kolesa, колеса, krisha, крыша]
+    keywords: [kolesa, kolesa.kz, krisha, krisha.kz]
     locale: kz
   - name: Air Astana
     domains: [airastana.com, flyarystan.com]
@@ -138,7 +139,7 @@ brands:
     locale: kz
   - name: Chocofamily
     domains: [chocofamily.kz, rakhmet.kz, chocotravel.com]
-    keywords: [chocofamily, rakhmet, рахмет, chocotravel]
+    keywords: [chocofamily, rakhmet, chocotravel]
     locale: kz
   - name: Magnum
     domains: [magnum.kz]
@@ -173,7 +174,7 @@ brands:
   - name: Microsoft
     domains: [microsoft.com, office.com, microsoftonline.com, sharepoint.com, onedrive.com, office365.com, azure.com]
     esp_domains: [email.microsoft.com, microsoft-noreply.com]
-    keywords: [microsoft, office 365, office365, outlook, onedrive, sharepoint, teams, майкрософт]
+    keywords: [microsoft, office 365, office365, outlook, onedrive, sharepoint, microsoft teams, майкрософт]
     locale: global
     colors: ["#0078D4"]
   - name: Google
@@ -280,7 +281,7 @@ brands:
     locale: kz
   - name: Mechta
     domains: [mechta.kz]
-    keywords: [mechta, мечта]
+    keywords: [mechta, mechta.kz]
     locale: kz
   - name: Arbuz.kz
     domains: [arbuz.kz]
@@ -432,7 +433,7 @@ brands:
     locale: global
   - name: Booking.com
     domains: [booking.com]
-    keywords: [booking, booking.com]
+    keywords: [booking.com]
     locale: global
   - name: Airbnb
     domains: [airbnb.com]
@@ -445,4 +446,86 @@ brands:
   - name: Bolt
     domains: [bolt.eu]
     keywords: [bolt]
+    locale: global
+
+  # ---------- Часто подделываемые (по корпусу настоящего фишинга) ----------
+  - name: WeTransfer
+    domains: [wetransfer.com]
+    keywords: [wetransfer, we transfer]
+    locale: global
+  - name: Intuit
+    domains: [intuit.com, quickbooks.com, turbotax.com]
+    keywords: [intuit, quickbooks, turbotax]
+    locale: global
+  - name: Wells Fargo
+    domains: [wellsfargo.com]
+    keywords: [wells fargo]
+    locale: global
+  - name: Chase
+    domains: [chase.com, jpmorganchase.com]
+    keywords: [jpmorgan chase, chase bank, chase online]
+    locale: global
+  - name: Bank of America
+    domains: [bankofamerica.com, bofa.com]
+    keywords: [bank of america]
+    locale: global
+  - name: Citibank
+    domains: [citi.com, citibank.com]
+    keywords: [citibank]
+    locale: global
+  - name: HSBC
+    domains: [hsbc.com, hsbc.kz, hsbc.co.uk]
+    keywords: [hsbc]
+    locale: global
+  - name: USAA
+    domains: [usaa.com]
+    keywords: [usaa]
+    locale: global
+  - name: American Express
+    domains: [americanexpress.com, aexp.com]
+    keywords: [american express, amex]
+    locale: global
+  - name: Yahoo
+    domains: [yahoo.com, yahooinc.com]
+    keywords: [yahoo]
+    locale: global
+  - name: AOL
+    domains: [aol.com]
+    keywords: [aol]
+    locale: global
+  - name: Zimbra
+    domains: [zimbra.com]
+    keywords: [zimbra]
+    locale: global
+  - name: Avast
+    domains: [avast.com]
+    keywords: [avast]
+    locale: global
+  - name: Norton
+    domains: [norton.com, nortonlifelock.com]
+    keywords: [norton antivirus, norton lifelock]
+    locale: global
+  - name: Coinbase
+    domains: [coinbase.com]
+    keywords: [coinbase]
+    locale: global
+  - name: MetaMask
+    domains: [metamask.io]
+    keywords: [metamask]
+    locale: global
+  - name: Spotify
+    domains: [spotify.com]
+    keywords: [spotify]
+    locale: global
+  - name: eBay
+    domains: [ebay.com]
+    keywords: [ebay]
+    locale: global
+  - name: Standard Bank
+    domains: [standardbank.co.za]
+    keywords: [standard bank]
+    locale: global
+  - name: TSB
+    domains: [tsb.co.uk]
+    keywords: [tsb bank, tsb online]
     locale: global

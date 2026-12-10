@@ -22,7 +22,44 @@ func matcher(t *testing.T) *Matcher {
 	require.GreaterOrEqual(t, len(list), 100)
 	rd, err := refdata.Load(data.FS, "")
 	require.NoError(t, err)
-	return NewMatcher(list, rd.Homoglyphs)
+	m := NewMatcher(list, rd.Homoglyphs)
+	m.SetFreeMail(rd.FreeMailDomains)
+	return m
+}
+
+// A brand can be claimed (display name, lookalike) or merely mentioned; only the
+// first is impersonation.
+func TestMatchClaimVersusMention(t *testing.T) {
+	m := matcher(t)
+	cases := []struct {
+		name, from, subject, body string
+		wantBrand, wantMethod     string
+	}{
+		{"display name claims the brand", "Kaspi Bank <info@random.example>", "", "", "Kaspi", MethodDisplay},
+		{"display name on a public mailbox", "Kaspi Bank <kaspi.support@yandex.kz>", "", "", "Kaspi", MethodDisplay},
+		{"declined Cyrillic brand name", "От Билайна <a@random.example>", "", "", "Beeline Kazakhstan", MethodDisplay},
+		{"mention in the body", "Мадина <m@company.example>", "Обед", "скиньте мне на Kaspi", "Kaspi", MethodKeyword},
+		{"typo domain of a named brand", "Служба <a@kaspii.kz>", "Kaspi", "", "Kaspi", MethodSimilarity},
+		{"spelling neighbour, brand not named", "Ольга <o@stream.example>", "Макеты", "", "", ""},
+		{"common word in a private domain", "Tom <tom@slack.net>", "Goodbye", "see you", "", ""},
+		{"common word when the brand is named", "Slack <a@slack-invite.example>", "Join Slack", "", "Slack", "typosquat"},
+		{"person on a public mailbox", "Ольга <o@yandex.kz>", "Привет", "", "", ""},
+		{"ordinary words that resemble brands", "Данияр <d@company.example>", "Активные задачи", "активировать метаданные, включить доступ, рахмет, крыша, салық", "", ""},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			mail := &domain.ParsedMail{From: parse.ParseAddress(tc.from), Subject: tc.subject, TextBody: tc.body}
+			got := m.Match(mail)
+			if tc.wantBrand == "" {
+				require.Nil(t, got, "%+v", got)
+				return
+			}
+			require.NotNil(t, got)
+			require.Equal(t, tc.wantBrand, got.Name)
+			require.Equal(t, tc.wantMethod, got.Method)
+			require.False(t, got.Official)
+		})
+	}
 }
 
 // D-04 table: lookalike vs official vs unrelated.
@@ -61,6 +98,10 @@ func TestMatchDomain(t *testing.T) {
 		{"example.com", "", false},
 		{"news.ycombinator.com", "", false},
 		{"bank.kz", "", false},
+		// generic words from official domains (market.kz, office.com) identify nobody
+		{"office-market.kz", "", false},
+		{"home-credit-consult.kz", "", false},
+		{"city-telecom.kz", "", false},
 	}
 	for _, tc := range cases {
 		t.Run(tc.host, func(t *testing.T) {

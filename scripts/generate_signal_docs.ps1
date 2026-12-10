@@ -6,10 +6,10 @@ $signalIDs = @(
     'auth.aligned_official','auth.dkim_fail','auth.dmarc_fail','auth.spf_fail','auth.unverified',
     'attachment.archive_encrypted','attachment.archive_executable','attachment.dangerous_ext','attachment.double_ext','attachment.html_active','attachment.macro','attachment.pdf_active','attachment.rtl_override','attachment.virustotal',
     'brand.sender_mismatch',
-    'content.bank_detail_change','content.bec_pattern','content.card_data_request','content.credential_request','content.finance_request','content.generic_greeting','content.hidden_text','content.image_only','content.kz_identifier','content.language_mismatch','content.sms_code_request','content.threat','content.urgency',
-    'domain.brand_lookalike','domain.free_mail_org','domain.mixed_script','domain.punycode','domain.risky_tld',
+    'content.account_action','content.advance_fee','content.bank_detail_change','content.bec_pattern','content.card_data_request','content.credential_request','content.extortion','content.finance_request','content.generic_greeting','content.hidden_text','content.image_only','content.kz_identifier','content.language_mismatch','content.mailbox_lure','content.sms_code_request','content.text_obfuscation','content.threat','content.unexpected_money','content.urgency',
+    'domain.brand_lookalike','domain.free_mail_org','domain.mixed_script','domain.punycode','domain.recipient_lookalike','domain.risky_tld',
     'header.bulk_mailer_personal','header.date_skew','header.displayname_email','header.messageid_mismatch','header.messageid_missing','header.received_ip_listed','header.received_private_ip','header.replyto_mismatch','header.returnpath_mismatch',
-    'link.brand_lookalike','link.cloud_form','link.data_uri','link.ip_host','link.login_form','link.many_domains','link.missing_unsubscribe','link.nonstandard_port','link.obfuscated','link.punycode','link.shortener','link.text_href_mismatch','link.tracking_pixel',
+    'link.brand_lookalike','link.cloud_form','link.data_uri','link.ip_host','link.login_form','link.many_domains','link.missing_unsubscribe','link.nonstandard_port','link.obfuscated','link.punycode','link.risky_download','link.shortener','link.text_href_mismatch','link.tracking_pixel',
     'reputation.domain_age','reputation.domain_listed','reputation.ip_listed','reputation.org_allowlist','reputation.org_blocklist',
     'semantic.llm_clean','semantic.llm_phishing','semantic.llm_suspicious'
 )

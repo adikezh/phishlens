@@ -2,8 +2,10 @@ package link
 
 import (
 	"context"
+	"net"
 
 	"github.com/phishlens/phishlens/internal/domain"
+	"github.com/phishlens/phishlens/internal/netutil"
 	"github.com/phishlens/phishlens/internal/signals"
 )
 
@@ -11,7 +13,11 @@ import (
 func ipHost(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
 	var out []domain.Signal
 	seenPort := false
+	internal := in.InternalSender()
 	for _, l := range in.Mail.Links {
+		if internal && netutil.IsPrivateOrLocal(net.ParseIP(l.Domain)) && l.IsIP {
+			continue // monitoring and intranet links between colleagues
+		}
 		if l.IsIP {
 			out = append(out, signals.New(IDIPHost, domain.CategoryLink, 20, 0.9, l.Href, in.Lang, l.Href))
 		}

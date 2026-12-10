@@ -18,11 +18,20 @@ func languageMismatch(_ context.Context, in *signals.Input) ([]domain.Signal, er
 	}
 	messageLang := normalizeLocale(in.Mail.Language)
 	brandLang := normalizeLocale(in.Brand.Locale)
-	if messageLang == "" || brandLang == "" || messageLang == brandLang {
+	expected, known := brandLanguages[brandLang]
+	if messageLang == "" || !known || expected[messageLang] {
 		return nil, nil
 	}
 	evidence := fmt.Sprintf("message=%s, brand=%s (%s)", messageLang, brandLang, in.Brand.Name)
 	return []domain.Signal{signals.New(IDLanguageMismatch, domain.CategoryContent, 12, 0.8, evidence, in.Lang, messageLang, brandLang, in.Brand.Name)}, nil
+}
+
+// brandLanguages lists the languages each brand locale normally writes in.
+// Kazakhstani companies use Russian as readily as Kazakh; global brands write in
+// the reader's language, so they have no entry and never mismatch.
+var brandLanguages = map[string]map[string]bool{
+	"kz": {"kz": true, "ru": true},
+	"ru": {"ru": true, "kz": true},
 }
 
 func normalizeLocale(locale string) string {

@@ -6,12 +6,14 @@ import (
 	"strings"
 
 	"github.com/phishlens/phishlens/internal/domain"
-	"github.com/phishlens/phishlens/internal/refdata"
 	"github.com/phishlens/phishlens/internal/signals"
 )
 
-// reBankChange spots "bank details changed" phrasing (invoice fraud).
-var reBankChange = regexp.MustCompile(`(?i)(нов\w+ реквизит|смен\w+ реквизит|измен\w+ реквизит|new bank details|updated (bank|banking) details|changed our bank|жаңа реквизит)`)
+// reBankChange spots "bank details changed" phrasing (invoice fraud). It runs on
+// normalised text; \p{L} is required because \w does not match Cyrillic in Go.
+var reBankChange = regexp.MustCompile(`(?:нов|смен|измен)\p{L}*\s+(?:\p{L}+\s+){0,2}(?:реквизит|расчетн\p{L}+ счет)\p{L}*|реквизиты (?:изменились|сменились)|сменил\p{L}* банк|(?:переш(?:ел|ла|ли)|переход\p{L}*) (?:в|на) (?:друг|нов)\p{L}+ банк|` +
+	`new (?:bank|account) details|(?:paid|pay|payments?|transfer) to (?:the|our) new (?:bank )?account|updated (?:bank|banking|remittance|payment) (?:details|information|instructions)|changed our bank|` +
+	`жаңа реквизит\p{L}*`)
 var reKZIdentifier = regexp.MustCompile(`\b\d{12}\b`)
 
 // C-06: finance vocabulary combined with a request; bank-detail change is high confidence.
@@ -34,7 +36,7 @@ func financeRequest(_ context.Context, in *signals.Input) ([]domain.Signal, erro
 		}
 		return []domain.Signal{signals.New(IDFinanceRequest, domain.CategoryContent, 10, 1, evidence, in.Lang, evidence)}, nil
 	}
-	hits := matchAll(text, func(k *refdata.KeywordSet) []string { return k.Finance }, in.Data.AllKeywords(), 4)
+	hits := matchAll(text, pickFinance, in.Data.AllKeywords(), 4)
 	if len(hits) < 2 {
 		return nil, nil
 	}

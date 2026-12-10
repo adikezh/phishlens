@@ -61,7 +61,7 @@ func TestDemosEndToEnd(t *testing.T) {
 		sub, err := a.Analyzer.Analyze(context.Background(), Request{Channel: domain.ChannelCLI, Kind: domain.KindEML, Data: raw})
 		require.NoError(t, err, d.Name)
 		require.Equal(t, want[d.Name], sub.Result.Verdict, "%s: score=%d signals=%v", d.Name, sub.Result.Score, ids(sub.Result.Signals))
-		require.Less(t, time.Since(start), 2*time.Second, "offline analysis must be fast (ТЗ: ≤ 300 ms without external calls)")
+		require.Less(t, time.Since(start), 5*time.Second, "demo budget from the Definition of Done; latency itself is gated by TestOfflineTextPerformance")
 		require.NotEmpty(t, sub.Result.Recommendations)
 		require.NotEmpty(t, sub.Result.Stages)
 

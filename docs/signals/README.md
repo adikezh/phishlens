@@ -30,11 +30,13 @@
 | header.received_private_ip | H-05 hygiene | 3 | ✅ low-confidence route anomaly |
 | domain.punycode / mixed_script | D-03 | 20/25 | ✅ |
 | domain.brand_lookalike | D-04 | 30 | ✅ (таблица в brands_test) |
+| domain.recipient_lookalike | D-04 | 45 | ✅ домен похож на домен самого получателя |
 | domain.free_mail_org | D-05 | 15 | ✅ |
 | domain.risky_tld | D-06 | 10×risk | ✅ |
 | link.text_href_mismatch | L-01 | 20 | ✅ |
 | link.ip_host / nonstandard_port | L-02 | 20/8 | ✅ |
 | link.shortener | L-03 | 10 | ✅ HEAD-разворачивание с лимитом редиректов и SSRF guard |
+| link.risky_download | A-01/A-02 | 40 | ✅ архив или исполняемый файл по ссылке, без скачивания |
 | link.tracking_pixel / missing_unsubscribe | L-07 | 8/8 | ✅ статический HTML/inline-image анализ |
 | QR URL from image | L-08 | — | ✅ gozxing decode; URL проходит обычный link-анализ |
 | link.obfuscated | L-04 | 15 | ✅ |
@@ -47,14 +49,20 @@
 | content.urgency / threat | C-01 | 10/10 | ✅ ru/en/kz |
 | content.credential_request | C-02 | 20 | ✅ |
 | content.sms_code_request / card_data_request | C-02 | 12/12 | ✅ specialized credential requests |
-| content.generic_greeting | C-03 | 8 | ✅ |
-| content.language_mismatch | C-04 | 12 | ✅ detected message language vs configured brand locale |
+| content.account_action | C-02 | 25 | ✅ «подтвердите учётную запись», «verify your account» |
+| content.mailbox_lure | C-02 | 45 | ✅ посторонний пишет о вашем почтовом ящике |
+| content.advance_fee | C-05 | 50 | ✅ «нигерийские письма» |
+| content.unexpected_money | C-06 | 25 | ✅ доплата за посылку, внезапная выплата |
+| content.text_obfuscation | C-07 | 35 | ✅ невидимые символы и буквы другого алфавита внутри слов |
+| content.extortion | C-01 | 60 | ✅ угроза + требование + криптовалюта |
+| content.generic_greeting | C-03 | 15 | ✅ «Dear customer» и обращение по адресу почты |
+| content.language_mismatch | C-04 | 12 | ✅ английское письмо от казахстанского или российского бренда; глобальные бренды не проверяются |
 | content.bec_pattern | C-05 | 40 | ✅ |
 | content.finance_request | C-06 | 10 | ✅ keywords + KZ IIN/BIN mod-11 check |
-| content.bank_detail_change / kz_identifier | C-06 | 15/6 | ✅ split invoice-fraud evidence |
+| content.bank_detail_change / kz_identifier | C-06 | 25/6 | ✅ split invoice-fraud evidence |
 | content.hidden_text | C-07 | 15 | ✅ |
 | content.image_only | C-08 | 10 | ✅ |
-| brand.sender_mismatch | F-4.3.3 | 35 | ✅ |
+| brand.sender_mismatch | F-4.3.3 | 40 | ✅ бренд назван отправителем; простое упоминание в тексте весит 0.6 и только со ссылкой мимо бренда |
 | reputation.org_blocklist / org_allowlist | R-03 | 100/−30 | ✅ |
 | reputation.ip_listed | R-01 | 30 | ✅ DNSBL |
 | reputation.domain_listed | D-02/R-02 | 40 | ✅ local list + OpenPhish + optional authenticated URLhaus |

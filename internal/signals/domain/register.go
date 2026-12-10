@@ -9,11 +9,12 @@ import (
 )
 
 const (
-	IDPunycode       = "domain.punycode"        // D-03
-	IDMixedScript    = "domain.mixed_script"    // D-03
-	IDBrandLookalike = "domain.brand_lookalike" // D-04
-	IDFreeMailOrg    = "domain.free_mail_org"   // D-05
-	IDRiskyTLD       = "domain.risky_tld"       // D-06
+	IDPunycode           = "domain.punycode"            // D-03
+	IDMixedScript        = "domain.mixed_script"        // D-03
+	IDBrandLookalike     = "domain.brand_lookalike"     // D-04
+	IDRecipientLookalike = "domain.recipient_lookalike" // D-04
+	IDFreeMailOrg        = "domain.free_mail_org"       // D-05
+	IDRiskyTLD           = "domain.risky_tld"           // D-06
 )
 
 // Register adds domain checks.
@@ -21,6 +22,7 @@ func Register(r *signals.Registry) {
 	r.Register(
 		signals.NewFunc(IDPunycode, domain.CategoryDomain, punycodeOnly),
 		signals.NewFunc(IDMixedScript, domain.CategoryDomain, mixedScriptOnly),
+		signals.NewFunc(IDRecipientLookalike, domain.CategoryDomain, recipientLookalike),
 		signals.NewFunc(IDBrandLookalike, domain.CategoryDomain, brandLookalike),
 		signals.NewFunc(IDFreeMailOrg, domain.CategoryDomain, freeMailOrg),
 		signals.NewFunc(IDRiskyTLD, domain.CategoryDomain, riskyTLD),

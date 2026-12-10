@@ -13,6 +13,7 @@ import (
 
 	"github.com/phishlens/phishlens/internal/domain"
 	"github.com/phishlens/phishlens/internal/i18n"
+	"github.com/phishlens/phishlens/internal/netutil"
 	"github.com/phishlens/phishlens/internal/refdata"
 	"github.com/phishlens/phishlens/internal/sandbox"
 )
@@ -24,6 +25,10 @@ type BrandLookup interface {
 	MatchDomain(host string) (name string, official bool, method string, score float64)
 	// IsOfficial reports whether host belongs to brand's official/ESP domains.
 	IsOfficial(brand, host string) bool
+	// Mentions reports whether the message names the brand in visible text.
+	Mentions(brand string, mail *domain.ParsedMail) bool
+	// Credible is false when a lookalike found by method may be a coincidence.
+	Credible(brand, method string, mail *domain.ParsedMail) bool
 }
 
 // ListLookup answers organisation allow/block list questions (R-03).
@@ -56,6 +61,32 @@ type Input struct {
 	Rep     ReputationLookup
 	Sandbox LinkSandbox
 	LLM     *domain.LLMExplain // set before the semantic stage
+}
+
+// InternalSender reports whether the message is authenticated mail from the
+// recipient's own organisation. Heuristics about strangers (impersonation, private
+// addresses in links) say little about such a message; a compromised colleague is
+// still covered by link, attachment and credential checks.
+func (in *Input) InternalSender() bool {
+	m := in.Mail
+	if m == nil || m.From.Domain == "" || !m.AuthResults.AllPass() || in.FreeMailSender() {
+		return false
+	}
+	for _, to := range m.To {
+		if netutil.SameRegistrable(to.Domain, m.From.Domain) {
+			return true
+		}
+	}
+	return false
+}
+
+// FreeMailSender reports whether the message came from a public mail provider.
+func (in *Input) FreeMailSender() bool {
+	if in.Mail == nil || in.Data == nil {
+		return false
+	}
+	_, free := in.Data.FreeMailDomains[in.Mail.From.Domain]
+	return free
 }
 
 // Check is one heuristic.

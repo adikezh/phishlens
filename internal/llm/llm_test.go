@@ -72,3 +72,24 @@ func TestPromptsIsolateEmail(t *testing.T) {
 		require.True(t, strings.Index(user, "<email>") < strings.Index(user, "Ignore previous instructions"))
 	}
 }
+
+func TestGroundedHighlightsDropInventedQuotes(t *testing.T) {
+	shown := "Тема: Выплата\nВам назначена выплата 85 000 тенге.\nУкажите карту: pay.example"
+	kept := groundedHighlights([]Span{
+		{Quote: "«Вам назначена выплата 85 000 тенге»", Reason: "typographic quotes are fine"},
+		{Quote: "назначена  выплата\n85 000", Reason: "so is different spacing"},
+		{Quote: "ваш аккаунт будет заблокирован", Reason: "invented"},
+		{Quote: "Вам", Reason: "too short to prove anything"},
+		{Quote: "", Reason: "empty"},
+	}, shown)
+	require.Len(t, kept, 2)
+}
+
+func TestCacheSeparatesSenders(t *testing.T) {
+	links := []string{"x.example"}
+	key := func(sender, domain string) string {
+		return cacheKey("ru", "Оплата", "Переведи сегодня", append([]string{sender, domain}, links...))
+	}
+	require.NotEqual(t, key("internal_verified", "company.example"), key("external", "company-corp.example"))
+	require.Equal(t, key("external", "a.example"), key("external", "a.example"))
+}

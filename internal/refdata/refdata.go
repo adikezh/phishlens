@@ -25,7 +25,9 @@ type KeywordSet struct {
 	Threat     []string `yaml:"threat"`
 	Finance    []string `yaml:"finance"`
 	Credential []string `yaml:"credential"`
-	BEC        []string `yaml:"bec"`
+	BEC        []string `yaml:"bec"`  // isolation: secrecy, "can't talk", switching channel
+	Busy       []string `yaml:"busy"` // ordinary unavailability, weak on its own
+	Gift       []string `yaml:"gift"` // gift cards and certificates
 }
 
 // Data is the loaded reference set shared by all signals.

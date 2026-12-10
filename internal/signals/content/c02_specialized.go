@@ -3,31 +3,33 @@ package content
 import (
 	"context"
 	"regexp"
-	"strings"
 
 	"github.com/phishlens/phishlens/internal/domain"
 	"github.com/phishlens/phishlens/internal/signals"
 )
 
+// Patterns run on normalised text (lower case, ё → е).
 var (
-	smsCodePattern  = regexp.MustCompile(`(?i)(?:sms|text message|one[- ]time|otp|код из смс|одноразовый код|растау коды)`)
-	cardDataPattern = regexp.MustCompile(`(?i)(?:card|credit card|cvv|cvc|карты|номер карты|срок действия)`)
+	smsCodePattern = regexp.MustCompile(`(?:^|[^\p{L}])(?:код(?:а|ом|ы)? (?:из |от )?(?:sms|смс|telegram|whatsapp)|(?:sms|смс)[- ]код|код (?:подтверждения|доступа)|одноразов\p{L}+ (?:код|парол)|придет код|` +
+		`otp(?:[^\p{L}]|$)|one[- ]time (?:code|password|passcode)|verification code|security code|` +
+		`(?:sms|смс) код|растау код)`)
+	cardDataPattern = regexp.MustCompile(`номер\p{L}* (?:вашей )?карт|данные карт|срок действия|карту для (?:зачислен|получен|возврат)|(?:^|[^\p{L}])(?:cvv2?|cvc2?)(?:[^\p{L}]|$)|` +
+		`card (?:number|details|data)|(?:with|your) (?:credit |debit |payment )?card(?:[^\p{L}]|$)|expiration date|` +
+		`карта (?:нөмірі|деректері)`)
 )
 
 func smsCodeRequest(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
-	text := fullText(in)
-	if !smsCodePattern.MatchString(text) {
+	c := askedFor(fullText(in), smsCodePattern)
+	if c == "" {
 		return nil, nil
 	}
-	return []domain.Signal{signals.New(IDSMSCodeRequest, domain.CategoryContent, 12, 0.85,
-		"request for SMS/OTP code", in.Lang)}, nil
+	return []domain.Signal{signals.New(IDSMSCodeRequest, domain.CategoryContent, 12, 0.85, c, in.Lang)}, nil
 }
 
 func cardDataRequest(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
-	text := fullText(in)
-	if !cardDataPattern.MatchString(text) {
+	c := askedFor(fullText(in), cardDataPattern)
+	if c == "" {
 		return nil, nil
 	}
-	return []domain.Signal{signals.New(IDCardDataRequest, domain.CategoryContent, 12, 0.8,
-		strings.TrimSpace("request for payment-card data"), in.Lang)}, nil
+	return []domain.Signal{signals.New(IDCardDataRequest, domain.CategoryContent, 12, 0.8, c, in.Lang)}, nil
 }

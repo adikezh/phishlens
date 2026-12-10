@@ -15,7 +15,7 @@
 
 ## Принципы (ТЗ §2)
 
-- **Сигнал — единица доказательства.** Каждая эвристика возвращает `domain.Signal{ID, Category, Weight, Confidence, Evidence, Explanation, Source}`. Вердикт = `clamp(Σ weight×confidence)` + жёсткие правила (`internal/score`). LLM — только категория `semantic` (±25) и объяснение; он не может поставить `clean` при сильном техническом сигнале (→ `needs_review`).
+- **Сигнал — единица доказательства.** Каждая эвристика возвращает `domain.Signal{ID, Category, Weight, Confidence, Evidence, Explanation, Source}`. Вердикт = `clamp(Σ weight×confidence)` + жёсткие правила (`internal/score`). LLM — только категория `semantic` (±25) и объяснение; он не может поставить `clean` при сильном техническом сигнале (→ `needs_review`). Обратный случай: правила молчат, LLM говорит `phishing` и приводит цитату, которая есть в письме → тоже `needs_review`. Осудить письмо в одиночку LLM не может, проверенный отправитель бренда и allowlist весят больше, мнение `suspicious` вердикт не меняет.
 - **Деградация вместо падения.** Ошибка любой сетевой стадии (DNSBL, TI, LLM) даёт `Analysis.Warnings[]`, а не ошибку запроса. `app.Options.Offline` полностью отключает сеть (batch/eval/тесты).
 - **PII не покидает процесс.** `llm.Redactor` заменяет email/телефон/ИИН/карту/IBAN плейсхолдерами до любого внешнего вызова; словарь замен не сохраняется.
 - **Приватность по умолчанию.** `storage.store_bodies=false` → в БД только метаданные, скор и сигналы без evidence.

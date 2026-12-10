@@ -20,6 +20,7 @@ import (
 	"github.com/phishlens/phishlens/internal/domain"
 	"github.com/phishlens/phishlens/internal/netutil"
 	"github.com/phishlens/phishlens/internal/similarity"
+	"github.com/phishlens/phishlens/internal/textmatch"
 )
 
 // Brand is one entry of brands.yaml (or a custom org brand, F-4.3.4).
@@ -89,13 +90,40 @@ func (b *Brand) labels() []string {
 }
 
 // stopLabel are brand tokens too generic to indicate imitation on their own.
-var stopLabel = map[string]bool{"bank": true, "mail": true, "cloud": true, "live": true, "meta": true, "post": true, "pay": true, "group": true, "kazakhstan": true, "national": true}
+// They come from names ("First Credit") and from official domains (market.kz,
+// office.com): any company may own office-market.kz without imitating anybody.
+var stopLabel = map[string]bool{
+	"bank": true, "mail": true, "cloud": true, "live": true, "meta": true, "post": true, "pay": true, "group": true,
+	"kazakhstan": true, "national": true, "market": true, "office": true, "home": true, "credit": true, "city": true,
+	"cargo": true, "exchange": true, "stock": true, "union": true, "western": true, "life": true, "telecom": true,
+	"railways": true, "freedom": true, "pizza": true, "astana": true, "russia": true, "russian": true,
+	"altyn": true, "alatau": true, "bereke": true, "otbasy": true, "qazaq": true, "temir": true, "zholy": true,
+	"america": true, "american": true, "express": true, "standard": true, "wells": true, "online": true,
+	"(government": true, "citizens)": true, "казахстан": true, "комитет": true, "правительство": true,
+	"государственных": true, "доходов": true, "граждан": true, "госкорпорация": true,
+}
 
 // Matcher answers brand questions; safe for concurrent use.
 type Matcher struct {
 	mu         sync.RWMutex
 	brands     []Brand
 	homoglyphs map[rune]rune
+	freeMail   map[string]struct{}
+}
+
+// SetFreeMail tells the matcher which sender domains hand out public mailboxes.
+// yandex.kz belongs to Yandex, but a letter from somebody@yandex.kz is not from Yandex.
+func (m *Matcher) SetFreeMail(domains map[string]struct{}) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	m.freeMail = domains
+}
+
+func (m *Matcher) publicMailbox(host string) bool {
+	m.mu.RLock()
+	defer m.mu.RUnlock()
+	_, ok := m.freeMail[strings.ToLower(host)]
+	return ok
 }
 
 // NewMatcher builds a matcher.
@@ -194,12 +222,15 @@ func (m *Matcher) MatchDomain(host string) (string, bool, string, float64) {
 		for _, bl := range b.labels() {
 			// exact token inside a foreign domain: kaspi-bank-kz.com, halyk.secure-login.ru
 			if similarity.ContainsToken(labels, bl) {
-				method := "typosquat"
+				method, score := "typosquat", 0.95
 				if homoglyphChanged {
 					method = "homoglyph"
+				} else if registered, _, _ := strings.Cut(reg, "."); registered == bl {
+					// paypal.co.uk may be the brand's own regional site as well as a fake
+					method, score = MethodOtherZone, 0.5
 				}
-				if 0.95 > bestScore {
-					bestName, bestMethod, bestScore = b.Name, method, 0.95
+				if score > bestScore {
+					bestName, bestMethod, bestScore = b.Name, method, score
 				}
 				continue
 			}
@@ -213,7 +244,7 @@ func (m *Matcher) MatchDomain(host string) (string, bool, string, float64) {
 			}
 			if d := similarity.DamerauLevenshtein(sld, bl); d > 0 && d <= maxDist {
 				score := 1 - float64(d)/float64(len([]rune(bl)))
-				method := "domain_similarity"
+				method := MethodSimilarity
 				if homoglyphChanged {
 					method = "homoglyph"
 				}
@@ -229,6 +260,44 @@ func (m *Matcher) MatchDomain(host string) (string, bool, string, float64) {
 	return bestName, false, bestMethod, bestScore
 }
 
+// Mentions reports whether the message names the brand anywhere a reader sees it.
+func (m *Matcher) Mentions(brand string, mail *domain.ParsedMail) bool {
+	b, ok := m.Get(brand)
+	if !ok || mail == nil {
+		return false
+	}
+	return b.namedIn(strings.ToLower(mail.From.Display + "\n" + mail.Subject + "\n" + mail.Text()))
+}
+
+func (b *Brand) namedIn(text string) bool {
+	if textmatch.HasName(text, strings.ToLower(b.Name)) {
+		return true
+	}
+	for _, kw := range b.Keywords {
+		if textmatch.HasName(text, kw) {
+			return true
+		}
+	}
+	return false
+}
+
+// matchDisplay finds a brand the sender claims to be in the display name. This is
+// an identity claim, unlike a mention in the body.
+func (m *Matcher) matchDisplay(display string) string {
+	display = strings.ToLower(display)
+	if strings.TrimSpace(display) == "" {
+		return ""
+	}
+	m.mu.RLock()
+	defer m.mu.RUnlock()
+	for i := range m.brands {
+		if m.brands[i].namedIn(display) {
+			return m.brands[i].Name
+		}
+	}
+	return ""
+}
+
 // MatchText finds the brand most referenced by keywords in subject/body.
 func (m *Matcher) MatchText(subject, body string) (string, float64) {
 	text := strings.ToLower(subject + "\n" + body)
@@ -241,7 +310,7 @@ func (m *Matcher) MatchText(subject, body string) (string, float64) {
 	for i := range m.brands {
 		hits := 0
 		for _, kw := range m.brands[i].Keywords {
-			if kw != "" && strings.Contains(text, kw) {
+			if textmatch.HasName(text, kw) {
 				hits++
 			}
 		}
@@ -255,30 +324,67 @@ func (m *Matcher) MatchText(subject, body string) (string, float64) {
 	return bestName, min(1, float64(bestHits)/2)
 }
 
-// Match decides which brand a message belongs to / imitates (F-4.3.2).
-// Order: sender domain (official or lookalike) → link lookalike → keywords.
+// Methods of domain.BrandMatch that callers distinguish.
+const (
+	MethodSimilarity = "domain_similarity" // close spelling only; weak unless the brand is also named
+	MethodOtherZone  = "other_zone"        // the exact name in a zone we do not know as the brand's
+	MethodDisplay    = "display_name"      // the sender calls itself the brand
+	MethodKeyword    = "keyword"           // the body merely mentions the brand
+)
+
+// Match decides which brand a message belongs to / imitates (F-4.3.2). Order:
+// official sender → claims of identity (lookalike sender, display name, lookalike
+// link, logo) → a plain mention in the text.
 func (m *Matcher) Match(mail *domain.ParsedMail) *domain.BrandMatch {
 	if mail == nil {
 		return nil
 	}
-	if name, official, method, score := m.MatchDomain(mail.From.Domain); name != "" {
-		return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: method, Score: score, Official: official}
+	public := m.publicMailbox(mail.From.Domain)
+	found := func(name, method string, score float64) *domain.BrandMatch {
+		return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: method, Score: score, Official: !public && m.IsOfficial(name, mail.From.Domain)}
+	}
+	if !public {
+		if name, _, method, score := m.MatchDomain(mail.From.Domain); name != "" && m.Credible(name, method, mail) {
+			return found(name, method, score)
+		}
+	}
+	if name := m.matchDisplay(mail.From.Display); name != "" {
+		return found(name, MethodDisplay, 1)
 	}
 	for _, host := range mail.LinkDomains() {
-		if name, official, method, score := m.MatchDomain(host); name != "" && !official {
-			return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: "link_" + method, Score: score, Official: m.IsOfficial(name, mail.From.Domain)}
+		if name, official, method, score := m.MatchDomain(host); name != "" && !official && m.Credible(name, method, mail) {
+			return found(name, "link_"+method, score)
 		}
 	}
 	if name, score := m.matchLogo(mail.Images); name != "" {
-		return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: "logo", Score: score, Official: m.IsOfficial(name, mail.From.Domain)}
+		return found(name, "logo", score)
 	}
-	if name, score := m.matchColor(mail.Images); name != "" {
-		return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: "color", Score: score, Official: m.IsOfficial(name, mail.From.Domain)}
+	// Corporate palettes repeat: half of all logos are some shade of blue. A colour
+	// only supports a brand that the message also names.
+	if name, score := m.matchColor(mail.Images); name != "" && m.Mentions(name, mail) {
+		return found(name, "color", score)
 	}
 	if name, score := m.MatchText(mail.Subject, mail.Text()); name != "" {
-		return &domain.BrandMatch{Name: name, Locale: m.locale(name), Method: "keyword", Score: score, Official: m.IsOfficial(name, mail.From.Domain)}
+		return found(name, MethodKeyword, score)
 	}
 	return nil
+}
+
+// Credible filters out accidental spelling neighbours ("stream" vs "steam"): edit
+// distance alone counts only when the message names the brand.
+func (m *Matcher) Credible(name, method string, mail *domain.ParsedMail) bool {
+	if method != MethodSimilarity && !commonWordBrand[name] {
+		return true
+	}
+	return m.Mentions(name, mail)
+}
+
+// commonWordBrand lists brands whose name is an ordinary word or surname. Such a word
+// in somebody's domain (slack.net, zoom-foto.kz) means nothing until the message also
+// speaks about the brand.
+var commonWordBrand = map[string]bool{
+	"Slack": true, "Steam": true, "Apple": true, "Visa": true, "Uber": true, "Bolt": true, "Zoom": true, "Stripe": true,
+	"Meta": true, "Magnum": true, "Norton": true, "ForteBank": true, "Booking.com": true, "Chase": true, "Intuit": true,
 }
 
 func (m *Matcher) matchColor(images []domain.InlineImage) (string, float64) {

@@ -34,7 +34,11 @@ func TestMatchLogoPHash(t *testing.T) {
 
 func TestMatchBrandColor(t *testing.T) {
 	m := NewMatcher([]Brand{{Name: "Kaspi", Domains: []string{"kaspi.kz"}, Colors: []string{"#F14635"}}}, nil)
-	match := m.Match(&domain.ParsedMail{Images: []domain.InlineImage{{Colors: []string{"#F14635"}}}})
+	red := []domain.InlineImage{{Colors: []string{"#F14635"}}}
+	if match := m.Match(&domain.ParsedMail{Subject: "Макеты баннеров", Images: red}); match != nil {
+		t.Fatalf("a red logo alone matched %#v; a colour is not an identity claim", match)
+	}
+	match := m.Match(&domain.ParsedMail{Subject: "Перевод Kaspi", Images: red})
 	if match == nil {
 		t.Fatal("expected a color brand match")
 	}

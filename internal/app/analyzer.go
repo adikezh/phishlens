@@ -172,7 +172,7 @@ func (an *Analyzer) Analyze(ctx context.Context, req Request) (*domain.Submissio
 	if a.LLM != nil && !req.NoLLM {
 		stage("llm", func() error {
 			prelim := a.Score.Evaluate(score.Input{Signals: all, Brand: brand, Lang: lang})
-			ex, err := a.LLM.Explain(ctx, llm.ExplainInput{Mail: mail, Signals: all, Brand: brand, Score: prelim.Score, Lang: lang})
+			ex, err := a.LLM.Explain(ctx, llm.ExplainInput{Mail: mail, Signals: all, Brand: brand, Score: prelim.Score, Lang: lang, Sender: senderRelation(in)})
 			if err != nil {
 				metrics.ExternalErrors.WithLabelValues("llm").Inc()
 				warnings = append(warnings, "llm_unavailable: "+err.Error())
@@ -233,4 +233,17 @@ func (an *Analyzer) Analyze(ctx context.Context, req Request) (*domain.Submissio
 		Int("signals", len(analysis.Signals)).Int("ms", analysis.DurationMs).
 		Msg("analyzed")
 	return sub, nil
+}
+
+// senderRelation summarises verified facts about the sender for the LLM prompt.
+func senderRelation(in *signals.Input) llm.SenderRelation {
+	switch {
+	case in.InternalSender():
+		return llm.SenderInternal
+	case in.Brand != nil && in.Brand.Official && in.Mail.AuthResults.AllPass():
+		return llm.SenderBrand
+	case in.FreeMailSender():
+		return llm.SenderFreeMail
+	}
+	return llm.SenderExternal
 }

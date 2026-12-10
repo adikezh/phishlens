@@ -11,6 +11,8 @@ import (
 	"strings"
 	"sync"
 	"time"
+	"unicode"
+	"unicode/utf8"
 
 	"github.com/rs/zerolog"
 
@@ -137,7 +139,19 @@ type ExplainInput struct {
 	Brand   *domain.BrandMatch
 	Score   int
 	Lang    string
+	Sender  SenderRelation
 }
+
+// SenderRelation tells the model what the pipeline verified about the sender. The
+// same words mean different things from a colleague and from a stranger.
+type SenderRelation string
+
+const (
+	SenderInternal SenderRelation = "internal_verified" // authenticated, recipient's own organisation
+	SenderBrand    SenderRelation = "official_brand"    // authenticated, the brand's official domain
+	SenderFreeMail SenderRelation = "public_mailbox"    // gmail.com, mail.ru ...
+	SenderExternal SenderRelation = "external"
+)
 
 const maxBodyRunes = 6000
 
@@ -156,7 +170,12 @@ func (s *Service) Explain(ctx context.Context, in ExplainInput) (*domain.LLMExpl
 		from = s.redactor.Redact(from).Text
 		replyTo = s.redactor.Redact(replyTo).Text
 	}
-	key := cacheKey(in.Lang, subject, text, in.Mail.LinkDomains())
+	if in.Sender == "" {
+		in.Sender = SenderExternal
+	}
+	// The opinion depends on who writes, not only on the text: a real director and an
+	// impostor may send identical words.
+	key := cacheKey(in.Lang, subject, text, append([]string{string(in.Sender), in.Mail.From.Domain, in.Mail.ReplyTo.Domain}, in.Mail.LinkDomains()...))
 	if cached, ok := s.cache.get(key); ok {
 		c := *cached
 		c.Cached = true
@@ -169,6 +188,8 @@ func (s *Service) Explain(ctx context.Context, in ExplainInput) (*domain.LLMExpl
 		Subject:     subject,
 		From:        from,
 		ReplyTo:     replyTo,
+		Sender:      string(in.Sender),
+		Recipient:   recipientDomains(in.Mail),
 		Links:       strings.Join(in.Mail.LinkDomains(), ", "),
 		Attachments: attachmentNames(in.Mail),
 		Body:        text,
@@ -204,6 +225,7 @@ func (s *Service) Explain(ctx context.Context, in ExplainInput) (*domain.LLMExpl
 			continue
 		}
 		reserved.settle(responseCost(resp, reserved, s.pricing[p.Name()]))
+		out.Highlights = groundedHighlights(out.Highlights, strings.Join([]string{subject, from, replyTo, text, strings.Join(in.Mail.LinkDomains(), " "), attachmentNames(in.Mail)}, "\n"))
 		ex := toExplain(out, p.Name(), resp.Model, hash, time.Since(start))
 		s.cache.set(key, ex)
 		return ex, nil
@@ -212,6 +234,44 @@ func (s *Service) Explain(ctx context.Context, in ExplainInput) (*domain.LLMExpl
 		lastErr = errors.New("llm: no provider succeeded")
 	}
 	return nil, lastErr
+}
+
+// groundedHighlights keeps only quotes that really occur in what the model was shown.
+// An invented quote is worthless to the reader and must not support a verdict.
+func groundedHighlights(in []Span, shown string) []Span {
+	shown = quoteForm(shown)
+	kept := in[:0]
+	for _, h := range in {
+		if q := quoteForm(h.Quote); utf8.RuneCountInString(q) >= minQuoteRunes && strings.Contains(shown, q) {
+			kept = append(kept, h)
+		}
+	}
+	return kept
+}
+
+const minQuoteRunes = 6
+
+// quoteForm reduces text to lower-case words, so that punctuation, line breaks and
+// typographic quotes do not make an honest quote look invented.
+func quoteForm(s string) string {
+	return strings.Join(strings.FieldsFunc(strings.ToLower(s), func(r rune) bool {
+		return !unicode.IsLetter(r) && !unicode.IsDigit(r)
+	}), " ")
+}
+
+func recipientDomains(m *domain.ParsedMail) string {
+	seen := map[string]bool{}
+	var out []string
+	for _, to := range m.To {
+		if to.Domain != "" && !seen[to.Domain] {
+			seen[to.Domain] = true
+			out = append(out, to.Domain)
+		}
+	}
+	if len(out) == 0 {
+		return "-"
+	}
+	return strings.Join(out, ", ")
 }
 
 func toExplain(o *Output, provider, model, hash string, latency time.Duration) *domain.LLMExplain {

@@ -18,6 +18,9 @@ func brandLookalike(_ context.Context, in *signals.Input) ([]domain.Signal, erro
 		if name == "" || official {
 			continue
 		}
+		if !in.Brands.Credible(name, method, in.Mail) {
+			score /= 2 // a neighbour by spelling or by a common word, never named in the message
+		}
 		out = append(out, signals.New(IDBrandLookalike, domain.CategoryLink, 30, score,
 			host+" ~ "+name+" ("+method+")", in.Lang, host, name))
 		if len(out) >= 3 {

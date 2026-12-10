@@ -14,6 +14,7 @@ const (
 	IDObfuscated       = "link.obfuscated"          // L-04
 	IDPunycode         = "link.punycode"            // D-03 for links
 	IDBrandLookalike   = "link.brand_lookalike"     // D-04 for links
+	IDRiskyDownload    = "link.risky_download"      // A-01/A-02 behind a URL
 	IDManyDomains      = "link.many_domains"        // L-06
 	IDTrackingPixel    = "link.tracking_pixel"      // L-07
 	IDMissingUnsub     = "link.missing_unsubscribe" // L-07
@@ -32,6 +33,7 @@ func Register(r *signals.Registry) {
 		signals.NewFunc(IDObfuscated, domain.CategoryLink, obfuscated),
 		signals.NewFunc(IDDataURI, domain.CategoryLink, dataURI),
 		signals.NewFunc(IDPunycode, domain.CategoryLink, punycode),
+		signals.NewFunc(IDRiskyDownload, domain.CategoryLink, riskyDownload),
 		signals.NewFunc(IDBrandLookalike, domain.CategoryLink, brandLookalike),
 		signals.NewFunc(IDManyDomains, domain.CategoryLink, manyDomains),
 		signals.NewFunc(IDCloudForm, domain.CategoryLink, cloudForm),

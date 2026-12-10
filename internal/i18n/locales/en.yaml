@@ -50,7 +50,7 @@ attachment.virustotal: "The attachment %s is reported by %s."
 content.urgency: "Pressure through urgency: %s."
 content.threat: "Threats and intimidation: %s."
 content.credential_request: "Request for secret data: %s."
-content.generic_greeting: "Generic greeting \"%s\" although %s knows the customer's name."
+content.generic_greeting: 'Impersonal greeting "%s": the sender (%s) does not know who you are.'
 content.language_mismatch: "Message language (%s) differs from the brand locale (%s, %s)."
 content.bec_pattern: "Signs of executive impersonation fraud (BEC): %s."
 content.finance_request: "Financial request or change of bank details: %s."
@@ -89,3 +89,11 @@ content.sms_code_request: "The message requests an SMS or one-time password code
 content.card_data_request: "The message requests payment-card data."
 content.bank_detail_change: "The message reports a change to bank details: %s."
 content.kz_identifier: "The message contains a Kazakhstan IIN/BIN-shaped identifier: %s."
+content.mailbox_lure: 'An outside sender (%s) poses as your mail administrator; a real one would write from your organisation''s address.'
+content.extortion: 'Extortion: a threat ("%s") combined with a demand for cryptocurrency.'
+domain.recipient_lookalike: 'The sender domain %s imitates your organisation''s domain %s but is a different one: a way to pose as a colleague.'
+link.risky_download: 'The link downloads a file from %s (.%s) that can carry malicious code.'
+content.account_action: 'The message pushes you to act on your account: "%s".'
+content.advance_fee: 'A stranger''s millions with a personal proposal ("%s"): classic advance-fee fraud.'
+content.text_obfuscation: 'Words are broken by invisible characters or look-alike letters (%d, e.g. "%s"): a filter-evasion trick.'
+content.unexpected_money: 'An unexpected fee or windfall: "%s". A typical lure.'

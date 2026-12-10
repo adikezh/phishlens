@@ -41,6 +41,7 @@ func (o *Ollama) Complete(ctx context.Context, req Request) (*Response, error) {
 		"model":  o.model,
 		"stream": false,
 		"format": "json",
+		"think":  false, // the reply is a short JSON object; hidden reasoning only adds latency
 		"options": map[string]any{
 			"temperature": 0,
 			"num_predict": req.MaxTokens,

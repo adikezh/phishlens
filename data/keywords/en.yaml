@@ -3,6 +3,10 @@ urgency:
   - immediately
   - within 24 hours
   - within 12 hours
+  - within 48 hours
+  - within 48hours
+  - within 72 hours
+  - as soon as possible
   - act now
   - final notice
   - last warning
@@ -10,7 +14,16 @@ urgency:
   - asap
   - right away
 threat:
-  - suspended
+  - suspend
+  - deactivat
+  - terminat
+  - temporarily limited
+  - has been limited
+  - will be closed
+  - permanently clos
+  - permanently delet
+  - frozen
+  - disabled
   - blocked
   - locked
   - will be deleted
@@ -45,12 +58,16 @@ credential:
 bec:
   - can't talk
   - cannot talk
-  - in a meeting
+  - can't take calls
+  - email only
   - keep this confidential
+  - keep this between us
+  - strictly confidential
   - don't tell anyone
+  - do not tell anyone
+  - your whatsapp number
+busy:
+  - in a meeting
+  - boarding
+gift:
   - gift card
-  - wire transfer today
-  - new vendor
-  - new bank details
-  - changed our bank
-  - updated banking

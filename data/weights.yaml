@@ -27,6 +27,7 @@ signals:
   domain.punycode: 20
   domain.mixed_script: 25
   domain.brand_lookalike: 30
+  domain.recipient_lookalike: 45
   domain.free_mail_org: 15
   domain.risky_tld: 10
   # --- ссылки (L-xx) ---
@@ -37,6 +38,7 @@ signals:
   link.obfuscated: 15
   link.punycode: 20
   link.brand_lookalike: 30
+  link.risky_download: 40
   link.many_domains: 8
   link.tracking_pixel: 8
   link.missing_unsubscribe: 8
@@ -58,15 +60,22 @@ signals:
   content.credential_request: 20
   content.sms_code_request: 12
   content.card_data_request: 12
-  content.generic_greeting: 8
+  content.account_action: 25
+  content.mailbox_lure: 45
+  content.generic_greeting: 15
+  content.language_mismatch: 12
   content.bec_pattern: 40
+  content.extortion: 60
+  content.advance_fee: 50
   content.finance_request: 10
-  content.bank_detail_change: 15
+  content.unexpected_money: 25
+  content.bank_detail_change: 25
   content.kz_identifier: 6
   content.hidden_text: 15
+  content.text_obfuscation: 35
   content.image_only: 10
   # --- бренд (F-4.3.3) ---
-  brand.sender_mismatch: 35
+  brand.sender_mismatch: 40   # ТЗ называет +35, но тогда прямая подделка имени бренда сама не доходит до порога 40
   # --- репутация (R-xx) ---
   reputation.org_blocklist: 100
   reputation.org_allowlist: -30

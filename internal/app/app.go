@@ -77,6 +77,7 @@ func New(ctx context.Context, cfg *config.Config, log zerolog.Logger, opts Optio
 		return nil, err
 	}
 	a.Brands = brands.NewMatcher(list, a.Data.Homoglyphs)
+	a.Brands.SetFreeMail(a.Data.FreeMailDomains)
 
 	wf, err := refdata.OpenPath(data.FS, cfg.Analysis.WeightsFile, "weights.yaml")
 	if err != nil {

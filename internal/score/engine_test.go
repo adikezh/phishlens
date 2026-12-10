@@ -94,3 +94,73 @@ func TestSignalsSortedByContribution(t *testing.T) {
 	require.Equal(t, "c", a.Signals[0].ID)
 	require.Equal(t, "b", a.Signals[1].ID)
 }
+
+// A file that can run code must not be reported as clean just because nothing else
+// in a short, polite message looks wrong.
+func TestRunnableAttachmentIsNeverClean(t *testing.T) {
+	e := engine()
+	exe := sig("attachment.dangerous_ext", domain.CategoryAttachment, 30, 0.95)
+	a := e.Evaluate(Input{Signals: []domain.Signal{exe}})
+	require.Equal(t, domain.VerdictSuspicious, a.Verdict)
+	require.GreaterOrEqual(t, a.Score, 40)
+	require.Equal(t, domain.AttackMalware, a.AttackType)
+
+	a = e.Evaluate(Input{Signals: []domain.Signal{exe, sig("auth.aligned_official", domain.CategoryAuth, -40, 1)}})
+	require.Equal(t, domain.VerdictSuspicious, a.Verdict, "good authentication does not make an executable safe")
+
+	a = e.Evaluate(Input{Signals: []domain.Signal{exe, sig(sigOrgAllowlist, domain.CategoryReputation, -30, 1)}})
+	require.Equal(t, domain.VerdictClean, a.Verdict, "the organisation allowlisted this sender")
+
+	a = e.Evaluate(Input{Signals: []domain.Signal{sig(sigRiskyDownload, domain.CategoryLink, 40, 0.9)}})
+	require.Equal(t, domain.VerdictSuspicious, a.Verdict, "a link to an installer")
+	a = e.Evaluate(Input{Signals: []domain.Signal{sig(sigRiskyDownload, domain.CategoryLink, 40, 0.4)}})
+	require.Equal(t, domain.VerdictClean, a.Verdict, "a link to a plain archive")
+
+	weak := sig("attachment.pdf_active", domain.CategoryAttachment, 20, 0.8)
+	a = e.Evaluate(Input{Signals: []domain.Signal{weak}})
+	require.Equal(t, domain.VerdictClean, a.Verdict)
+}
+
+func TestAttackTypeExtortionAndInvoiceFraud(t *testing.T) {
+	e := engine()
+	a := e.Evaluate(Input{Signals: []domain.Signal{sig("content.extortion", domain.CategoryContent, 60, 1)}})
+	require.Equal(t, domain.AttackExtortion, a.AttackType)
+
+	change := sig("content.bank_detail_change", domain.CategoryContent, 25, 1)
+	bec := sig("content.bec_pattern", domain.CategoryContent, 40, 1)
+	a = e.Evaluate(Input{Signals: []domain.Signal{change, bec}})
+	require.Equal(t, domain.AttackInvoiceFraud, a.AttackType, "a supplier's domain")
+	a = e.Evaluate(Input{Signals: []domain.Signal{change, bec, sig("domain.free_mail_org", domain.CategoryDomain, 15, 1)}})
+	require.Equal(t, domain.AttackBEC, a.AttackType, "a colleague on free mail")
+}
+
+// The LLM may withdraw "clean" when the rules are silent, but it cannot convict and
+// cannot outweigh a verified sender.
+func TestLLMPhishingAgainstSilentRules(t *testing.T) {
+	e := engine()
+	quoted := []domain.Span{{Quote: "Вам назначена выплата", Reason: "неожиданные деньги"}}
+	phish := &domain.LLMExplain{VerdictOpinion: "phishing", AttackType: "credential_harvesting", Highlights: quoted}
+	opinion := sig("semantic.llm_phishing", domain.CategorySemantic, 25, 1)
+	official := sig("auth.aligned_official", domain.CategoryAuth, -40, 1)
+	allow := sig(sigOrgAllowlist, domain.CategoryReputation, -30, 1)
+
+	cases := []struct {
+		name string
+		sigs []domain.Signal
+		llm  *domain.LLMExplain
+		want domain.Verdict
+	}{
+		{"phishing with a quote", []domain.Signal{opinion}, phish, domain.VerdictNeedsReview},
+		{"phishing without evidence", []domain.Signal{opinion}, &domain.LLMExplain{VerdictOpinion: "phishing"}, domain.VerdictClean},
+		{"only suspicious", nil, &domain.LLMExplain{VerdictOpinion: "suspicious", Highlights: quoted}, domain.VerdictClean},
+		{"official brand sender", []domain.Signal{opinion, official}, phish, domain.VerdictClean},
+		{"allowlisted sender", []domain.Signal{opinion, allow}, phish, domain.VerdictClean},
+		{"no LLM", nil, nil, domain.VerdictClean},
+		{"rules already flagged it", []domain.Signal{opinion, sig("x", domain.CategoryLink, 30, 1)}, phish, domain.VerdictSuspicious},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			require.Equal(t, tc.want, e.Evaluate(Input{Signals: tc.sigs, LLM: tc.llm}).Verdict)
+		})
+	}
+}

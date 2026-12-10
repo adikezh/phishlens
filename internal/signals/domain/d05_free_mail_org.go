@@ -26,7 +26,7 @@ func freeMailOrg(_ context.Context, in *signals.Input) ([]domain.Signal, error) 
 	switch {
 	case reOrgSignature.MatchString(m.From.Display):
 		conf = 1 // title right in the display name: "Аскар Нурланов (Генеральный директор)"
-	case in.Brand != nil && !in.Brand.Official:
+	case in.Brand != nil && !in.Brand.Official && in.Brand.Method != "keyword":
 		conf = 0.9
 	case reOrgSignature.MatchString(lastLines(m.Text(), 6)):
 		conf = 0.8
