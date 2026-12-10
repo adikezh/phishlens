@@ -5,6 +5,7 @@ import (
 	"strings"
 
 	"github.com/phishlens/phishlens/internal/refdata"
+	"github.com/phishlens/phishlens/internal/signals"
 )
 
 // reClauseEnd splits text into clauses. A colon is kept: in "введите код: 1234"
@@ -40,6 +41,11 @@ func requestClauses(text string) []string {
 	return out
 }
 
+// requestText is the message without its safety advice, one clause per line.
+func requestText(in *signals.Input) string {
+	return in.Derived("content.requests", func() string { return strings.Join(requestClauses(fullText(in)), "\n") })
+}
+
 // asksElsewhere looks for a request outside the part of the clause that holds the
 // advice: "never ask you to confirm your password" is still advice, while "tell nobody,
 // except us: enter your password" is not.
@@ -55,8 +61,8 @@ func asksElsewhere(clause string) bool {
 var rePart = regexp.MustCompile(`[,:—–]`)
 
 // askedFor returns the first clause that asks for what re describes.
-func askedFor(text string, re *regexp.Regexp) string {
-	for _, c := range requestClauses(text) {
+func askedFor(in *signals.Input, re *regexp.Regexp) string {
+	for _, c := range strings.Split(requestText(in), "\n") {
 		if re.MatchString(c) && reAsk.MatchString(c) {
 			return c
 		}

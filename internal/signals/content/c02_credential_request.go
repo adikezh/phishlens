@@ -15,11 +15,10 @@ func credentialRequest(_ context.Context, in *signals.Input) ([]domain.Signal, e
 	if in.Data == nil {
 		return nil, nil
 	}
-	text := fullText(in)
-	hits := matchAll(strings.Join(requestClauses(text), "\n"), pickCredential, in.Data.AllKeywords(), 5)
+	hits := matchAll(requestText(in), pickCredential, in.Data.AllKeywords(), 5)
 	if len(hits) == 0 {
 		for _, re := range []*regexp.Regexp{smsCodePattern, cardDataPattern} {
-			if c := askedFor(text, re); c != "" {
+			if c := askedFor(in, re); c != "" {
 				hits = append(hits, c)
 				break
 			}

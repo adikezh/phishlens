@@ -61,6 +61,23 @@ type Input struct {
 	Rep     ReputationLookup
 	Sandbox LinkSandbox
 	LLM     *domain.LLMExplain // set before the semantic stage
+
+	derived map[string]string // see Derived
+}
+
+// Derived returns a text computed from the message once and shared by all checks:
+// a dozen of them read the same normalised body. Checks of one message run in
+// sequence, so no locking is needed.
+func (in *Input) Derived(key string, compute func() string) string {
+	if v, ok := in.derived[key]; ok {
+		return v
+	}
+	if in.derived == nil {
+		in.derived = map[string]string{}
+	}
+	v := compute()
+	in.derived[key] = v
+	return v
 }
 
 // InternalSender reports whether the message is authenticated mail from the

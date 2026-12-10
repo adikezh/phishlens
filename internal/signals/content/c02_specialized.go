@@ -19,7 +19,7 @@ var (
 )
 
 func smsCodeRequest(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
-	c := askedFor(fullText(in), smsCodePattern)
+	c := askedFor(in, smsCodePattern)
 	if c == "" {
 		return nil, nil
 	}
@@ -27,7 +27,7 @@ func smsCodeRequest(_ context.Context, in *signals.Input) ([]domain.Signal, erro
 }
 
 func cardDataRequest(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
-	c := askedFor(fullText(in), cardDataPattern)
+	c := askedFor(in, cardDataPattern)
 	if c == "" {
 		return nil, nil
 	}

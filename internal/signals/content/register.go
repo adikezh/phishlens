@@ -60,7 +60,7 @@ func Register(r *signals.Registry) {
 
 // fullText is subject + body lowercased and ё→е normalised for content matching.
 func fullText(in *signals.Input) string {
-	return norm(in.Mail.Subject + "\n" + in.Mail.Text())
+	return in.Derived("content.full", func() string { return norm(in.Mail.Subject + "\n" + in.Mail.Text()) })
 }
 
 var yo = strings.NewReplacer("ё", "е")

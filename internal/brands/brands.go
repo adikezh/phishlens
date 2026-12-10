@@ -13,6 +13,7 @@ import (
 	"strconv"
 	"strings"
 	"sync"
+	"unicode/utf8"
 
 	"github.com/corona10/goimagehash"
 	"gopkg.in/yaml.v3"
@@ -33,6 +34,8 @@ type Brand struct {
 	Colors     []string `yaml:"colors" json:"colors,omitempty"`
 	LogoPHash  string   `yaml:"logo_phash" json:"logo_phash,omitempty"`
 	OrgID      string   `yaml:"-" json:"org_id,omitempty"` // "" = global
+
+	tokens []string // distinctive labels, computed once when the matcher takes the brand
 }
 
 type file struct {
@@ -138,6 +141,7 @@ func NewMatcher(list []Brand, homoglyphs map[rune]rune) *Matcher {
 // Add registers a brand (used for custom org brands, F-4.3.4).
 func (m *Matcher) Add(b Brand) {
 	b.normalize()
+	b.tokens = b.labels()
 	m.mu.Lock()
 	defer m.mu.Unlock()
 	for i := range m.brands {
@@ -219,7 +223,7 @@ func (m *Matcher) MatchDomain(host string) (string, bool, string, float64) {
 	bestName, bestMethod, bestScore := "", "", 0.0
 	for i := range m.brands {
 		b := &m.brands[i]
-		for _, bl := range b.labels() {
+		for _, bl := range b.tokens {
 			// exact token inside a foreign domain: kaspi-bank-kz.com, halyk.secure-login.ru
 			if similarity.ContainsToken(labels, bl) {
 				method, score := "typosquat", 0.95
@@ -241,6 +245,9 @@ func (m *Matcher) MatchDomain(host string) (string, bool, string, float64) {
 			maxDist := 1
 			if len([]rune(bl)) >= 8 {
 				maxDist = 2
+			}
+			if gap := utf8.RuneCountInString(sld) - utf8.RuneCountInString(bl); gap > maxDist || gap < -maxDist {
+				continue // the distance is at least the difference in length
 			}
 			if d := similarity.DamerauLevenshtein(sld, bl); d > 0 && d <= maxDist {
 				score := 1 - float64(d)/float64(len([]rune(bl)))

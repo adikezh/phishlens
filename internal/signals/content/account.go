@@ -38,7 +38,7 @@ func callsToAction(in *signals.Input, text string) bool {
 // PressesAccount reports whether the message pushes the reader to do something with an
 // account: confirm it, hand over its secrets, or save it from being closed.
 func PressesAccount(in *signals.Input) bool {
-	text := strings.Join(requestClauses(fullText(in)), "\n")
+	text := requestText(in)
 	if reAccountAction.MatchString(text) {
 		return true
 	}
@@ -57,7 +57,7 @@ func verifiedOfficial(in *signals.Input) bool {
 
 // C-02: "verify your account" and its relatives, the core of credential phishing.
 func accountAction(_ context.Context, in *signals.Input) ([]domain.Signal, error) {
-	m := reAccountAction.FindString(strings.Join(requestClauses(fullText(in)), "\n"))
+	m := reAccountAction.FindString(requestText(in))
 	if m == "" || verifiedOfficial(in) || in.InternalSender() {
 		return nil, nil
 	}

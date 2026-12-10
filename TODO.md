@@ -5,7 +5,7 @@ that require external accounts, providers, or deployment-specific decisions.
 
 ## Confirmed in this checkout
 
-- Go build succeeds with Go 1.26.7 on Windows amd64.
+- Go build succeeds with Go 1.26.11 on Windows amd64.
 - `go test ./...` passes.
 - Regression fixtures: 3 demos plus 200 numbered copies of two synthetic messages,
   all verdicts pinned (macro-F1 1.00 here is not a quality measure).
